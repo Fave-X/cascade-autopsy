@@ -1,0 +1,94 @@
+{
+  "headline": "1 >=5% hourly dumps detected in current snapshot window; post-trough 6h recovery still accruing.",
+  "scope_note": "Computed across all loaded CMC hourly OHLCV candles. Expandable automatically once Startup historical backfill lands.",
+  "grid": [
+    {
+      "threshold_pct": 3.0,
+      "recovery_hours": 6,
+      "total_events": 12,
+      "evaluated_events": 5,
+      "full_retrace_count": 0,
+      "full_retrace_pct": 0.0,
+      "median_recovery_pct": 38.1
+    },
+    {
+      "threshold_pct": 3.0,
+      "recovery_hours": 12,
+      "total_events": 12,
+      "evaluated_events": 0,
+      "full_retrace_count": 0,
+      "full_retrace_pct": null,
+      "median_recovery_pct": null
+    },
+    {
+      "threshold_pct": 3.0,
+      "recovery_hours": 24,
+      "total_events": 12,
+      "evaluated_events": 0,
+      "full_retrace_count": 0,
+      "full_retrace_pct": null,
+      "median_recovery_pct": null
+    },
+    {
+      "threshold_pct": 5.0,
+      "recovery_hours": 6,
+      "total_events": 1,
+      "evaluated_events": 0,
+      "full_retrace_count": 0,
+      "full_retrace_pct": null,
+      "median_recovery_pct": null
+    },
+    {
+      "threshold_pct": 5.0,
+      "recovery_hours": 12,
+      "total_events": 1,
+      "evaluated_events": 0,
+      "full_retrace_count": 0,
+      "full_retrace_pct": null,
+      "median_recovery_pct": null
+    },
+    {
+      "threshold_pct": 5.0,
+      "recovery_hours": 24,
+      "total_events": 1,
+      "evaluated_events": 0,
+      "full_retrace_count": 0,
+      "full_retrace_pct": null,
+      "median_recovery_pct": null
+    },
+    {
+      "threshold_pct": 8.0,
+      "recovery_hours": 6,
+      "total_events": 0,
+      "evaluated_events": 0,
+      "full_retrace_count": 0,
+      "full_retrace_pct": null,
+      "median_recovery_pct": null
+    },
+    {
+      "threshold_pct": 8.0,
+      "recovery_hours": 12,
+      "total_events": 0,
+      "evaluated_events": 0,
+      "full_retrace_count": 0,
+      "full_retrace_pct": null,
+      "median_recovery_pct": null
+    },
+    {
+      "threshold_pct": 8.0,
+      "recovery_hours": 24,
+      "total_events": 0,
+      "evaluated_events": 0,
+      "full_retrace_count": 0,
+      "full_retrace_pct": null,
+      "median_recovery_pct": null
+    }
+  ],
+  "by_verdict": {
+    "LEVERAGE FLUSH": {
+      "count": 1,
+      "evaluated_6h": 0,
+      "median_recovery_6h_pct": null
+    }
+  }
+}

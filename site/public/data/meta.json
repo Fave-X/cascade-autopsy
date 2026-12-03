@@ -1,0 +1,41 @@
+{
+  "generated_at": "2026-12-03T15:06:56.171983+00:00",
+  "snapshot_count": 1,
+  "snapshots": [
+    "2026-12-03T14:47:22.956804+00:00"
+  ],
+  "assets_tracked": [
+    "BNB",
+    "BTC",
+    "DOGE",
+    "ETH",
+    "HYPE",
+    "LEO",
+    "SOL",
+    "TRX",
+    "XRP",
+    "ZEC"
+  ],
+  "total_credits_used": 24,
+  "event_count": 12,
+  "config": {
+    "drawdown_pct": 5.0,
+    "preset_drawdowns": [
+      3.0,
+      5.0,
+      8.0
+    ],
+    "window_hours": 1,
+    "recovery_windows": [
+      6,
+      12,
+      24
+    ],
+    "long_liq_dominance": 0.65,
+    "liq_share_leverage_flush": 0.015,
+    "wick_ratio_thin_book": 0.6,
+    "recovery_1h_thin_book": 0.5,
+    "max_snapshot_staleness_hours": 24.0,
+    "max_preferred_window_hours": 24.0
+  }
+}

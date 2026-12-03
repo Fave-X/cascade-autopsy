@@ -1,0 +1,2234 @@
+[
+  {
+    "event_id": "BTC_20261203T095400",
+    "crypto_id": 1,
+    "symbol": "BTC",
+    "threshold_pct": 5.0,
+    "t_start": "2026-12-03T09:00:00.000Z",
+    "t_trough": "2026-12-03T09:54:00.000Z",
+    "t_end": "2026-12-03T09:59:59.999Z",
+    "peak_price": 55877.535827,
+    "trough_price": 52103.532766,
+    "close_price": 52890.188809,
+    "drawdown_pct": 6.75,
+    "volume_24h_at_trough": 54403302268.38,
+    "wick_ratio": 0.20844075363906914,
+    "recovery_by_window": {
+      "6": null,
+      "12": null,
+      "24": null,
+      "1": 0.1989
+    },
+    "recovery_fraction_detail": {
+      "6": "pending (4.1h elapsed; need 6h)",
+      "12": "pending (4.1h elapsed; need 12h)",
+      "24": "pending (4.1h elapsed; need 24h)"
+    },
+    "candles": [
+      {
+        "t_open": "2026-12-03T06:00:00.000Z",
+        "t_close": "2026-12-03T06:59:59.999Z",
+        "open": 56777.66536358665,
+        "high": 57502.60825873286,
+        "low": 56082.27300428959,
+        "close": 56926.23333192384,
+        "volume_24h": 35714990971.61,
+        "market_cap": 1145225937466.56,
+        "t_high": "2026-12-03T06:39:00.000Z",
+        "t_low": "2026-12-03T06:17:00.000Z"
+      },
+      {
+        "t_open": "2026-12-03T07:00:00.000Z",
+        "t_close": "2026-12-03T07:59:59.999Z",
+        "open": 56926.23333192384,
+        "high": 57010.14436571108,
+        "low": 55795.541375223125,
+        "close": 56094.67437857827,
+        "volume_24h": 40277855856.65,
+        "market_cap": 1126579892143.44,
+        "t_high": "2026-12-03T07:00:00.000Z",
+        "t_low": "2026-12-03T07:32:00.000Z"
+      },
+      {
+        "t_open": "2026-12-03T08:00:00.000Z",
+        "t_close": "2026-12-03T08:59:59.999Z",
+        "open": 56094.67437857827,
+        "high": 56352.47468343248,
+        "low": 55814.07852995062,
+        "close": 55821.67687482628,
+        "volume_24h": 40434603797.17,
+        "market_cap": 1123761387839.93,
+        "t_high": "2026-12-03T08:19:00.000Z",
+        "t_low": "2026-12-03T08:59:00.000Z"
+      },
+      {
+        "t_open": "2026-12-03T09:00:00.000Z",
+        "t_close": "2026-12-03T09:59:59.999Z",
+        "open": 55821.67687482628,
+        "high": 55877.53582708273,
+        "low": 52103.532766269156,
+        "close": 52890.18880850129,
+        "volume_24h": 54403302268.38,
+        "market_cap": 1063854118340.18,
+        "t_high": "2026-12-03T09:08:00.000Z",
+        "t_low": "2026-12-03T09:54:00.000Z"
+      },
+      {
+        "t_open": "2026-12-03T10:00:00.000Z",
+        "t_close": "2026-12-03T10:59:59.999Z",
+        "open": 52890.18880850129,
+        "high": 53943.5669718109,
+        "low": 52753.26510142043,
+        "close": 52854.26351678229,
+        "volume_24h": 63733218703.41,
+        "market_cap": 1062583779847.57,
+        "t_high": "2026-12-03T10:11:00.000Z",
+        "t_low": "2026-12-03T10:01:00.000Z"
+      },
+      {
+        "t_open": "2026-12-03T11:00:00.000Z",
+        "t_close": "2026-12-03T11:59:59.999Z",
+        "open": 52854.26351678229,
+        "high": 53082.93699931473,
+        "low": 52370.27803804889,
+        "close": 52390.21490552962,
+        "volume_24h": 68827222033.9,
+        "market_cap": 1055701634077.86,
+        "t_high": "2026-12-03T11:20:00.000Z",
+        "t_low": "2026-12-03T11:59:00.000Z"
+      },
+      {
+        "t_open": "2026-12-03T12:00:00.000Z",
+        "t_close": "2026-12-03T12:59:59.999Z",
+        "open": 52390.21490552962,
+        "high": 52453.6317311086,
+        "low": 50785.41397382963,
+        "close": 51318.03306308772,
+        "volume_24h": 80370097023.66,
+        "market_cap": 1032251856419.95,
+        "t_high": "2026-12-03T12:03:00.000Z",
+        "t_low": "2026-12-03T12:55:00.000Z"
+      },
+      {
+        "t_open": "2026-12-03T13:00:00.000Z",
+        "t_close": "2026-12-03T13:59:59.999Z",
+        "open": 51318.03306308772,
+        "high": 52700.48951274515,
+        "low": 51302.90780371931,
+        "close": 52448.388171552906,
+        "volume_24h": 89312091883.65,
+        "market_cap": 1053223352537.17,
+        "t_high": "2026-12-03T13:52:00.000Z",
+        "t_low": "2026-12-03T13:00:00.000Z"
+      }
+    ],
+    "features": {
+      "snapshot_captured_at": "2026-12-03T14:47:22.956804+00:00",
+      "snapshot_lag_hours": 4.89,
+      "liq_window_used": "24h",
+      "long_liq_usd": 2460015128.46,
+      "short_liq_usd": 162538078.43,
+      "total_liq_usd": 2622553206.9,
+      "long_share": 0.938,
+      "liq_share_of_vol": 0.0452,
+      "total_open_interest": 88295399838.16,
+      "oi_change_pct": null,
+      "funding_rate": 1.1679261645591513e-05,
+      "index_basis": 8.233876499499999e-05,
+      "wick_ratio": 0.2084,
+      "recovery_1h": 0.1989,
+      "receipt_ids": [
+        "20261203T144722Z:liquidations_crypto",
+        "20261203T144722Z:derivs_pairs_BTC"
+      ],
+      "missing_reasons": []
+    },
+    "verdict": {
+      "event_id": "BTC_20261203T095400",
+      "verdict": "LEVERAGE FLUSH",
+      "rule_triggered": "long_share (93.8% >= 65%) AND liq_vol_share (4.52% >= 1.50%)",
+      "headline": "Forced long cascade: $2.46B long liquidations (93.8% of 24h liquidations, 4.52% of 24h volume).",
+      "evidence_rows": [
+        {
+          "metric": "Long Liquidations (24h)",
+          "value": "$2.46B / $2.62B (93.8% longs)",
+          "interpretation": "Longs absorbed the bulk of forced closures",
+          "receipt_id": "20261203T144722Z:liquidations_crypto"
+        },
+        {
+          "metric": "Liquidation / Volume (24h)",
+          "value": "4.52% (24h vol $54.40B)",
+          "interpretation": "High forced-selling share relative to traded volume",
+          "receipt_id": "20261203T144722Z:liquidations_crypto"
+        },
+        {
+          "metric": "Perps OI & Funding",
+          "value": "$88.30B, funding +0.0012%",
+          "interpretation": "Volume-weighted perpetual positioning across CMC-tracked venues",
+          "receipt_id": "20261203T144722Z:derivs_pairs_BTC"
+        },
+        {
+          "metric": "6h Recovery / Wick",
+          "value": "pending (4.1h elapsed; need 6h) | wick 21%",
+          "interpretation": "Post-trough retracement division and intrabar rebound ratio",
+          "receipt_id": "20261203T144722Z:ohlcv_1h_BTC"
+        }
+      ],
+      "receipt_ids": [
+        "20261203T144722Z:ohlcv_1h_BTC",
+        "20261203T144722Z:liquidations_crypto",
+        "20261203T144722Z:derivs_pairs_BTC"
+      ]
+    }
+  },
+  {
+    "event_id": "ETH_20261203T095400",
+    "crypto_id": 1027,
+    "symbol": "ETH",
+    "threshold_pct": 3.0,
+    "t_start": "2026-12-03T09:00:00.000Z",
+    "t_trough": "2026-12-03T09:54:00.000Z",
+    "t_end": "2026-12-03T09:59:59.999Z",
+    "peak_price": 1569.776577,
+    "trough_price": 1505.179103,
+    "close_price": 1527.579775,
+    "drawdown_pct": 4.12,
+    "volume_24h_at_trough": 15694485533.66,
+    "wick_ratio": 0.3467731879823876,
+    "recovery_by_window": {
+      "6": null,
+      "12": null,
+      "24": null,
+      "1": 0.2193
+    },
+    "recovery_fraction_detail": {
+      "6": "pending (4.1h elapsed; need 6h)",
+      "12": "pending (4.1h elapsed; need 12h)",
+      "24": "pending (4.1h elapsed; need 24h)"
+    },
+    "candles": [
+      {
+        "t_open": "2026-12-03T06:00:00.000Z",
+        "t_close": "2026-12-03T06:59:59.999Z",
+        "open": 1581.7620624088513,
+        "high": 1606.1007304949983,
+        "low": 1568.4407246193916,
+        "close": 1593.7141540505984,
+        "volume_24h": 11195167705.63,
+        "market_cap": 194803816047.7,
+        "t_high": "2026-12-03T06:39:00.000Z",
+        "t_low": "2026-12-03T06:17:00.000Z"
+      },
+      {
+        "t_open": "2026-12-03T07:00:00.000Z",
+        "t_close": "2026-12-03T07:59:59.999Z",
+        "open": 1593.7141540505984,
+        "high": 1596.2520447336146,
+        "low": 1567.8513617411763,
+        "close": 1575.258175698312,
+        "volume_24h": 12152389936.78,
+        "market_cap": 192294014728.32,
+        "t_high": "2026-12-03T07:00:00.000Z",
+        "t_low": "2026-12-03T07:32:00.000Z"
+      },
+      {
+        "t_open": "2026-12-03T08:00:00.000Z",
+        "t_close": "2026-12-03T08:59:59.999Z",
+        "open": 1575.258175698312,
+        "high": 1582.7537295595644,
+        "low": 1566.2194578203882,
+        "close": 1567.025571729045,
+        "volume_24h": 11825671690.9,
+        "market_cap": 191659216499.9,
+        "t_high": "2026-12-03T08:19:00.000Z",
+        "t_low": "2026-12-03T08:59:00.000Z"
+      },
+      {
+        "t_open": "2026-12-03T09:00:00.000Z",
+        "t_close": "2026-12-03T09:59:59.999Z",
+        "open": 1567.025571729045,
+        "high": 1569.7765774776412,
+        "low": 1505.1791033707798,
+        "close": 1527.5797754024259,
+        "volume_24h": 15694485533.66,
+        "market_cap": 186955188013.63,
+        "t_high": "2026-12-03T09:09:00.000Z",
+        "t_low": "2026-12-03T09:54:00.000Z"
+      },
+      {
+        "t_open": "2026-12-03T10:00:00.000Z",
+        "t_close": "2026-12-03T10:59:59.999Z",
+        "open": 1527.5797754024259,
+        "high": 1542.3391384960423,
+        "low": 1517.905171396327,
+        "close": 1519.3425847266624,
+        "volume_24h": 16654867574.6,
+        "market_cap": 185699706821.65,
+        "t_high": "2026-12-03T10:09:00.000Z",
+        "t_low": "2026-12-03T10:59:00.000Z"
+      },
+      {
+        "t_open": "2026-12-03T11:00:00.000Z",
+        "t_close": "2026-12-03T11:59:59.999Z",
+        "open": 1519.3425847266624,
+        "high": 1528.8470967994788,
+        "low": 1512.7685432011237,
+        "close": 1518.7838731369961,
+        "volume_24h": 17955834954.55,
+        "market_cap": 185823018536.7,
+        "t_high": "2026-12-03T11:20:00.000Z",
+        "t_low": "2026-12-03T11:10:00.000Z"
+      },
+      {
+        "t_open": "2026-12-03T12:00:00.000Z",
+        "t_close": "2026-12-03T12:59:59.999Z",
+        "open": 1518.7838731369961,
+        "high": 1520.238807662044,
+        "low": 1480.2126120713021,
+        "close": 1506.2820959526798,
+        "volume_24h": 21292925692.78,
+        "market_cap": 184157569592.1,
+        "t_high": "2026-12-03T12:04:00.000Z",
+        "t_low": "2026-12-03T12:14:00.000Z"
+      },
+      {
+        "t_open": "2026-12-03T13:00:00.000Z",
+        "t_close": "2026-12-03T13:59:59.999Z",
+        "open": 1506.2820959526798,
+        "high": 1553.537932027784,
+        "low": 1506.2820959526798,
+        "close": 1547.0836703011935,
+        "volume_24h": 23390728705.39,
+        "market_cap": 188814731941.08,
+        "t_high": "2026-12-03T13:52:00.000Z",
+        "t_low": "2026-12-03T13:00:00.000Z"
+      }
+    ],
+    "features": {
+      "snapshot_captured_at": "2026-12-03T14:47:22.956804+00:00",
+      "snapshot_lag_hours": 4.89,
+      "liq_window_used": "24h",
+      "long_liq_usd": 398788413.11,
+      "short_liq_usd": 60222890.92,
+      "total_liq_usd": 459011304.03,
+      "long_share": 0.8688,
+      "liq_share_of_vol": 0.0254,
+      "total_open_interest": 71440911854.85,
+      "oi_change_pct": null,
+      "funding_rate": 2.750650249881468e-05,
+      "index_basis": -2.2772933045e-05,
+      "wick_ratio": 0.3468,
+      "recovery_1h": 0.2193,
+      "receipt_ids": [
+        "20261203T144722Z:liquidations_crypto",
+        "20261203T144722Z:derivs_pairs_ETH"
+      ],
+      "missing_reasons": []
+    },
+    "verdict": {
+      "event_id": "ETH_20261203T095400",
+      "verdict": "LEVERAGE FLUSH",
+      "rule_triggered": "long_share (86.9% >= 65%) AND liq_vol_share (2.54% >= 1.50%)",
+      "headline": "Forced long cascade: $398.79M long liquidations (86.9% of 24h liquidations, 2.54% of 24h volume).",
+      "evidence_rows": [
+        {
+          "metric": "Long Liquidations (24h)",
+          "value": "$398.79M / $459.01M (86.9% longs)",
+          "interpretation": "Longs absorbed the bulk of forced closures",
+          "receipt_id": "20261203T144722Z:liquidations_crypto"
+        },
+        {
+          "metric": "Liquidation / Volume (24h)",
+          "value": "2.54% (24h vol $15.69B)",
+          "interpretation": "High forced-selling share relative to traded volume",
+          "receipt_id": "20261203T144722Z:liquidations_crypto"
+        },
+        {
+          "metric": "Perps OI & Funding",
+          "value": "$71.44B, funding +0.0028%",
+          "interpretation": "Volume-weighted perpetual positioning across CMC-tracked venues",
+          "receipt_id": "20261203T144722Z:derivs_pairs_ETH"
+        },
+        {
+          "metric": "6h Recovery / Wick",
+          "value": "pending (4.1h elapsed; need 6h) | wick 35%",
+          "interpretation": "Post-trough retracement division and intrabar rebound ratio",
+          "receipt_id": "20261203T144722Z:ohlcv_1h_ETH"
+        }
+      ],
+      "receipt_ids": [
+        "20261203T144722Z:ohlcv_1h_ETH",
+        "20261203T144722Z:liquidations_crypto",
+        "20261203T144722Z:derivs_pairs_ETH"
+      ]
+    }
+  },
+  {
+    "event_id": "ETH_20261203T055900",
+    "crypto_id": 1027,
+    "symbol": "ETH",
+    "threshold_pct": 3.0,
+    "t_start": "2026-12-03T05:00:00.000Z",
+    "t_trough": "2026-12-03T05:59:00.000Z",
+    "t_end": "2026-12-03T05:59:59.999Z",
+    "peak_price": 1647.238902,
+    "trough_price": 1580.822543,
+    "close_price": 1581.762062,
+    "drawdown_pct": 4.03,
+    "volume_24h_at_trough": 9381496374.79,
+    "wick_ratio": 0.01414590598470851,
+    "recovery_by_window": {
+      "6": 0.3806,
+      "12": null,
+      "24": null,
+      "1": 0.1941
+    },
+    "recovery_fraction_detail": {
+      "6": "$25.28 / $66.42 = 38.1% (peak rebound $1,606.10 from $1,580.82)",
+      "12": "pending (8.0h elapsed; need 12h)",
+      "24": "pending (8.0h elapsed; need 24h)"
+    },
+    "candles": [
+      {
+        "t_open": "2026-12-03T02:00:00.000Z",
+        "t_close": "2026-12-03T02:59:59.999Z",
+        "open": 1665.4758331641488,
+        "high": 1668.3796111567854,
+        "low": 1657.5976643202082,
+        "close": 1657.9608370847232,
+        "volume_24h": 8108619007.28,
+        "market_cap": 202787520843.75,
+        "t_high": "2026-12-03T02:09:00.000Z",
+        "t_low": "2026-12-03T02:56:00.000Z"
+      },
+      {
+        "t_open": "2026-12-03T03:00:00.000Z",
+        "t_close": "2026-12-03T03:59:59.999Z",
+        "open": 1657.9608370847232,
+        "high": 1663.440350758676,
+        "low": 1656.8245662696947,
+        "close": 1661.1089359284442,
+        "volume_24h": 8044667642.74,
+        "market_cap": 202978953974.03,
+        "t_high": "2026-12-03T03:52:00.000Z",
+        "t_low": "2026-12-03T03:00:00.000Z"
+      },
+      {
+        "t_open": "2026-12-03T04:00:00.000Z",
+        "t_close": "2026-12-03T04:59:59.999Z",
+        "open": 1661.1089359284442,
+        "high": 1664.2458898317607,
+        "low": 1644.1029003708782,
+        "close": 1644.840231125621,
+        "volume_24h": 8053485302.84,
+        "market_cap": 201062065231.83,
+        "t_high": "2026-12-03T04:04:00.000Z",
+        "t_low": "2026-12-03T04:58:00.000Z"
+      },
+      {
+        "t_open": "2026-12-03T05:00:00.000Z",
+        "t_close": "2026-12-03T05:59:59.999Z",
+        "open": 1644.840231125621,
+        "high": 1647.2389024278468,
+        "low": 1580.8225428301355,
+        "close": 1581.7620624088513,
+        "volume_24h": 9381496374.79,
+        "market_cap": 193612255667.39,
+        "t_high": "2026-12-03T05:09:00.000Z",
+        "t_low": "2026-12-03T05:59:00.000Z"
+      },
+      {
+        "t_open": "2026-12-03T06:00:00.000Z",
+        "t_close": "2026-12-03T06:59:59.999Z",
+        "open": 1581.7620624088513,
+        "high": 1606.1007304949983,
+        "low": 1568.4407246193916,
+        "close": 1593.7141540505984,
+        "volume_24h": 11195167705.63,
+        "market_cap": 194803816047.7,
+        "t_high": "2026-12-03T06:39:00.000Z",
+        "t_low": "2026-12-03T06:17:00.000Z"
+      },
+      {
+        "t_open": "2026-12-03T07:00:00.000Z",
+        "t_close": "2026-12-03T07:59:59.999Z",
+        "open": 1593.7141540505984,
+        "high": 1596.2520447336146,
+        "low": 1567.8513617411763,
+        "close": 1575.258175698312,
+        "volume_24h": 12152389936.78,
+        "market_cap": 192294014728.32,
+        "t_high": "2026-12-03T07:00:00.000Z",
+        "t_low": "2026-12-03T07:32:00.000Z"
+      },
+      {
+        "t_open": "2026-12-03T08:00:00.000Z",
+        "t_close": "2026-12-03T08:59:59.999Z",
+        "open": 1575.258175698312,
+        "high": 1582.7537295595644,
+        "low": 1566.2194578203882,
+        "close": 1567.025571729045,
+        "volume_24h": 11825671690.9,
+        "market_cap": 191659216499.9,
+        "t_high": "2026-12-03T08:19:00.000Z",
+        "t_low": "2026-12-03T08:59:00.000Z"
+      },
+      {
+        "t_open": "2026-12-03T09:00:00.000Z",
+        "t_close": "2026-12-03T09:59:59.999Z",
+        "open": 1567.025571729045,
+        "high": 1569.7765774776412,
+        "low": 1505.1791033707798,
+        "close": 1527.5797754024259,
+        "volume_24h": 15694485533.66,
+        "market_cap": 186955188013.63,
+        "t_high": "2026-12-03T09:09:00.000Z",
+        "t_low": "2026-12-03T09:54:00.000Z"
+      },
+      {
+        "t_open": "2026-12-03T10:00:00.000Z",
+        "t_close": "2026-12-03T10:59:59.999Z",
+        "open": 1527.5797754024259,
+        "high": 1542.3391384960423,
+        "low": 1517.905171396327,
+        "close": 1519.3425847266624,
+        "volume_24h": 16654867574.6,
+        "market_cap": 185699706821.65,
+        "t_high": "2026-12-03T10:09:00.000Z",
+        "t_low": "2026-12-03T10:59:00.000Z"
+      },
+      {
+        "t_open": "2026-12-03T11:00:00.000Z",
+        "t_close": "2026-12-03T11:59:59.999Z",
+        "open": 1519.3425847266624,
+        "high": 1528.8470967994788,
+        "low": 1512.7685432011237,
+        "close": 1518.7838731369961,
+        "volume_24h": 17955834954.55,
+        "market_cap": 185823018536.7,
+        "t_high": "2026-12-03T11:20:00.000Z",
+        "t_low": "2026-12-03T11:10:00.000Z"
+      }
+    ],
+    "features": {
+      "snapshot_captured_at": "2026-12-03T14:47:22.956804+00:00",
+      "snapshot_lag_hours": 8.81,
+      "liq_window_used": "24h",
+      "long_liq_usd": 398788413.11,
+      "short_liq_usd": 60222890.92,
+      "total_liq_usd": 459011304.03,
+      "long_share": 0.8688,
+      "liq_share_of_vol": 0.0425,
+      "total_open_interest": 71440911854.85,
+      "oi_change_pct": null,
+      "funding_rate": 2.750650249881468e-05,
+      "index_basis": -2.2772933045e-05,
+      "wick_ratio": 0.0141,
+      "recovery_1h": 0.1941,
+      "receipt_ids": [
+        "20261203T144722Z:liquidations_crypto",
+        "20261203T144722Z:derivs_pairs_ETH"
+      ],
+      "missing_reasons": []
+    },
+    "verdict": {
+      "event_id": "ETH_20261203T055900",
+      "verdict": "LEVERAGE FLUSH",
+      "rule_triggered": "long_share (86.9% >= 65%) AND liq_vol_share (4.25% >= 1.50%)",
+      "headline": "Forced long cascade: $398.79M long liquidations (86.9% of 24h liquidations, 4.25% of 24h volume).",
+      "evidence_rows": [
+        {
+          "metric": "Long Liquidations (24h)",
+          "value": "$398.79M / $459.01M (86.9% longs)",
+          "interpretation": "Longs absorbed the bulk of forced closures",
+          "receipt_id": "20261203T144722Z:liquidations_crypto"
+        },
+        {
+          "metric": "Liquidation / Volume (24h)",
+          "value": "4.25% (24h vol $9.38B)",
+          "interpretation": "High forced-selling share relative to traded volume",
+          "receipt_id": "20261203T144722Z:liquidations_crypto"
+        },
+        {
+          "metric": "Perps OI & Funding",
+          "value": "$71.44B, funding +0.0028%",
+          "interpretation": "Volume-weighted perpetual positioning across CMC-tracked venues",
+          "receipt_id": "20261203T144722Z:derivs_pairs_ETH"
+        },
+        {
+          "metric": "6h Recovery / Wick",
+          "value": "$25.28 / $66.42 = 38.1% (peak rebound $1,606.10 from $1,580.82) | wick 1%",
+          "interpretation": "Post-trough retracement division and intrabar rebound ratio",
+          "receipt_id": "20261203T144722Z:ohlcv_1h_ETH"
+        }
+      ],
+      "receipt_ids": [
+        "20261203T144722Z:ohlcv_1h_ETH",
+        "20261203T144722Z:liquidations_crypto",
+        "20261203T144722Z:derivs_pairs_ETH"
+      ]
+    }
+  },
+  {
+    "event_id": "HYPE_20261203T055900",
+    "crypto_id": 32196,
+    "symbol": "HYPE",
+    "threshold_pct": 3.0,
+    "t_start": "2026-12-03T05:00:00.000Z",
+    "t_trough": "2026-12-03T05:59:00.000Z",
+    "t_end": "2026-12-03T05:59:59.999Z",
+    "peak_price": 63.889005,
+    "trough_price": 61.389224,
+    "close_price": 61.419744,
+    "drawdown_pct": 3.91,
+    "volume_24h_at_trough": 996780989.24,
+    "wick_ratio": 0.012209180262094478,
+    "recovery_by_window": {
+      "6": 0.4102,
+      "12": null,
+      "24": null,
+      "1": 0.2656
+    },
+    "recovery_fraction_detail": {
+      "6": "$1.03 / $2.50 = 41.0% (peak rebound $62.41 from $61.39)",
+      "12": "pending (8.0h elapsed; need 12h)",
+      "24": "pending (8.0h elapsed; need 24h)"
+    },
+    "candles": [
+      {
+        "t_open": "2026-12-03T02:00:00.000Z",
+        "t_close": "2026-12-03T02:59:59.999Z",
+        "open": 63.87563945035645,
+        "high": 64.05536347088089,
+        "low": 63.54317207943544,
+        "close": 63.78529658191639,
+        "volume_24h": 857677929.28,
+        "market_cap": 16049012449.14,
+        "t_high": "2026-12-03T02:09:00.000Z",
+        "t_low": "2026-12-03T02:33:00.000Z"
+      },
+      {
+        "t_open": "2026-12-03T03:00:00.000Z",
+        "t_close": "2026-12-03T03:59:59.999Z",
+        "open": 63.78529658191639,
+        "high": 64.75310064936936,
+        "low": 63.66517364418746,
+        "close": 64.65812009457905,
+        "volume_24h": 864714681.7,
+        "market_cap": 16265996910.26,
+        "t_high": "2026-12-03T03:50:00.000Z",
+        "t_low": "2026-12-03T03:06:00.000Z"
+      },
+      {
+        "t_open": "2026-12-03T04:00:00.000Z",
+        "t_close": "2026-12-03T04:59:59.999Z",
+        "open": 64.65812009457905,
+        "high": 64.97088140093328,
+        "low": 63.88729365384799,
+        "close": 63.88729365384799,
+        "volume_24h": 878062994.32,
+        "market_cap": 16072840720.22,
+        "t_high": "2026-12-03T04:18:00.000Z",
+        "t_low": "2026-12-03T04:59:00.000Z"
+      },
+      {
+        "t_open": "2026-12-03T05:00:00.000Z",
+        "t_close": "2026-12-03T05:59:59.999Z",
+        "open": 63.88729365384799,
+        "high": 63.88900539806093,
+        "low": 61.38922374553383,
+        "close": 61.41974403034541,
+        "volume_24h": 996780989.24,
+        "market_cap": 15433247788.11,
+        "t_high": "2026-12-03T05:00:00.000Z",
+        "t_low": "2026-12-03T05:59:00.000Z"
+      },
+      {
+        "t_open": "2026-12-03T06:00:00.000Z",
+        "t_close": "2026-12-03T06:59:59.999Z",
+        "open": 61.41974403034541,
+        "high": 62.41473878615674,
+        "low": 60.539020167246925,
+        "close": 62.05326959897358,
+        "volume_24h": 1118362146.34,
+        "market_cap": 15585519316.84,
+        "t_high": "2026-12-03T06:34:00.000Z",
+        "t_low": "2026-12-03T06:18:00.000Z"
+      },
+      {
+        "t_open": "2026-12-03T07:00:00.000Z",
+        "t_close": "2026-12-03T07:59:59.999Z",
+        "open": 62.05326959897358,
+        "high": 62.18735753691809,
+        "low": 60.7743580837745,
+        "close": 61.317462674766105,
+        "volume_24h": 1191202080.11,
+        "market_cap": 15392088091.05,
+        "t_high": "2026-12-03T07:03:00.000Z",
+        "t_low": "2026-12-03T07:33:00.000Z"
+      },
+      {
+        "t_open": "2026-12-03T08:00:00.000Z",
+        "t_close": "2026-12-03T08:59:59.999Z",
+        "open": 61.317462674766105,
+        "high": 61.70115745753382,
+        "low": 61.183190510937685,
+        "close": 61.28717797517007,
+        "volume_24h": 1208863378.05,
+        "market_cap": 15398784606.95,
+        "t_high": "2026-12-03T08:45:00.000Z",
+        "t_low": "2026-12-03T08:34:00.000Z"
+      },
+      {
+        "t_open": "2026-12-03T09:00:00.000Z",
+        "t_close": "2026-12-03T09:59:59.999Z",
+        "open": 61.28717797517007,
+        "high": 61.38237076677151,
+        "low": 59.61431136565534,
+        "close": 59.863446413521004,
+        "volume_24h": 1337349626.98,
+        "market_cap": 15032767698.95,
+        "t_high": "2026-12-03T09:10:00.000Z",
+        "t_low": "2026-12-03T09:54:00.000Z"
+      },
+      {
+        "t_open": "2026-12-03T10:00:00.000Z",
+        "t_close": "2026-12-03T10:59:59.999Z",
+        "open": 59.863446413521004,
+        "high": 60.73484802249681,
+        "low": 59.83819425715205,
+        "close": 60.012480523278086,
+        "volume_24h": 1495000831.6,
+        "market_cap": 15075881092.71,
+        "t_high": "2026-12-03T10:27:00.000Z",
+        "t_low": "2026-12-03T10:00:00.000Z"
+      },
+      {
+        "t_open": "2026-12-03T11:00:00.000Z",
+        "t_close": "2026-12-03T11:59:59.999Z",
+        "open": 60.012480523278086,
+        "high": 60.053374009203615,
+        "low": 59.051105974185816,
+        "close": 59.051105974185816,
+        "volume_24h": 1557743703.17,
+        "market_cap": 14842396110.53,
+        "t_high": "2026-12-03T11:02:00.000Z",
+        "t_low": "2026-12-03T11:59:00.000Z"
+      }
+    ],
+    "features": {
+      "snapshot_captured_at": "2026-12-03T14:47:22.956804+00:00",
+      "snapshot_lag_hours": 8.81,
+      "liq_window_used": "24h",
+      "long_liq_usd": 18738729.43,
+      "short_liq_usd": 1880365.77,
+      "total_liq_usd": 20619095.2,
+      "long_share": 0.9088,
+      "liq_share_of_vol": 0.0188,
+      "total_open_interest": 3995275962.03,
+      "oi_change_pct": null,
+      "funding_rate": 3.084795564228393e-05,
+      "index_basis": 0.00024384851807,
+      "wick_ratio": 0.0122,
+      "recovery_1h": 0.2656,
+      "receipt_ids": [
+        "20261203T144722Z:liquidations_crypto",
+        "20261203T144722Z:derivs_pairs_HYPE"
+      ],
+      "missing_reasons": []
+    },
+    "verdict": {
+      "event_id": "HYPE_20261203T055900",
+      "verdict": "LEVERAGE FLUSH",
+      "rule_triggered": "long_share (90.9% >= 65%) AND liq_vol_share (1.88% >= 1.50%)",
+      "headline": "Forced long cascade: $18.74M long liquidations (90.9% of 24h liquidations, 1.88% of 24h volume).",
+      "evidence_rows": [
+        {
+          "metric": "Long Liquidations (24h)",
+          "value": "$18.74M / $20.62M (90.9% longs)",
+          "interpretation": "Longs absorbed the bulk of forced closures",
+          "receipt_id": "20261203T144722Z:liquidations_crypto"
+        },
+        {
+          "metric": "Liquidation / Volume (24h)",
+          "value": "1.88% (24h vol $996.78M)",
+          "interpretation": "High forced-selling share relative to traded volume",
+          "receipt_id": "20261203T144722Z:liquidations_crypto"
+        },
+        {
+          "metric": "Perps OI & Funding",
+          "value": "$4.00B, funding +0.0031%",
+          "interpretation": "Volume-weighted perpetual positioning across CMC-tracked venues",
+          "receipt_id": "20261203T144722Z:derivs_pairs_HYPE"
+        },
+        {
+          "metric": "6h Recovery / Wick",
+          "value": "$1.03 / $2.50 = 41.0% (peak rebound $62.41 from $61.39) | wick 1%",
+          "interpretation": "Post-trough retracement division and intrabar rebound ratio",
+          "receipt_id": "20261203T144722Z:ohlcv_1h_HYPE"
+        }
+      ],
+      "receipt_ids": [
+        "20261203T144722Z:ohlcv_1h_HYPE",
+        "20261203T144722Z:liquidations_crypto",
+        "20261203T144722Z:derivs_pairs_HYPE"
+      ]
+    }
+  },
+  {
+    "event_id": "SOL_20261203T055900",
+    "crypto_id": 5426,
+    "symbol": "SOL",
+    "threshold_pct": 3.0,
+    "t_start": "2026-12-03T05:00:00.000Z",
+    "t_trough": "2026-12-03T05:59:00.000Z",
+    "t_end": "2026-12-03T05:59:59.999Z",
+    "peak_price": 70.589598,
+    "trough_price": 67.858824,
+    "close_price": 67.863506,
+    "drawdown_pct": 3.87,
+    "volume_24h_at_trough": 2718309933.9,
+    "wick_ratio": 0.001714507588816119,
+    "recovery_by_window": {
+      "6": 0.1902,
+      "12": null,
+      "24": null,
+      "1": 0.0
+    },
+    "recovery_fraction_detail": {
+      "6": "$0.52 / $2.73 = 19.0% (peak rebound $68.38 from $67.86)",
+      "12": "pending (8.0h elapsed; need 12h)",
+      "24": "pending (8.0h elapsed; need 24h)"
+    },
+    "candles": [
+      {
+        "t_open": "2026-12-03T02:00:00.000Z",
+        "t_close": "2026-12-03T02:59:59.999Z",
+        "open": 71.28010008652943,
+        "high": 71.30387096297176,
+        "low": 70.95862856916459,
+        "close": 70.97044248464725,
+        "volume_24h": 2258245479.93,
+        "market_cap": 42079432692.62,
+        "t_high": "2026-12-03T02:09:00.000Z",
+        "t_low": "2026-12-03T02:39:00.000Z"
+      },
+      {
+        "t_open": "2026-12-03T03:00:00.000Z",
+        "t_close": "2026-12-03T03:59:59.999Z",
+        "open": 70.97044248464725,
+        "high": 71.22465758494448,
+        "low": 70.91267982367377,
+        "close": 71.1738433220091,
+        "volume_24h": 2276388288.14,
+        "market_cap": 42192187511.07,
+        "t_high": "2026-12-03T03:53:00.000Z",
+        "t_low": "2026-12-03T03:06:00.000Z"
+      },
+      {
+        "t_open": "2026-12-03T04:00:00.000Z",
+        "t_close": "2026-12-03T04:59:59.999Z",
+        "open": 71.1738433220091,
+        "high": 71.28135992953328,
+        "low": 70.58708130148783,
+        "close": 70.5895980021896,
+        "volume_24h": 2299213579.45,
+        "market_cap": 41855633492.43,
+        "t_high": "2026-12-03T04:04:00.000Z",
+        "t_low": "2026-12-03T04:59:00.000Z"
+      },
+      {
+        "t_open": "2026-12-03T05:00:00.000Z",
+        "t_close": "2026-12-03T05:59:59.999Z",
+        "open": 70.5895980021896,
+        "high": 70.5895980021896,
+        "low": 67.85882436292863,
+        "close": 67.86350629505648,
+        "volume_24h": 2718309933.9,
+        "market_cap": 40238530428.15,
+        "t_high": "2026-12-03T05:00:00.000Z",
+        "t_low": "2026-12-03T05:59:00.000Z"
+      },
+      {
+        "t_open": "2026-12-03T06:00:00.000Z",
+        "t_close": "2026-12-03T06:59:59.999Z",
+        "open": 67.86350629505648,
+        "high": 68.37823307846709,
+        "low": 67.1071421756594,
+        "close": 67.71490785173243,
+        "volume_24h": 3134567492.1,
+        "market_cap": 40151117266.27,
+        "t_high": "2026-12-03T06:39:00.000Z",
+        "t_low": "2026-12-03T06:18:00.000Z"
+      },
+      {
+        "t_open": "2026-12-03T07:00:00.000Z",
+        "t_close": "2026-12-03T07:59:59.999Z",
+        "open": 67.71490785173243,
+        "high": 67.71490785173243,
+        "low": 66.29253317645804,
+        "close": 66.93746687166195,
+        "volume_24h": 3527758278.87,
+        "market_cap": 39678579461.57,
+        "t_high": "2026-12-03T07:00:00.000Z",
+        "t_low": "2026-12-03T07:33:00.000Z"
+      },
+      {
+        "t_open": "2026-12-03T08:00:00.000Z",
+        "t_close": "2026-12-03T08:59:59.999Z",
+        "open": 66.93746687166195,
+        "high": 67.1458509319555,
+        "low": 66.73127821429351,
+        "close": 66.88969866047768,
+        "volume_24h": 3682395488.15,
+        "market_cap": 39663592790.92,
+        "t_high": "2026-12-03T08:45:00.000Z",
+        "t_low": "2026-12-03T08:17:00.000Z"
+      },
+      {
+        "t_open": "2026-12-03T09:00:00.000Z",
+        "t_close": "2026-12-03T09:59:59.999Z",
+        "open": 66.88969866047768,
+        "high": 66.91194156984996,
+        "low": 64.60566563423383,
+        "close": 65.07471781032952,
+        "volume_24h": 4456515934.75,
+        "market_cap": 38561372884.68,
+        "t_high": "2026-12-03T09:09:00.000Z",
+        "t_low": "2026-12-03T09:54:00.000Z"
+      },
+      {
+        "t_open": "2026-12-03T10:00:00.000Z",
+        "t_close": "2026-12-03T10:59:59.999Z",
+        "open": 65.07471781032952,
+        "high": 65.87311595693502,
+        "low": 64.4650258551461,
+        "close": 64.4800378650004,
+        "volume_24h": 4879647274.44,
+        "market_cap": 38235526777.34,
+        "t_high": "2026-12-03T10:11:00.000Z",
+        "t_low": "2026-12-03T10:57:00.000Z"
+      },
+      {
+        "t_open": "2026-12-03T11:00:00.000Z",
+        "t_close": "2026-12-03T11:59:59.999Z",
+        "open": 64.4800378650004,
+        "high": 64.56651221531605,
+        "low": 64.1720054201605,
+        "close": 64.17510700530302,
+        "volume_24h": 5103206381.4,
+        "market_cap": 38065544123.82,
+        "t_high": "2026-12-03T11:50:00.000Z",
+        "t_low": "2026-12-03T11:39:00.000Z"
+      }
+    ],
+    "features": {
+      "snapshot_captured_at": "2026-12-03T14:47:22.956804+00:00",
+      "snapshot_lag_hours": 8.81,
+      "liq_window_used": "24h",
+      "long_liq_usd": 60029814.95,
+      "short_liq_usd": 5976158.61,
+      "total_liq_usd": 66005973.56,
+      "long_share": 0.9095,
+      "liq_share_of_vol": 0.0221,
+      "total_open_interest": 11705291668.5,
+      "oi_change_pct": null,
+      "funding_rate": -8.628198878225538e-05,
+      "index_basis": 0.00015773937026,
+      "wick_ratio": 0.0017,
+      "recovery_1h": 0.0,
+      "receipt_ids": [
+        "20261203T144722Z:liquidations_crypto",
+        "20261203T144722Z:derivs_pairs_SOL"
+      ],
+      "missing_reasons": []
+    },
+    "verdict": {
+      "event_id": "SOL_20261203T055900",
+      "verdict": "LEVERAGE FLUSH",
+      "rule_triggered": "long_share (91.0% >= 65%) AND liq_vol_share (2.21% >= 1.50%)",
+      "headline": "Forced long cascade: $60.03M long liquidations (91.0% of 24h liquidations, 2.21% of 24h volume).",
+      "evidence_rows": [
+        {
+          "metric": "Long Liquidations (24h)",
+          "value": "$60.03M / $66.01M (91.0% longs)",
+          "interpretation": "Longs absorbed the bulk of forced closures",
+          "receipt_id": "20261203T144722Z:liquidations_crypto"
+        },
+        {
+          "metric": "Liquidation / Volume (24h)",
+          "value": "2.21% (24h vol $2.72B)",
+          "interpretation": "High forced-selling share relative to traded volume",
+          "receipt_id": "20261203T144722Z:liquidations_crypto"
+        },
+        {
+          "metric": "Perps OI & Funding",
+          "value": "$11.71B, funding -0.0086%",
+          "interpretation": "Volume-weighted perpetual positioning across CMC-tracked venues",
+          "receipt_id": "20261203T144722Z:derivs_pairs_SOL"
+        },
+        {
+          "metric": "6h Recovery / Wick",
+          "value": "$0.52 / $2.73 = 19.0% (peak rebound $68.38 from $67.86) | wick 0%",
+          "interpretation": "Post-trough retracement division and intrabar rebound ratio",
+          "receipt_id": "20261203T144722Z:ohlcv_1h_SOL"
+        }
+      ],
+      "receipt_ids": [
+        "20261203T144722Z:ohlcv_1h_SOL",
+        "20261203T144722Z:liquidations_crypto",
+        "20261203T144722Z:derivs_pairs_SOL"
+      ]
+    }
+  },
+  {
+    "event_id": "BNB_20261203T095800",
+    "crypto_id": 1839,
+    "symbol": "BNB",
+    "threshold_pct": 3.0,
+    "t_start": "2026-12-03T09:00:00.000Z",
+    "t_trough": "2026-12-03T09:58:00.000Z",
+    "t_end": "2026-12-03T09:59:59.999Z",
+    "peak_price": 534.266155,
+    "trough_price": 513.985762,
+    "close_price": 514.307376,
+    "drawdown_pct": 3.8,
+    "volume_24h_at_trough": 1204979626.11,
+    "wick_ratio": 0.015858360657711935,
+    "recovery_by_window": {
+      "6": null,
+      "12": null,
+      "24": null,
+      "1": 0.0
+    },
+    "recovery_fraction_detail": {
+      "6": "pending (4.0h elapsed; need 6h)",
+      "12": "pending (4.0h elapsed; need 12h)",
+      "24": "pending (4.0h elapsed; need 24h)"
+    },
+    "candles": [
+      {
+        "t_open": "2026-12-03T06:00:00.000Z",
+        "t_close": "2026-12-03T06:59:59.999Z",
+        "open": 542.4163994045252,
+        "high": 546.6397807636249,
+        "low": 537.9643727234937,
+        "close": 542.4986557587924,
+        "volume_24h": 949504383.59,
+        "market_cap": 71336725341.48,
+        "t_high": "2026-12-03T06:39:00.000Z",
+        "t_low": "2026-12-03T06:18:00.000Z"
+      },
+      {
+        "t_open": "2026-12-03T07:00:00.000Z",
+        "t_close": "2026-12-03T07:59:59.999Z",
+        "open": 542.4986557587924,
+        "high": 542.9354388547197,
+        "low": 534.6366457542381,
+        "close": 535.1279949870412,
+        "volume_24h": 995548546.95,
+        "market_cap": 70366989679.02,
+        "t_high": "2026-12-03T07:00:00.000Z",
+        "t_low": "2026-12-03T07:33:00.000Z"
+      },
+      {
+        "t_open": "2026-12-03T08:00:00.000Z",
+        "t_close": "2026-12-03T08:59:59.999Z",
+        "open": 535.1279949870412,
+        "high": 536.6816935540683,
+        "low": 534.058844917413,
+        "close": 534.2661551374438,
+        "volume_24h": 958258800.58,
+        "market_cap": 70269498007.29,
+        "t_high": "2026-12-03T08:25:00.000Z",
+        "t_low": "2026-12-03T08:48:00.000Z"
+      },
+      {
+        "t_open": "2026-12-03T09:00:00.000Z",
+        "t_close": "2026-12-03T09:59:59.999Z",
+        "open": 534.2661551374438,
+        "high": 534.2661551374438,
+        "low": 513.9857618506742,
+        "close": 514.307375641696,
+        "volume_24h": 1204979626.11,
+        "market_cap": 67635780109.62,
+        "t_high": "2026-12-03T09:00:00.000Z",
+        "t_low": "2026-12-03T09:58:00.000Z"
+      },
+      {
+        "t_open": "2026-12-03T10:00:00.000Z",
+        "t_close": "2026-12-03T10:59:59.999Z",
+        "open": 514.307375641696,
+        "high": 520.9487809056144,
+        "low": 511.6465603819312,
+        "close": 511.6862040365994,
+        "volume_24h": 1222554279.1,
+        "market_cap": 67287867283.41,
+        "t_high": "2026-12-03T10:11:00.000Z",
+        "t_low": "2026-12-03T10:59:00.000Z"
+      },
+      {
+        "t_open": "2026-12-03T11:00:00.000Z",
+        "t_close": "2026-12-03T11:59:59.999Z",
+        "open": 511.6862040365994,
+        "high": 513.2190094109483,
+        "low": 510.62618692414054,
+        "close": 510.91861390170766,
+        "volume_24h": 1371231746.84,
+        "market_cap": 67204532966.46,
+        "t_high": "2026-12-03T11:30:00.000Z",
+        "t_low": "2026-12-03T11:39:00.000Z"
+      },
+      {
+        "t_open": "2026-12-03T12:00:00.000Z",
+        "t_close": "2026-12-03T12:59:59.999Z",
+        "open": 510.91861390170766,
+        "high": 510.91861390170766,
+        "low": 500.55642639009466,
+        "close": 501.492390442119,
+        "volume_24h": 1525238621.63,
+        "market_cap": 65957641849.09,
+        "t_high": "2026-12-03T12:00:00.000Z",
+        "t_low": "2026-12-03T12:56:00.000Z"
+      },
+      {
+        "t_open": "2026-12-03T13:00:00.000Z",
+        "t_close": "2026-12-03T13:59:59.999Z",
+        "open": 501.492390442119,
+        "high": 511.914239179024,
+        "low": 501.40575119457924,
+        "close": 510.86272339016983,
+        "volume_24h": 1635861267.61,
+        "market_cap": 67182210290.78,
+        "t_high": "2026-12-03T13:54:00.000Z",
+        "t_low": "2026-12-03T13:00:00.000Z"
+      }
+    ],
+    "features": {
+      "snapshot_captured_at": "2026-12-03T14:47:22.956804+00:00",
+      "snapshot_lag_hours": 4.82,
+      "liq_window_used": "24h",
+      "long_liq_usd": 7447625.0,
+      "short_liq_usd": 268430.45,
+      "total_liq_usd": 7716055.45,
+      "long_share": 0.9652,
+      "liq_share_of_vol": 0.0062,
+      "total_open_interest": 5476754966.54,
+      "oi_change_pct": null,
+      "funding_rate": -4.434649209167384e-05,
+      "index_basis": -0.00038692197321,
+      "wick_ratio": 0.0159,
+      "recovery_1h": 0.0,
+      "receipt_ids": [
+        "20261203T144722Z:liquidations_crypto",
+        "20261203T144722Z:derivs_pairs_BNB"
+      ],
+      "missing_reasons": []
+    },
+    "verdict": {
+      "event_id": "BNB_20261203T095800",
+      "verdict": "SPOT-LED SELLING",
+      "rule_triggered": "liq_vol_share (0.62% < 1.50%) or balanced/low long dominance (96.5%)",
+      "headline": "Voluntary/spot-driven selloff: 24h long liquidations were 0.62% of volume and price did not snap back as a thin-book wick.",
+      "evidence_rows": [
+        {
+          "metric": "Long Liquidations (24h)",
+          "value": "$7.45M / $7.72M (96.5% longs)",
+          "interpretation": "Longs absorbed the bulk of forced closures",
+          "receipt_id": "20261203T144722Z:liquidations_crypto"
+        },
+        {
+          "metric": "Liquidation / Volume (24h)",
+          "value": "0.62% (24h vol $1.20B)",
+          "interpretation": "Modest forced-selling share; spot/discretionary flow dominated",
+          "receipt_id": "20261203T144722Z:liquidations_crypto"
+        },
+        {
+          "metric": "Perps OI & Funding",
+          "value": "$5.48B, funding -0.0044%",
+          "interpretation": "Volume-weighted perpetual positioning across CMC-tracked venues",
+          "receipt_id": "20261203T144722Z:derivs_pairs_BNB"
+        },
+        {
+          "metric": "6h Recovery / Wick",
+          "value": "pending (4.0h elapsed; need 6h) | wick 2%",
+          "interpretation": "Post-trough retracement division and intrabar rebound ratio",
+          "receipt_id": "20261203T144722Z:ohlcv_1h_BNB"
+        }
+      ],
+      "receipt_ids": [
+        "20261203T144722Z:ohlcv_1h_BNB",
+        "20261203T144722Z:liquidations_crypto",
+        "20261203T144722Z:derivs_pairs_BNB"
+      ]
+    }
+  },
+  {
+    "event_id": "ZEC_20261203T055800",
+    "crypto_id": 1437,
+    "symbol": "ZEC",
+    "threshold_pct": 3.0,
+    "t_start": "2026-12-03T05:00:00.000Z",
+    "t_trough": "2026-12-03T05:58:00.000Z",
+    "t_end": "2026-12-03T05:59:59.999Z",
+    "peak_price": 763.611742,
+    "trough_price": 734.955331,
+    "close_price": 735.400164,
+    "drawdown_pct": 3.75,
+    "volume_24h_at_trough": 643010116.66,
+    "wick_ratio": 0.01552297321913489,
+    "recovery_by_window": {
+      "6": 0.2005,
+      "12": null,
+      "24": null,
+      "1": 0.0
+    },
+    "recovery_fraction_detail": {
+      "6": "$5.75 / $28.66 = 20.1% (peak rebound $740.70 from $734.96)",
+      "12": "pending (8.0h elapsed; need 12h)",
+      "24": "pending (8.0h elapsed; need 24h)"
+    },
+    "candles": [
+      {
+        "t_open": "2026-12-03T02:00:00.000Z",
+        "t_close": "2026-12-03T02:59:59.999Z",
+        "open": 777.710273260904,
+        "high": 780.9137643519808,
+        "low": 777.0237356048485,
+        "close": 779.8757978736494,
+        "volume_24h": 612156923.29,
+        "market_cap": 13258313097.36,
+        "t_high": "2026-12-03T02:13:00.000Z",
+        "t_low": "2026-12-03T02:34:00.000Z"
+      },
+      {
+        "t_open": "2026-12-03T03:00:00.000Z",
+        "t_close": "2026-12-03T03:59:59.999Z",
+        "open": 779.8757978736494,
+        "high": 782.4884950875272,
+        "low": 778.476746769248,
+        "close": 778.5486625824226,
+        "volume_24h": 583401902.68,
+        "market_cap": 13229936443.12,
+        "t_high": "2026-12-03T03:22:00.000Z",
+        "t_low": "2026-12-03T03:59:00.000Z"
+      },
+      {
+        "t_open": "2026-12-03T04:00:00.000Z",
+        "t_close": "2026-12-03T04:59:59.999Z",
+        "open": 778.5486625824226,
+        "high": 781.6467413383618,
+        "low": 759.4443898880565,
+        "close": 759.5079565477355,
+        "volume_24h": 585009349.24,
+        "market_cap": 12907554750.47,
+        "t_high": "2026-12-03T04:09:00.000Z",
+        "t_low": "2026-12-03T04:58:00.000Z"
+      },
+      {
+        "t_open": "2026-12-03T05:00:00.000Z",
+        "t_close": "2026-12-03T05:59:59.999Z",
+        "open": 759.5079565477355,
+        "high": 763.6117417714869,
+        "low": 734.9553312159726,
+        "close": 735.4001639095824,
+        "volume_24h": 643010116.66,
+        "market_cap": 12491005592.62,
+        "t_high": "2026-12-03T05:09:00.000Z",
+        "t_low": "2026-12-03T05:58:00.000Z"
+      },
+      {
+        "t_open": "2026-12-03T06:00:00.000Z",
+        "t_close": "2026-12-03T06:59:59.999Z",
+        "open": 735.4001639095824,
+        "high": 740.7017153731309,
+        "low": 716.7675118133367,
+        "close": 726.5543317218545,
+        "volume_24h": 749707998.94,
+        "market_cap": 12339302737.1,
+        "t_high": "2026-12-03T06:30:00.000Z",
+        "t_low": "2026-12-03T06:19:00.000Z"
+      },
+      {
+        "t_open": "2026-12-03T07:00:00.000Z",
+        "t_close": "2026-12-03T07:59:59.999Z",
+        "open": 726.5543317218545,
+        "high": 727.2261392082363,
+        "low": 706.3327642156669,
+        "close": 719.0472471488785,
+        "volume_24h": 844087310.63,
+        "market_cap": 12212317560.03,
+        "t_high": "2026-12-03T07:00:00.000Z",
+        "t_low": "2026-12-03T07:33:00.000Z"
+      },
+      {
+        "t_open": "2026-12-03T08:00:00.000Z",
+        "t_close": "2026-12-03T08:59:59.999Z",
+        "open": 719.0472471488785,
+        "high": 724.8753618431188,
+        "low": 718.2504018366712,
+        "close": 720.4339125438906,
+        "volume_24h": 872642333.49,
+        "market_cap": 12247072245.35,
+        "t_high": "2026-12-03T08:45:00.000Z",
+        "t_low": "2026-12-03T08:15:00.000Z"
+      },
+      {
+        "t_open": "2026-12-03T09:00:00.000Z",
+        "t_close": "2026-12-03T09:59:59.999Z",
+        "open": 720.4339125438906,
+        "high": 721.4068563800498,
+        "low": 710.5829077561053,
+        "close": 716.3987182903281,
+        "volume_24h": 917717101.7,
+        "market_cap": 12169928095.96,
+        "t_high": "2026-12-03T09:42:00.000Z",
+        "t_low": "2026-12-03T09:54:00.000Z"
+      },
+      {
+        "t_open": "2026-12-03T10:00:00.000Z",
+        "t_close": "2026-12-03T10:59:59.999Z",
+        "open": 716.3987182903281,
+        "high": 731.0327539450547,
+        "low": 712.0715262095165,
+        "close": 712.4015244504133,
+        "volume_24h": 971663832.08,
+        "market_cap": 12101912670.28,
+        "t_high": "2026-12-03T10:06:00.000Z",
+        "t_low": "2026-12-03T10:59:00.000Z"
+      },
+      {
+        "t_open": "2026-12-03T11:00:00.000Z",
+        "t_close": "2026-12-03T11:59:59.999Z",
+        "open": 712.4015244504133,
+        "high": 716.3110718361064,
+        "low": 696.3409281169774,
+        "close": 700.3580930284295,
+        "volume_24h": 1023012307.09,
+        "market_cap": 11903874308.24,
+        "t_high": "2026-12-03T11:20:00.000Z",
+        "t_low": "2026-12-03T11:39:00.000Z"
+      }
+    ],
+    "features": {
+      "snapshot_captured_at": "2026-12-03T14:47:22.956804+00:00",
+      "snapshot_lag_hours": 8.82,
+      "liq_window_used": "24h",
+      "long_liq_usd": 28680583.93,
+      "short_liq_usd": 13913147.85,
+      "total_liq_usd": 42593731.77,
+      "long_share": 0.6734,
+      "liq_share_of_vol": 0.0446,
+      "total_open_interest": 7217572133.48,
+      "oi_change_pct": null,
+      "funding_rate": 9.017517776492685e-05,
+      "index_basis": 0.00018174766044,
+      "wick_ratio": 0.0155,
+      "recovery_1h": 0.0,
+      "receipt_ids": [
+        "20261203T144722Z:liquidations_crypto",
+        "20261203T144722Z:derivs_pairs_ZEC"
+      ],
+      "missing_reasons": []
+    },
+    "verdict": {
+      "event_id": "ZEC_20261203T055800",
+      "verdict": "LEVERAGE FLUSH",
+      "rule_triggered": "long_share (67.3% >= 65%) AND liq_vol_share (4.46% >= 1.50%)",
+      "headline": "Forced long cascade: $28.68M long liquidations (67.3% of 24h liquidations, 4.46% of 24h volume).",
+      "evidence_rows": [
+        {
+          "metric": "Long Liquidations (24h)",
+          "value": "$28.68M / $42.59M (67.3% longs)",
+          "interpretation": "Longs absorbed the bulk of forced closures",
+          "receipt_id": "20261203T144722Z:liquidations_crypto"
+        },
+        {
+          "metric": "Liquidation / Volume (24h)",
+          "value": "4.46% (24h vol $643.01M)",
+          "interpretation": "High forced-selling share relative to traded volume",
+          "receipt_id": "20261203T144722Z:liquidations_crypto"
+        },
+        {
+          "metric": "Perps OI & Funding",
+          "value": "$7.22B, funding +0.0090%",
+          "interpretation": "Volume-weighted perpetual positioning across CMC-tracked venues",
+          "receipt_id": "20261203T144722Z:derivs_pairs_ZEC"
+        },
+        {
+          "metric": "6h Recovery / Wick",
+          "value": "$5.75 / $28.66 = 20.1% (peak rebound $740.70 from $734.96) | wick 2%",
+          "interpretation": "Post-trough retracement division and intrabar rebound ratio",
+          "receipt_id": "20261203T144722Z:ohlcv_1h_ZEC"
+        }
+      ],
+      "receipt_ids": [
+        "20261203T144722Z:ohlcv_1h_ZEC",
+        "20261203T144722Z:liquidations_crypto",
+        "20261203T144722Z:derivs_pairs_ZEC"
+      ]
+    }
+  },
+  {
+    "event_id": "DOGE_20261203T095400",
+    "crypto_id": 74,
+    "symbol": "DOGE",
+    "threshold_pct": 3.0,
+    "t_start": "2026-12-03T09:00:00.000Z",
+    "t_trough": "2026-12-03T09:54:00.000Z",
+    "t_end": "2026-12-03T09:59:59.999Z",
+    "peak_price": 0.055959,
+    "trough_price": 0.053866,
+    "close_price": 0.054039,
+    "drawdown_pct": 3.74,
+    "volume_24h_at_trough": 571779911.98,
+    "wick_ratio": 0.08285334440794896,
+    "recovery_by_window": {
+      "6": null,
+      "12": null,
+      "24": null,
+      "1": 0.1272
+    },
+    "recovery_fraction_detail": {
+      "6": "pending (4.1h elapsed; need 6h)",
+      "12": "pending (4.1h elapsed; need 12h)",
+      "24": "pending (4.1h elapsed; need 24h)"
+    },
+    "candles": [
+      {
+        "t_open": "2026-12-03T06:00:00.000Z",
+        "t_close": "2026-12-03T06:59:59.999Z",
+        "open": 0.056002648307624005,
+        "high": 0.05647995519312226,
+        "low": 0.05555748360096566,
+        "close": 0.056012411918438886,
+        "volume_24h": 444172863.41,
+        "market_cap": 8793010656.41,
+        "t_high": "2026-12-03T06:39:00.000Z",
+        "t_low": "2026-12-03T06:18:00.000Z"
+      },
+      {
+        "t_open": "2026-12-03T07:00:00.000Z",
+        "t_close": "2026-12-03T07:59:59.999Z",
+        "open": 0.056012411918438886,
+        "high": 0.05606933680863261,
+        "low": 0.055400313745635955,
+        "close": 0.05553175503464713,
+        "volume_24h": 474214569.65,
+        "market_cap": 8718399425.06,
+        "t_high": "2026-12-03T07:00:00.000Z",
+        "t_low": "2026-12-03T07:28:00.000Z"
+      },
+      {
+        "t_open": "2026-12-03T08:00:00.000Z",
+        "t_close": "2026-12-03T08:59:59.999Z",
+        "open": 0.05553175503464713,
+        "high": 0.05603497486162733,
+        "low": 0.055524526786413696,
+        "close": 0.055958865800280415,
+        "volume_24h": 471698491.87,
+        "market_cap": 8787038714.88,
+        "t_high": "2026-12-03T08:46:00.000Z",
+        "t_low": "2026-12-03T08:01:00.000Z"
+      },
+      {
+        "t_open": "2026-12-03T09:00:00.000Z",
+        "t_close": "2026-12-03T09:59:59.999Z",
+        "open": 0.055958865800280415,
+        "high": 0.055959180793080855,
+        "low": 0.05386588170540917,
+        "close": 0.05403931853566888,
+        "volume_24h": 571779911.98,
+        "market_cap": 8483791035.44,
+        "t_high": "2026-12-03T09:00:00.000Z",
+        "t_low": "2026-12-03T09:54:00.000Z"
+      },
+      {
+        "t_open": "2026-12-03T10:00:00.000Z",
+        "t_close": "2026-12-03T10:59:59.999Z",
+        "open": 0.05403931853566888,
+        "high": 0.05452325330351159,
+        "low": 0.05403451103063359,
+        "close": 0.05413216770526791,
+        "volume_24h": 633194566.79,
+        "market_cap": 8498814451.17,
+        "t_high": "2026-12-03T10:15:00.000Z",
+        "t_low": "2026-12-03T10:00:00.000Z"
+      },
+      {
+        "t_open": "2026-12-03T11:00:00.000Z",
+        "t_close": "2026-12-03T11:59:59.999Z",
+        "open": 0.05413216770526791,
+        "high": 0.05424822112718328,
+        "low": 0.05388231325435302,
+        "close": 0.05398105733280271,
+        "volume_24h": 663767849.14,
+        "market_cap": 8479988342.39,
+        "t_high": "2026-12-03T11:53:00.000Z",
+        "t_low": "2026-12-03T11:39:00.000Z"
+      },
+      {
+        "t_open": "2026-12-03T12:00:00.000Z",
+        "t_close": "2026-12-03T12:59:59.999Z",
+        "open": 0.05398105733280271,
+        "high": 0.05398105733280271,
+        "low": 0.052827038290428674,
+        "close": 0.053277021777097575,
+        "volume_24h": 777255498.01,
+        "market_cap": 8366171996.46,
+        "t_high": "2026-12-03T12:00:00.000Z",
+        "t_low": "2026-12-03T12:16:00.000Z"
+      },
+      {
+        "t_open": "2026-12-03T13:00:00.000Z",
+        "t_close": "2026-12-03T13:59:59.999Z",
+        "open": 0.053277021777097575,
+        "high": 0.05457386686838355,
+        "low": 0.053277021777097575,
+        "close": 0.054372007996795355,
+        "volume_24h": 837533711.06,
+        "market_cap": 8536940563.79,
+        "t_high": "2026-12-03T13:52:00.000Z",
+        "t_low": "2026-12-03T13:00:00.000Z"
+      }
+    ],
+    "features": {
+      "snapshot_captured_at": "2026-12-03T14:47:22.956804+00:00",
+      "snapshot_lag_hours": 4.89,
+      "liq_window_used": "24h",
+      "long_liq_usd": 7669883.83,
+      "short_liq_usd": 781245.22,
+      "total_liq_usd": 8451129.05,
+      "long_share": 0.9076,
+      "liq_share_of_vol": 0.0134,
+      "total_open_interest": 2667949808.73,
+      "oi_change_pct": null,
+      "funding_rate": 4.1812778146712605e-05,
+      "index_basis": 3.966570493e-05,
+      "wick_ratio": 0.0829,
+      "recovery_1h": 0.1272,
+      "receipt_ids": [
+        "20261203T144722Z:liquidations_crypto",
+        "20261203T144722Z:derivs_pairs_DOGE"
+      ],
+      "missing_reasons": []
+    },
+    "verdict": {
+      "event_id": "DOGE_20261203T095400",
+      "verdict": "SPOT-LED SELLING",
+      "rule_triggered": "liq_vol_share (1.34% < 1.50%) or balanced/low long dominance (90.8%)",
+      "headline": "Voluntary/spot-driven selloff: 24h long liquidations were 1.34% of volume and price did not snap back as a thin-book wick.",
+      "evidence_rows": [
+        {
+          "metric": "Long Liquidations (24h)",
+          "value": "$7.67M / $8.45M (90.8% longs)",
+          "interpretation": "Longs absorbed the bulk of forced closures",
+          "receipt_id": "20261203T144722Z:liquidations_crypto"
+        },
+        {
+          "metric": "Liquidation / Volume (24h)",
+          "value": "1.34% (24h vol $571.78M)",
+          "interpretation": "Modest forced-selling share; spot/discretionary flow dominated",
+          "receipt_id": "20261203T144722Z:liquidations_crypto"
+        },
+        {
+          "metric": "Perps OI & Funding",
+          "value": "$2.67B, funding +0.0042%",
+          "interpretation": "Volume-weighted perpetual positioning across CMC-tracked venues",
+          "receipt_id": "20261203T144722Z:derivs_pairs_DOGE"
+        },
+        {
+          "metric": "6h Recovery / Wick",
+          "value": "pending (4.1h elapsed; need 6h) | wick 8%",
+          "interpretation": "Post-trough retracement division and intrabar rebound ratio",
+          "receipt_id": "20261203T144722Z:ohlcv_1h_DOGE"
+        }
+      ],
+      "receipt_ids": [
+        "20261203T144722Z:ohlcv_1h_DOGE",
+        "20261203T144722Z:liquidations_crypto",
+        "20261203T144722Z:derivs_pairs_DOGE"
+      ]
+    }
+  },
+  {
+    "event_id": "SOL_20261203T095400",
+    "crypto_id": 5426,
+    "symbol": "SOL",
+    "threshold_pct": 3.0,
+    "t_start": "2026-12-03T09:00:00.000Z",
+    "t_trough": "2026-12-03T09:54:00.000Z",
+    "t_end": "2026-12-03T09:59:59.999Z",
+    "peak_price": 66.911942,
+    "trough_price": 64.605666,
+    "close_price": 65.074718,
+    "drawdown_pct": 3.45,
+    "volume_24h_at_trough": 4456515934.75,
+    "wick_ratio": 0.20338077020709075,
+    "recovery_by_window": {
+      "6": null,
+      "12": null,
+      "24": null,
+      "1": 0.0
+    },
+    "recovery_fraction_detail": {
+      "6": "pending (4.1h elapsed; need 6h)",
+      "12": "pending (4.1h elapsed; need 12h)",
+      "24": "pending (4.1h elapsed; need 24h)"
+    },
+    "candles": [
+      {
+        "t_open": "2026-12-03T06:00:00.000Z",
+        "t_close": "2026-12-03T06:59:59.999Z",
+        "open": 67.86350629505648,
+        "high": 68.37823307846709,
+        "low": 67.1071421756594,
+        "close": 67.71490785173243,
+        "volume_24h": 3134567492.1,
+        "market_cap": 40151117266.27,
+        "t_high": "2026-12-03T06:39:00.000Z",
+        "t_low": "2026-12-03T06:18:00.000Z"
+      },
+      {
+        "t_open": "2026-12-03T07:00:00.000Z",
+        "t_close": "2026-12-03T07:59:59.999Z",
+        "open": 67.71490785173243,
+        "high": 67.71490785173243,
+        "low": 66.29253317645804,
+        "close": 66.93746687166195,
+        "volume_24h": 3527758278.87,
+        "market_cap": 39678579461.57,
+        "t_high": "2026-12-03T07:00:00.000Z",
+        "t_low": "2026-12-03T07:33:00.000Z"
+      },
+      {
+        "t_open": "2026-12-03T08:00:00.000Z",
+        "t_close": "2026-12-03T08:59:59.999Z",
+        "open": 66.93746687166195,
+        "high": 67.1458509319555,
+        "low": 66.73127821429351,
+        "close": 66.88969866047768,
+        "volume_24h": 3682395488.15,
+        "market_cap": 39663592790.92,
+        "t_high": "2026-12-03T08:45:00.000Z",
+        "t_low": "2026-12-03T08:17:00.000Z"
+      },
+      {
+        "t_open": "2026-12-03T09:00:00.000Z",
+        "t_close": "2026-12-03T09:59:59.999Z",
+        "open": 66.88969866047768,
+        "high": 66.91194156984996,
+        "low": 64.60566563423383,
+        "close": 65.07471781032952,
+        "volume_24h": 4456515934.75,
+        "market_cap": 38561372884.68,
+        "t_high": "2026-12-03T09:09:00.000Z",
+        "t_low": "2026-12-03T09:54:00.000Z"
+      },
+      {
+        "t_open": "2026-12-03T10:00:00.000Z",
+        "t_close": "2026-12-03T10:59:59.999Z",
+        "open": 65.07471781032952,
+        "high": 65.87311595693502,
+        "low": 64.4650258551461,
+        "close": 64.4800378650004,
+        "volume_24h": 4879647274.44,
+        "market_cap": 38235526777.34,
+        "t_high": "2026-12-03T10:11:00.000Z",
+        "t_low": "2026-12-03T10:57:00.000Z"
+      },
+      {
+        "t_open": "2026-12-03T11:00:00.000Z",
+        "t_close": "2026-12-03T11:59:59.999Z",
+        "open": 64.4800378650004,
+        "high": 64.56651221531605,
+        "low": 64.1720054201605,
+        "close": 64.17510700530302,
+        "volume_24h": 5103206381.4,
+        "market_cap": 38065544123.82,
+        "t_high": "2026-12-03T11:50:00.000Z",
+        "t_low": "2026-12-03T11:39:00.000Z"
+      },
+      {
+        "t_open": "2026-12-03T12:00:00.000Z",
+        "t_close": "2026-12-03T12:59:59.999Z",
+        "open": 64.17510700530302,
+        "high": 64.17626596418758,
+        "low": 62.74133756853669,
+        "close": 63.09272169686949,
+        "volume_24h": 5788917687.85,
+        "market_cap": 37418433922.67,
+        "t_high": "2026-12-03T12:00:00.000Z",
+        "t_low": "2026-12-03T12:16:00.000Z"
+      },
+      {
+        "t_open": "2026-12-03T13:00:00.000Z",
+        "t_close": "2026-12-03T13:59:59.999Z",
+        "open": 63.09272169686949,
+        "high": 65.21686904313063,
+        "low": 63.09272169686949,
+        "close": 65.21569075752815,
+        "volume_24h": 6223029336.15,
+        "market_cap": 38631719858.27,
+        "t_high": "2026-12-03T13:59:00.000Z",
+        "t_low": "2026-12-03T13:00:00.000Z"
+      }
+    ],
+    "features": {
+      "snapshot_captured_at": "2026-12-03T14:47:22.956804+00:00",
+      "snapshot_lag_hours": 4.89,
+      "liq_window_used": "24h",
+      "long_liq_usd": 60029814.95,
+      "short_liq_usd": 5976158.61,
+      "total_liq_usd": 66005973.56,
+      "long_share": 0.9095,
+      "liq_share_of_vol": 0.0135,
+      "total_open_interest": 11705291668.5,
+      "oi_change_pct": null,
+      "funding_rate": -8.628198878225538e-05,
+      "index_basis": 0.00015773937026,
+      "wick_ratio": 0.2034,
+      "recovery_1h": 0.0,
+      "receipt_ids": [
+        "20261203T144722Z:liquidations_crypto",
+        "20261203T144722Z:derivs_pairs_SOL"
+      ],
+      "missing_reasons": []
+    },
+    "verdict": {
+      "event_id": "SOL_20261203T095400",
+      "verdict": "SPOT-LED SELLING",
+      "rule_triggered": "liq_vol_share (1.35% < 1.50%) or balanced/low long dominance (91.0%)",
+      "headline": "Voluntary/spot-driven selloff: 24h long liquidations were 1.35% of volume and price did not snap back as a thin-book wick.",
+      "evidence_rows": [
+        {
+          "metric": "Long Liquidations (24h)",
+          "value": "$60.03M / $66.01M (91.0% longs)",
+          "interpretation": "Longs absorbed the bulk of forced closures",
+          "receipt_id": "20261203T144722Z:liquidations_crypto"
+        },
+        {
+          "metric": "Liquidation / Volume (24h)",
+          "value": "1.35% (24h vol $4.46B)",
+          "interpretation": "Modest forced-selling share; spot/discretionary flow dominated",
+          "receipt_id": "20261203T144722Z:liquidations_crypto"
+        },
+        {
+          "metric": "Perps OI & Funding",
+          "value": "$11.71B, funding -0.0086%",
+          "interpretation": "Volume-weighted perpetual positioning across CMC-tracked venues",
+          "receipt_id": "20261203T144722Z:derivs_pairs_SOL"
+        },
+        {
+          "metric": "6h Recovery / Wick",
+          "value": "pending (4.1h elapsed; need 6h) | wick 20%",
+          "interpretation": "Post-trough retracement division and intrabar rebound ratio",
+          "receipt_id": "20261203T144722Z:ohlcv_1h_SOL"
+        }
+      ],
+      "receipt_ids": [
+        "20261203T144722Z:ohlcv_1h_SOL",
+        "20261203T144722Z:liquidations_crypto",
+        "20261203T144722Z:derivs_pairs_SOL"
+      ]
+    }
+  },
+  {
+    "event_id": "BTC_20261203T055900",
+    "crypto_id": 1,
+    "symbol": "BTC",
+    "threshold_pct": 3.0,
+    "t_start": "2026-12-03T05:00:00.000Z",
+    "t_trough": "2026-12-03T05:59:00.000Z",
+    "t_end": "2026-12-03T05:59:59.999Z",
+    "peak_price": 58697.428516,
+    "trough_price": 56751.168016,
+    "close_price": 56777.665364,
+    "drawdown_pct": 3.32,
+    "volume_24h_at_trough": 29569326710.6,
+    "wick_ratio": 0.013614491567480954,
+    "recovery_by_window": {
+      "6": 0.3861,
+      "12": null,
+      "24": null,
+      "1": 0.0899
+    },
+    "recovery_fraction_detail": {
+      "6": "$751.44 / $1,946.26 = 38.6% (peak rebound $57,502.61 from $56,751.17)",
+      "12": "pending (8.0h elapsed; need 12h)",
+      "24": "pending (8.0h elapsed; need 24h)"
+    },
+    "candles": [
+      {
+        "t_open": "2026-12-03T02:00:00.000Z",
+        "t_close": "2026-12-03T02:59:59.999Z",
+        "open": 59455.38636508223,
+        "high": 59564.3762694486,
+        "low": 59219.76021617923,
+        "close": 59245.06243426023,
+        "volume_24h": 23981323491.63,
+        "market_cap": 1192331521301.27,
+        "t_high": "2026-12-03T02:04:00.000Z",
+        "t_low": "2026-12-03T02:32:00.000Z"
+      },
+      {
+        "t_open": "2026-12-03T03:00:00.000Z",
+        "t_close": "2026-12-03T03:59:59.999Z",
+        "open": 59245.06243426023,
+        "high": 59381.240664876714,
+        "low": 59200.60000704339,
+        "close": 59294.10537109184,
+        "volume_24h": 23758927333.49,
+        "market_cap": 1192265262272.7,
+        "t_high": "2026-12-03T03:22:00.000Z",
+        "t_low": "2026-12-03T03:54:00.000Z"
+      },
+      {
+        "t_open": "2026-12-03T04:00:00.000Z",
+        "t_close": "2026-12-03T04:59:59.999Z",
+        "open": 59294.10537109184,
+        "high": 59370.54128020936,
+        "low": 58594.29521737655,
+        "close": 58615.3564415299,
+        "volume_24h": 24554345578.32,
+        "market_cap": 1179061550365.51,
+        "t_high": "2026-12-03T04:03:00.000Z",
+        "t_low": "2026-12-03T04:58:00.000Z"
+      },
+      {
+        "t_open": "2026-12-03T05:00:00.000Z",
+        "t_close": "2026-12-03T05:59:59.999Z",
+        "open": 58615.3564415299,
+        "high": 58697.428516333304,
+        "low": 56751.168016422496,
+        "close": 56777.66536358665,
+        "volume_24h": 29569326710.6,
+        "market_cap": 1143388547654.22,
+        "t_high": "2026-12-03T05:09:00.000Z",
+        "t_low": "2026-12-03T05:59:00.000Z"
+      },
+      {
+        "t_open": "2026-12-03T06:00:00.000Z",
+        "t_close": "2026-12-03T06:59:59.999Z",
+        "open": 56777.66536358665,
+        "high": 57502.60825873286,
+        "low": 56082.27300428959,
+        "close": 56926.23333192384,
+        "volume_24h": 35714990971.61,
+        "market_cap": 1145225937466.56,
+        "t_high": "2026-12-03T06:39:00.000Z",
+        "t_low": "2026-12-03T06:17:00.000Z"
+      },
+      {
+        "t_open": "2026-12-03T07:00:00.000Z",
+        "t_close": "2026-12-03T07:59:59.999Z",
+        "open": 56926.23333192384,
+        "high": 57010.14436571108,
+        "low": 55795.541375223125,
+        "close": 56094.67437857827,
+        "volume_24h": 40277855856.65,
+        "market_cap": 1126579892143.44,
+        "t_high": "2026-12-03T07:00:00.000Z",
+        "t_low": "2026-12-03T07:32:00.000Z"
+      },
+      {
+        "t_open": "2026-12-03T08:00:00.000Z",
+        "t_close": "2026-12-03T08:59:59.999Z",
+        "open": 56094.67437857827,
+        "high": 56352.47468343248,
+        "low": 55814.07852995062,
+        "close": 55821.67687482628,
+        "volume_24h": 40434603797.17,
+        "market_cap": 1123761387839.93,
+        "t_high": "2026-12-03T08:19:00.000Z",
+        "t_low": "2026-12-03T08:59:00.000Z"
+      },
+      {
+        "t_open": "2026-12-03T09:00:00.000Z",
+        "t_close": "2026-12-03T09:59:59.999Z",
+        "open": 55821.67687482628,
+        "high": 55877.53582708273,
+        "low": 52103.532766269156,
+        "close": 52890.18880850129,
+        "volume_24h": 54403302268.38,
+        "market_cap": 1063854118340.18,
+        "t_high": "2026-12-03T09:08:00.000Z",
+        "t_low": "2026-12-03T09:54:00.000Z"
+      },
+      {
+        "t_open": "2026-12-03T10:00:00.000Z",
+        "t_close": "2026-12-03T10:59:59.999Z",
+        "open": 52890.18880850129,
+        "high": 53943.5669718109,
+        "low": 52753.26510142043,
+        "close": 52854.26351678229,
+        "volume_24h": 63733218703.41,
+        "market_cap": 1062583779847.57,
+        "t_high": "2026-12-03T10:11:00.000Z",
+        "t_low": "2026-12-03T10:01:00.000Z"
+      },
+      {
+        "t_open": "2026-12-03T11:00:00.000Z",
+        "t_close": "2026-12-03T11:59:59.999Z",
+        "open": 52854.26351678229,
+        "high": 53082.93699931473,
+        "low": 52370.27803804889,
+        "close": 52390.21490552962,
+        "volume_24h": 68827222033.9,
+        "market_cap": 1055701634077.86,
+        "t_high": "2026-12-03T11:20:00.000Z",
+        "t_low": "2026-12-03T11:59:00.000Z"
+      }
+    ],
+    "features": {
+      "snapshot_captured_at": "2026-12-03T14:47:22.956804+00:00",
+      "snapshot_lag_hours": 8.81,
+      "liq_window_used": "24h",
+      "long_liq_usd": 2460015128.46,
+      "short_liq_usd": 162538078.43,
+      "total_liq_usd": 2622553206.9,
+      "long_share": 0.938,
+      "liq_share_of_vol": 0.0832,
+      "total_open_interest": 88295399838.16,
+      "oi_change_pct": null,
+      "funding_rate": 1.1679261645591513e-05,
+      "index_basis": 8.233876499499999e-05,
+      "wick_ratio": 0.0136,
+      "recovery_1h": 0.0899,
+      "receipt_ids": [
+        "20261203T144722Z:liquidations_crypto",
+        "20261203T144722Z:derivs_pairs_BTC"
+      ],
+      "missing_reasons": []
+    },
+    "verdict": {
+      "event_id": "BTC_20261203T055900",
+      "verdict": "LEVERAGE FLUSH",
+      "rule_triggered": "long_share (93.8% >= 65%) AND liq_vol_share (8.32% >= 1.50%)",
+      "headline": "Forced long cascade: $2.46B long liquidations (93.8% of 24h liquidations, 8.32% of 24h volume).",
+      "evidence_rows": [
+        {
+          "metric": "Long Liquidations (24h)",
+          "value": "$2.46B / $2.62B (93.8% longs)",
+          "interpretation": "Longs absorbed the bulk of forced closures",
+          "receipt_id": "20261203T144722Z:liquidations_crypto"
+        },
+        {
+          "metric": "Liquidation / Volume (24h)",
+          "value": "8.32% (24h vol $29.57B)",
+          "interpretation": "High forced-selling share relative to traded volume",
+          "receipt_id": "20261203T144722Z:liquidations_crypto"
+        },
+        {
+          "metric": "Perps OI & Funding",
+          "value": "$88.30B, funding +0.0012%",
+          "interpretation": "Volume-weighted perpetual positioning across CMC-tracked venues",
+          "receipt_id": "20261203T144722Z:derivs_pairs_BTC"
+        },
+        {
+          "metric": "6h Recovery / Wick",
+          "value": "$751.44 / $1,946.26 = 38.6% (peak rebound $57,502.61 from $56,751.17) | wick 1%",
+          "interpretation": "Post-trough retracement division and intrabar rebound ratio",
+          "receipt_id": "20261203T144722Z:ohlcv_1h_BTC"
+        }
+      ],
+      "receipt_ids": [
+        "20261203T144722Z:ohlcv_1h_BTC",
+        "20261203T144722Z:liquidations_crypto",
+        "20261203T144722Z:derivs_pairs_BTC"
+      ]
+    }
+  },
+  {
+    "event_id": "BTC_20261203T125500",
+    "crypto_id": 1,
+    "symbol": "BTC",
+    "threshold_pct": 3.0,
+    "t_start": "2026-12-03T12:00:00.000Z",
+    "t_trough": "2026-12-03T12:55:00.000Z",
+    "t_end": "2026-12-03T12:59:59.999Z",
+    "peak_price": 52453.631731,
+    "trough_price": 50785.413974,
+    "close_price": 51318.033063,
+    "drawdown_pct": 3.18,
+    "volume_24h_at_trough": 80370097023.66,
+    "wick_ratio": 0.31927431951500534,
+    "recovery_by_window": {
+      "6": null,
+      "12": null,
+      "24": null,
+      "1": 0.9969
+    },
+    "recovery_fraction_detail": {
+      "6": "pending (1.1h elapsed; need 6h)",
+      "12": "pending (1.1h elapsed; need 12h)",
+      "24": "pending (1.1h elapsed; need 24h)"
+    },
+    "candles": [
+      {
+        "t_open": "2026-12-03T09:00:00.000Z",
+        "t_close": "2026-12-03T09:59:59.999Z",
+        "open": 55821.67687482628,
+        "high": 55877.53582708273,
+        "low": 52103.532766269156,
+        "close": 52890.18880850129,
+        "volume_24h": 54403302268.38,
+        "market_cap": 1063854118340.18,
+        "t_high": "2026-12-03T09:08:00.000Z",
+        "t_low": "2026-12-03T09:54:00.000Z"
+      },
+      {
+        "t_open": "2026-12-03T10:00:00.000Z",
+        "t_close": "2026-12-03T10:59:59.999Z",
+        "open": 52890.18880850129,
+        "high": 53943.5669718109,
+        "low": 52753.26510142043,
+        "close": 52854.26351678229,
+        "volume_24h": 63733218703.41,
+        "market_cap": 1062583779847.57,
+        "t_high": "2026-12-03T10:11:00.000Z",
+        "t_low": "2026-12-03T10:01:00.000Z"
+      },
+      {
+        "t_open": "2026-12-03T11:00:00.000Z",
+        "t_close": "2026-12-03T11:59:59.999Z",
+        "open": 52854.26351678229,
+        "high": 53082.93699931473,
+        "low": 52370.27803804889,
+        "close": 52390.21490552962,
+        "volume_24h": 68827222033.9,
+        "market_cap": 1055701634077.86,
+        "t_high": "2026-12-03T11:20:00.000Z",
+        "t_low": "2026-12-03T11:59:00.000Z"
+      },
+      {
+        "t_open": "2026-12-03T12:00:00.000Z",
+        "t_close": "2026-12-03T12:59:59.999Z",
+        "open": 52390.21490552962,
+        "high": 52453.6317311086,
+        "low": 50785.41397382963,
+        "close": 51318.03306308772,
+        "volume_24h": 80370097023.66,
+        "market_cap": 1032251856419.95,
+        "t_high": "2026-12-03T12:03:00.000Z",
+        "t_low": "2026-12-03T12:55:00.000Z"
+      },
+      {
+        "t_open": "2026-12-03T13:00:00.000Z",
+        "t_close": "2026-12-03T13:59:59.999Z",
+        "open": 51318.03306308772,
+        "high": 52700.48951274515,
+        "low": 51302.90780371931,
+        "close": 52448.388171552906,
+        "volume_24h": 89312091883.65,
+        "market_cap": 1053223352537.17,
+        "t_high": "2026-12-03T13:52:00.000Z",
+        "t_low": "2026-12-03T13:00:00.000Z"
+      }
+    ],
+    "features": {
+      "snapshot_captured_at": "2026-12-03T14:47:22.956804+00:00",
+      "snapshot_lag_hours": 1.87,
+      "liq_window_used": "4h",
+      "long_liq_usd": 936025287.45,
+      "short_liq_usd": 88557877.4,
+      "total_liq_usd": 1024583164.85,
+      "long_share": 0.9136,
+      "liq_share_of_vol": 0.0699,
+      "total_open_interest": 88295399838.16,
+      "oi_change_pct": null,
+      "funding_rate": 1.1679261645591513e-05,
+      "index_basis": 8.233876499499999e-05,
+      "wick_ratio": 0.3193,
+      "recovery_1h": 0.9969,
+      "receipt_ids": [
+        "20261203T144722Z:liquidations_crypto",
+        "20261203T144722Z:derivs_pairs_BTC"
+      ],
+      "missing_reasons": []
+    },
+    "verdict": {
+      "event_id": "BTC_20261203T125500",
+      "verdict": "LEVERAGE FLUSH",
+      "rule_triggered": "long_share (91.4% >= 65%) AND liq_vol_share (6.99% >= 1.50%)",
+      "headline": "Forced long cascade: $936.03M long liquidations (91.4% of 4h liquidations, 6.99% of 4h volume).",
+      "evidence_rows": [
+        {
+          "metric": "Long Liquidations (4h)",
+          "value": "$936.03M / $1.02B (91.4% longs)",
+          "interpretation": "Longs absorbed the bulk of forced closures",
+          "receipt_id": "20261203T144722Z:liquidations_crypto"
+        },
+        {
+          "metric": "Liquidation / Volume (4h)",
+          "value": "6.99% (24h vol $80.37B)",
+          "interpretation": "High forced-selling share relative to traded volume",
+          "receipt_id": "20261203T144722Z:liquidations_crypto"
+        },
+        {
+          "metric": "Perps OI & Funding",
+          "value": "$88.30B, funding +0.0012%",
+          "interpretation": "Volume-weighted perpetual positioning across CMC-tracked venues",
+          "receipt_id": "20261203T144722Z:derivs_pairs_BTC"
+        },
+        {
+          "metric": "6h Recovery / Wick",
+          "value": "pending (1.1h elapsed; need 6h) | wick 32%",
+          "interpretation": "Post-trough retracement division and intrabar rebound ratio",
+          "receipt_id": "20261203T144722Z:ohlcv_1h_BTC"
+        }
+      ],
+      "receipt_ids": [
+        "20261203T144722Z:ohlcv_1h_BTC",
+        "20261203T144722Z:liquidations_crypto",
+        "20261203T144722Z:derivs_pairs_BTC"
+      ]
+    }
+  },
+  {
+    "event_id": "HYPE_20261203T125500",
+    "crypto_id": 32196,
+    "symbol": "HYPE",
+    "threshold_pct": 3.0,
+    "t_start": "2026-12-03T12:00:00.000Z",
+    "t_trough": "2026-12-03T12:55:00.000Z",
+    "t_end": "2026-12-03T12:59:59.999Z",
+    "peak_price": 59.067079,
+    "trough_price": 57.211294,
+    "close_price": 57.330311,
+    "drawdown_pct": 3.14,
+    "volume_24h_at_trough": 1711500240.03,
+    "wick_ratio": 0.06413255060951065,
+    "recovery_by_window": {
+      "6": null,
+      "12": null,
+      "24": null,
+      "1": 1.0
+    },
+    "recovery_fraction_detail": {
+      "6": "pending (1.1h elapsed; need 6h)",
+      "12": "pending (1.1h elapsed; need 12h)",
+      "24": "pending (1.1h elapsed; need 24h)"
+    },
+    "candles": [
+      {
+        "t_open": "2026-12-03T09:00:00.000Z",
+        "t_close": "2026-12-03T09:59:59.999Z",
+        "open": 61.28717797517007,
+        "high": 61.38237076677151,
+        "low": 59.61431136565534,
+        "close": 59.863446413521004,
+        "volume_24h": 1337349626.98,
+        "market_cap": 15032767698.95,
+        "t_high": "2026-12-03T09:10:00.000Z",
+        "t_low": "2026-12-03T09:54:00.000Z"
+      },
+      {
+        "t_open": "2026-12-03T10:00:00.000Z",
+        "t_close": "2026-12-03T10:59:59.999Z",
+        "open": 59.863446413521004,
+        "high": 60.73484802249681,
+        "low": 59.83819425715205,
+        "close": 60.012480523278086,
+        "volume_24h": 1495000831.6,
+        "market_cap": 15075881092.71,
+        "t_high": "2026-12-03T10:27:00.000Z",
+        "t_low": "2026-12-03T10:00:00.000Z"
+      },
+      {
+        "t_open": "2026-12-03T11:00:00.000Z",
+        "t_close": "2026-12-03T11:59:59.999Z",
+        "open": 60.012480523278086,
+        "high": 60.053374009203615,
+        "low": 59.051105974185816,
+        "close": 59.051105974185816,
+        "volume_24h": 1557743703.17,
+        "market_cap": 14842396110.53,
+        "t_high": "2026-12-03T11:02:00.000Z",
+        "t_low": "2026-12-03T11:59:00.000Z"
+      },
+      {
+        "t_open": "2026-12-03T12:00:00.000Z",
+        "t_close": "2026-12-03T12:59:59.999Z",
+        "open": 59.051105974185816,
+        "high": 59.06707905409156,
+        "low": 57.21129443992726,
+        "close": 57.3303106406155,
+        "volume_24h": 1711500240.03,
+        "market_cap": 14397712132.81,
+        "t_high": "2026-12-03T12:00:00.000Z",
+        "t_low": "2026-12-03T12:55:00.000Z"
+      },
+      {
+        "t_open": "2026-12-03T13:00:00.000Z",
+        "t_close": "2026-12-03T13:59:59.999Z",
+        "open": 57.3303106406155,
+        "high": 60.52513960627438,
+        "low": 57.32891826678865,
+        "close": 60.52513960627438,
+        "volume_24h": 1880485514.12,
+        "market_cap": 15180738689.79,
+        "t_high": "2026-12-03T13:59:00.000Z",
+        "t_low": "2026-12-03T13:00:00.000Z"
+      }
+    ],
+    "features": {
+      "snapshot_captured_at": "2026-12-03T14:47:22.956804+00:00",
+      "snapshot_lag_hours": 1.87,
+      "liq_window_used": "4h",
+      "long_liq_usd": 7332440.72,
+      "short_liq_usd": 1267461.95,
+      "total_liq_usd": 8599902.67,
+      "long_share": 0.8526,
+      "liq_share_of_vol": 0.0257,
+      "total_open_interest": 3995275962.03,
+      "oi_change_pct": null,
+      "funding_rate": 3.084795564228393e-05,
+      "index_basis": 0.00024384851807,
+      "wick_ratio": 0.0641,
+      "recovery_1h": 1.0,
+      "receipt_ids": [
+        "20261203T144722Z:liquidations_crypto",
+        "20261203T144722Z:derivs_pairs_HYPE"
+      ],
+      "missing_reasons": []
+    },
+    "verdict": {
+      "event_id": "HYPE_20261203T125500",
+      "verdict": "LEVERAGE FLUSH",
+      "rule_triggered": "long_share (85.3% >= 65%) AND liq_vol_share (2.57% >= 1.50%)",
+      "headline": "Forced long cascade: $7.33M long liquidations (85.3% of 4h liquidations, 2.57% of 4h volume).",
+      "evidence_rows": [
+        {
+          "metric": "Long Liquidations (4h)",
+          "value": "$7.33M / $8.60M (85.3% longs)",
+          "interpretation": "Longs absorbed the bulk of forced closures",
+          "receipt_id": "20261203T144722Z:liquidations_crypto"
+        },
+        {
+          "metric": "Liquidation / Volume (4h)",
+          "value": "2.57% (24h vol $1.71B)",
+          "interpretation": "High forced-selling share relative to traded volume",
+          "receipt_id": "20261203T144722Z:liquidations_crypto"
+        },
+        {
+          "metric": "Perps OI & Funding",
+          "value": "$4.00B, funding +0.0031%",
+          "interpretation": "Volume-weighted perpetual positioning across CMC-tracked venues",
+          "receipt_id": "20261203T144722Z:derivs_pairs_HYPE"
+        },
+        {
+          "metric": "6h Recovery / Wick",
+          "value": "pending (1.1h elapsed; need 6h) | wick 6%",
+          "interpretation": "Post-trough retracement division and intrabar rebound ratio",
+          "receipt_id": "20261203T144722Z:ohlcv_1h_HYPE"
+        }
+      ],
+      "receipt_ids": [
+        "20261203T144722Z:ohlcv_1h_HYPE",
+        "20261203T144722Z:liquidations_crypto",
+        "20261203T144722Z:derivs_pairs_HYPE"
+      ]
+    }
+  }
+]
