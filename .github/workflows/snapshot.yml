@@ -30,11 +30,14 @@ jobs:
           CMC_API_KEY: ${{ secrets.CMC_API_KEY }}
         run: python snapshot.py --top 10
 
-      - name: Commit snapshot
+      - name: Rebuild static site data
+        run: python build_site_data.py
+
+      - name: Commit snapshot and refreshed site data
         run: |
           git config user.name "cascade-autopsy-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add data/snapshots
+          git add data/snapshots site/public/data
           git diff --cached --quiet && exit 0
           git commit -m "snapshot: $(date -u +%Y-%m-%dT%H:%MZ)"
           for i in 1 2 3; do
