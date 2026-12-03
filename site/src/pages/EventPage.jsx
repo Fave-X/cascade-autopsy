@@ -1,10 +1,12 @@
-import { ArrowLeft, FileCheck2 } from 'lucide-react'
+import { ArrowLeft, Check, Copy, FileCheck2 } from 'lucide-react'
 import { motion } from 'motion/react'
+import { useState } from 'react'
 import EventChart from '../components/EventChart'
 import { LiquidationSplitBar, SpotlightCard } from '../components/MotionPrimitives'
 import { fmtPct, fmtPrice, fmtUsd, fmtUtc, verdictMeta } from '../utils/format'
 
-export default function EventPage({ eventId, events, onOpenReceipt }) {
+export default function EventPage({ eventId, events, venues, onOpenReceipt }) {
+  const [copiedPost, setCopiedPost] = useState(false)
   const ev = events.find((e) => e.event_id === eventId) || events[0]
   if (!ev) {
     return (
@@ -17,6 +19,18 @@ export default function EventPage({ eventId, events, onOpenReceipt }) {
 
   const vm = verdictMeta(ev.verdict.verdict)
   const f = ev.features
+  const topVenues = ev.top_venues?.length
+    ? ev.top_venues
+    : venues?.asset_top_venues?.[ev.symbol]?.venues || []
+  const venueReceiptId = ev.venue_receipt_id || venues?.asset_top_venues?.[ev.symbol]?.receipt_id
+
+  function copyXSummary() {
+    const share = f.long_share != null ? `${(f.long_share * 100).toFixed(1)}% longs` : 'n/a'
+    const text = `${ev.symbol} -${fmtPct(ev.drawdown_pct)} (${fmtPrice(ev.peak_price)} -> ${fmtPrice(ev.trough_price)}) -> ${ev.verdict.verdict}: ${fmtUsd(f.long_liq_usd)} long liqs (${share}, ${f.liq_window_used || '24h'} window). Verified via @CoinMarketCap API receipts. #BuildwithCMC`
+    navigator.clipboard.writeText(text)
+    setCopiedPost(true)
+    setTimeout(() => setCopiedPost(false), 1800)
+  }
 
   return (
     <div className="page-stack">
@@ -25,7 +39,13 @@ export default function EventPage({ eventId, events, onOpenReceipt }) {
           <ArrowLeft size={14} />
           <span>All Events</span>
         </a>
-        <span className="mono muted small">{ev.event_id}</span>
+        <div className="row-actions">
+          <button type="button" className="btn btn-sm" onClick={copyXSummary}>
+            {copiedPost ? <Check size={13} /> : <Copy size={13} />}
+            <span>{copiedPost ? 'Copied X Summary' : 'Copy X / Post Summary'}</span>
+          </button>
+          <span className="mono muted small">{ev.event_id}</span>
+        </div>
       </div>
 
       <SpotlightCard className="verdict-panel">
@@ -134,6 +154,59 @@ export default function EventPage({ eventId, events, onOpenReceipt }) {
           </table>
         </div>
       </section>
+
+      {topVenues.length > 0 && (
+        <section className="panel">
+          <div className="panel-header">
+            <div>
+              <h2>Top {ev.symbol} Perpetual Venues by Open Interest</h2>
+              <p className="muted small">
+                Extracted from CMC derivatives market pairs (funding rate, OI, and index basis per venue).
+              </p>
+            </div>
+            {venueReceiptId && (
+              <button
+                type="button"
+                className="btn btn-sm"
+                onClick={() => onOpenReceipt(venueReceiptId)}
+              >
+                <FileCheck2 size={13} />
+                <span>Perp Pairs Receipt</span>
+              </button>
+            )}
+          </div>
+          <div tabIndex={0} role="region" aria-label="Top perpetual venues" className="table-wrap">
+            <table className="data-table">
+              <thead>
+                <tr>
+                  <th>Exchange</th>
+                  <th>Pair</th>
+                  <th>Open Interest</th>
+                  <th>24h Volume</th>
+                  <th>Funding Rate</th>
+                  <th>Index Basis</th>
+                </tr>
+              </thead>
+              <tbody>
+                {topVenues.map((v, idx) => (
+                  <tr key={`${v.exchange_name}-${v.market_pair_symbol}-${idx}`}>
+                    <td><strong>{v.exchange_name}</strong></td>
+                    <td className="mono">{v.market_pair_symbol}</td>
+                    <td className="mono">{fmtUsd(v.open_interest)}</td>
+                    <td className="mono">{fmtUsd(v.volume_24h)}</td>
+                    <td className="mono">
+                      {v.funding_rate != null ? `${(v.funding_rate * 100).toFixed(4)}%` : 'n/a'}
+                    </td>
+                    <td className="mono">
+                      {v.index_basis != null ? `${(v.index_basis * 100).toFixed(4)}%` : 'n/a'}
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </section>
+      )}
 
       <section className="panel">
         <h2>Post-Trough Recovery Division</h2>

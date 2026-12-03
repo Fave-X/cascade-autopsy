@@ -12,8 +12,10 @@ from .models import (
     AssetDerivsSummary,
     AssetLiquidation,
     Candle,
+    ExchangeLiquidation,
     Receipt,
     SnapshotRecord,
+    VenuePairSummary,
 )
 from .receipts import make_receipt
 
@@ -99,6 +101,7 @@ def _parse_derivs_pairs(
     bases: list[float] = []
     top_venue: str | None = None
     top_venue_oi = -1.0
+    venue_rows: list[VenuePairSummary] = []
 
     for p in pairs:
         rq = (p.get("exchange_reported_quotes") or [{}])[0]
@@ -106,10 +109,11 @@ def _parse_derivs_pairs(
         oi = float(nq.get("open_interest") or rq.get("open_interest") or 0.0)
         vol = float(nq.get("volume_24h") or rq.get("volume_24h_quote") or 0.0)
         total_oi += oi
+        ex_name = str((p.get("exchange") or {}).get("exchange_name") or "Unknown")
 
         if oi > top_venue_oi:
             top_venue_oi = oi
-            top_venue = (p.get("exchange") or {}).get("exchange_name")
+            top_venue = ex_name
 
         fr = rq.get("funding_rate")
         if fr is not None:
@@ -121,6 +125,19 @@ def _parse_derivs_pairs(
         if ib is not None:
             bases.append(float(ib))
 
+        venue_rows.append(
+            VenuePairSummary(
+                exchange_name=ex_name,
+                market_pair_symbol=str(p.get("market_pair_symbol") or f"{symbol}/PERP"),
+                open_interest=round(oi, 2),
+                volume_24h=round(vol, 2),
+                funding_rate=float(fr) if fr is not None else None,
+                index_basis=float(ib) if ib is not None else None,
+            )
+        )
+
+    venue_rows.sort(key=lambda v: v.open_interest, reverse=True)
+
     return AssetDerivsSummary(
         crypto_id=crypto_id,
         symbol=symbol,
@@ -131,7 +148,40 @@ def _parse_derivs_pairs(
         median_index_basis=statistics.median(bases) if bases else None,
         top_venue=top_venue,
         receipt_id=receipt_id,
+        top_venues=venue_rows[:6],
     )
+
+
+def _parse_exchange_liquidations(
+    call_obj: dict[str, Any], captured_at: str, receipt_id: str
+) -> list[ExchangeLiquidation]:
+    items = ((call_obj.get("response") or {}).get("data") or {}).get("exchanges") or []
+    out: list[ExchangeLiquidation] = []
+    for item in items:
+        quotes = item.get("quotes") or []
+        if not quotes:
+            continue
+        q = quotes[0]
+        out.append(
+            ExchangeLiquidation(
+                exchange_id=int(item.get("exchange_id") or 0),
+                name=str(item.get("name") or "Unknown"),
+                slug=str(item.get("slug") or ""),
+                captured_at=captured_at,
+                total_1h=float(q.get("total_liquidations_1h") or 0.0),
+                long_1h=float(q.get("long_liquidations_1h") or 0.0),
+                short_1h=float(q.get("short_liquidations_1h") or 0.0),
+                total_4h=float(q.get("total_liquidations_4h") or 0.0),
+                long_4h=float(q.get("long_liquidations_4h") or 0.0),
+                short_4h=float(q.get("short_liquidations_4h") or 0.0),
+                total_24h=float(q.get("total_liquidations_24h") or 0.0),
+                long_24h=float(q.get("long_liquidations_24h") or 0.0),
+                short_24h=float(q.get("short_liquidations_24h") or 0.0),
+                receipt_id=receipt_id,
+            )
+        )
+    out.sort(key=lambda e: e.total_24h, reverse=True)
+    return out
 
 
 def load_snapshot_file(path: Path, root: Path | None = None) -> SnapshotRecord:
@@ -163,6 +213,12 @@ def load_snapshot_file(path: Path, root: Path | None = None) -> SnapshotRecord:
         if liq_rid in receipts
         else {}
     )
+    ex_rid = f"{stamp}:liquidations_exchange"
+    exchange_liquidations = (
+        _parse_exchange_liquidations(calls["liquidations_exchange"], captured_at, ex_rid)
+        if ex_rid in receipts
+        else []
+    )
 
     asset_map = {str(a["symbol"]).upper(): int(a["id"]) for a in (raw.get("assets") or [])}
     derivs: dict[str, AssetDerivsSummary] = {}
@@ -192,6 +248,7 @@ def load_snapshot_file(path: Path, root: Path | None = None) -> SnapshotRecord:
         derivs=derivs,
         candles_by_symbol=candles_by_symbol,
         receipts=receipts,
+        exchange_liquidations=exchange_liquidations,
     )
 
 

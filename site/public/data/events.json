@@ -191,7 +191,58 @@
         "20261203T144722Z:liquidations_crypto",
         "20261203T144722Z:derivs_pairs_BTC"
       ]
-    }
+    },
+    "top_venues": [
+      {
+        "exchange_name": "DigiFinex",
+        "market_pair_symbol": "BTC/USDT",
+        "open_interest": 8309337170.49,
+        "volume_24h": 25414839192.66,
+        "funding_rate": 0.00011,
+        "index_basis": 0.00057871248887
+      },
+      {
+        "exchange_name": "Binance",
+        "market_pair_symbol": "BTC/USDT",
+        "open_interest": 6358595793.71,
+        "volume_24h": 38675733449.94,
+        "funding_rate": -1.449e-05,
+        "index_basis": 0.00044480323028
+      },
+      {
+        "exchange_name": "BTCC",
+        "market_pair_symbol": "BTC/USDT",
+        "open_interest": 6338057075.75,
+        "volume_24h": 15122164736.16,
+        "funding_rate": 1.8e-05,
+        "index_basis": 8.629716739e-05
+      },
+      {
+        "exchange_name": "FameEX",
+        "market_pair_symbol": "BTC/USDT",
+        "open_interest": 5152886522.34,
+        "volume_24h": 6594536739.43,
+        "funding_rate": 1.76e-06,
+        "index_basis": 0.00126761792245
+      },
+      {
+        "exchange_name": "BKG",
+        "market_pair_symbol": "BTC/USDT",
+        "open_interest": 5083839494.17,
+        "volume_24h": 10561516629.63,
+        "funding_rate": 1.4e-05,
+        "index_basis": -0.00024879060484
+      },
+      {
+        "exchange_name": "Deepcoin",
+        "market_pair_symbol": "BTC/USDT",
+        "open_interest": 4627927460.78,
+        "volume_24h": 7326988488.21,
+        "funding_rate": 0.00011583,
+        "index_basis": 0.00393748668149
+      }
+    ],
+    "venue_receipt_id": "20261203T151413Z:derivs_pairs_BTC"
   },
   {
     "event_id": "ETH_20261203T095400",
@@ -385,7 +436,58 @@
         "20261203T144722Z:liquidations_crypto",
         "20261203T144722Z:derivs_pairs_ETH"
       ]
-    }
+    },
+    "top_venues": [
+      {
+        "exchange_name": "Cofinex",
+        "market_pair_symbol": "ETH/USDT",
+        "open_interest": 28019714167.27,
+        "volume_24h": 396465191.16,
+        "funding_rate": 3.3e-05,
+        "index_basis": 0.00065245574157
+      },
+      {
+        "exchange_name": "Binance",
+        "market_pair_symbol": "ETH/USDT",
+        "open_interest": 4255008622.34,
+        "volume_24h": 16582313121.57,
+        "funding_rate": 2.868e-05,
+        "index_basis": 0.00026466378543
+      },
+      {
+        "exchange_name": "BTCC",
+        "market_pair_symbol": "ETH/USDT",
+        "open_interest": 4191952546.91,
+        "volume_24h": 5055883607.36,
+        "funding_rate": 3.2e-05,
+        "index_basis": 8.629716514e-05
+      },
+      {
+        "exchange_name": "DigiFinex",
+        "market_pair_symbol": "ETH/USDT",
+        "open_interest": 3385353824.53,
+        "volume_24h": 9624841606.25,
+        "funding_rate": 0.0,
+        "index_basis": 0.00060620385306
+      },
+      {
+        "exchange_name": "WEEX",
+        "market_pair_symbol": "ETH/USDT",
+        "open_interest": 2516986137.72,
+        "volume_24h": 5501778873.94,
+        "funding_rate": 7.841e-05,
+        "index_basis": 0.0002380860381
+      },
+      {
+        "exchange_name": "BKG",
+        "market_pair_symbol": "ETH/USDT",
+        "open_interest": 2343089974.62,
+        "volume_24h": 4395317946.89,
+        "funding_rate": 2.9e-05,
+        "index_basis": -0.00042439129504
+      }
+    ],
+    "venue_receipt_id": "20261203T151413Z:derivs_pairs_ETH"
   },
   {
     "event_id": "ETH_20261203T055900",
@@ -591,7 +693,58 @@
         "20261203T144722Z:liquidations_crypto",
         "20261203T144722Z:derivs_pairs_ETH"
       ]
-    }
+    },
+    "top_venues": [
+      {
+        "exchange_name": "Cofinex",
+        "market_pair_symbol": "ETH/USDT",
+        "open_interest": 28019714167.27,
+        "volume_24h": 396465191.16,
+        "funding_rate": 3.3e-05,
+        "index_basis": 0.00065245574157
+      },
+      {
+        "exchange_name": "Binance",
+        "market_pair_symbol": "ETH/USDT",
+        "open_interest": 4255008622.34,
+        "volume_24h": 16582313121.57,
+        "funding_rate": 2.868e-05,
+        "index_basis": 0.00026466378543
+      },
+      {
+        "exchange_name": "BTCC",
+        "market_pair_symbol": "ETH/USDT",
+        "open_interest": 4191952546.91,
+        "volume_24h": 5055883607.36,
+        "funding_rate": 3.2e-05,
+        "index_basis": 8.629716514e-05
+      },
+      {
+        "exchange_name": "DigiFinex",
+        "market_pair_symbol": "ETH/USDT",
+        "open_interest": 3385353824.53,
+        "volume_24h": 9624841606.25,
+        "funding_rate": 0.0,
+        "index_basis": 0.00060620385306
+      },
+      {
+        "exchange_name": "WEEX",
+        "market_pair_symbol": "ETH/USDT",
+        "open_interest": 2516986137.72,
+        "volume_24h": 5501778873.94,
+        "funding_rate": 7.841e-05,
+        "index_basis": 0.0002380860381
+      },
+      {
+        "exchange_name": "BKG",
+        "market_pair_symbol": "ETH/USDT",
+        "open_interest": 2343089974.62,
+        "volume_24h": 4395317946.89,
+        "funding_rate": 2.9e-05,
+        "index_basis": -0.00042439129504
+      }
+    ],
+    "venue_receipt_id": "20261203T151413Z:derivs_pairs_ETH"
   },
   {
     "event_id": "HYPE_20261203T055900",
@@ -797,7 +950,58 @@
         "20261203T144722Z:liquidations_crypto",
         "20261203T144722Z:derivs_pairs_HYPE"
       ]
-    }
+    },
+    "top_venues": [
+      {
+        "exchange_name": "Hyperliquid",
+        "market_pair_symbol": "HYPE/USDC",
+        "open_interest": 595676708.62,
+        "volume_24h": 1077661628.47,
+        "funding_rate": 1.25e-05,
+        "index_basis": 0.01031224790043
+      },
+      {
+        "exchange_name": "Cofinex",
+        "market_pair_symbol": "HYPE/USDT",
+        "open_interest": 412396266.26,
+        "volume_24h": 46872867.61,
+        "funding_rate": 5e-05,
+        "index_basis": 0.00012682953018
+      },
+      {
+        "exchange_name": "Gate",
+        "market_pair_symbol": "HYPE/USDT",
+        "open_interest": 362987060.04,
+        "volume_24h": 84276554.26,
+        "funding_rate": -3.8e-06,
+        "index_basis": 0.00158766914016
+      },
+      {
+        "exchange_name": "Binance",
+        "market_pair_symbol": "HYPE/USDT",
+        "open_interest": 282389953.21,
+        "volume_24h": 1279044989.58,
+        "funding_rate": 1.586e-05,
+        "index_basis": 9.7587924e-07
+      },
+      {
+        "exchange_name": "BKG",
+        "market_pair_symbol": "HYPE/USDT",
+        "open_interest": 236153617.38,
+        "volume_24h": 380878843.23,
+        "funding_rate": 1.6e-05,
+        "index_basis": -0.00057179797331
+      },
+      {
+        "exchange_name": "OrangeX",
+        "market_pair_symbol": "HYPE/USDT",
+        "open_interest": 218438761.34,
+        "volume_24h": 576960723.51,
+        "funding_rate": 0.0001,
+        "index_basis": 0.00116541953057
+      }
+    ],
+    "venue_receipt_id": "20261203T151413Z:derivs_pairs_HYPE"
   },
   {
     "event_id": "SOL_20261203T055900",
@@ -1003,7 +1207,58 @@
         "20261203T144722Z:liquidations_crypto",
         "20261203T144722Z:derivs_pairs_SOL"
       ]
-    }
+    },
+    "top_venues": [
+      {
+        "exchange_name": "OneEx",
+        "market_pair_symbol": "SOL/USDT",
+        "open_interest": 3421459865.57,
+        "volume_24h": 96752103.8,
+        "funding_rate": -7.4878630136961e-05,
+        "index_basis": -0.00111012172272
+      },
+      {
+        "exchange_name": "Cofinex",
+        "market_pair_symbol": "SOL/USDT",
+        "open_interest": 915865945.92,
+        "volume_24h": 109323041.42,
+        "funding_rate": -0.000105,
+        "index_basis": 0.00151201567793
+      },
+      {
+        "exchange_name": "OrangeX",
+        "market_pair_symbol": "SOL/USDT",
+        "open_interest": 732849716.9,
+        "volume_24h": 2315304423.56,
+        "funding_rate": -2e-05,
+        "index_basis": -0.0001289032032
+      },
+      {
+        "exchange_name": "Binance",
+        "market_pair_symbol": "SOL/USDT",
+        "open_interest": 618004645.75,
+        "volume_24h": 3322396563.59,
+        "funding_rate": -0.00017447,
+        "index_basis": 6.605834977e-05
+      },
+      {
+        "exchange_name": "DigiFinex",
+        "market_pair_symbol": "SOL/USDT",
+        "open_interest": 585097444.43,
+        "volume_24h": 1929606383.63,
+        "funding_rate": -0.00032,
+        "index_basis": 0.00084037993349
+      },
+      {
+        "exchange_name": "BKG",
+        "market_pair_symbol": "SOL/USDT",
+        "open_interest": 566799277.24,
+        "volume_24h": 861944956.92,
+        "funding_rate": 0.000174,
+        "index_basis": -0.00043073779241
+      }
+    ],
+    "venue_receipt_id": "20261203T151413Z:derivs_pairs_SOL"
   },
   {
     "event_id": "BNB_20261203T095800",
@@ -1197,7 +1452,58 @@
         "20261203T144722Z:liquidations_crypto",
         "20261203T144722Z:derivs_pairs_BNB"
       ]
-    }
+    },
+    "top_venues": [
+      {
+        "exchange_name": "Cofinex",
+        "market_pair_symbol": "BNB/USDT",
+        "open_interest": 2785582815.23,
+        "volume_24h": 18252748.67,
+        "funding_rate": -0.000138,
+        "index_basis": 0.00014480160359
+      },
+      {
+        "exchange_name": "Coincall",
+        "market_pair_symbol": "BNB/USD",
+        "open_interest": 451596763.34,
+        "volume_24h": 1187497.03,
+        "funding_rate": 0.0,
+        "index_basis": 0.00027115083794
+      },
+      {
+        "exchange_name": "BASEKX",
+        "market_pair_symbol": "BNB/USDT",
+        "open_interest": 311640028.92,
+        "volume_24h": 803968974.12,
+        "funding_rate": 0.0,
+        "index_basis": 8.76643941e-06
+      },
+      {
+        "exchange_name": "Binance",
+        "market_pair_symbol": "BNB/USDT",
+        "open_interest": 284298769.36,
+        "volume_24h": 572159787.89,
+        "funding_rate": 0.0,
+        "index_basis": 8.62971623e-05
+      },
+      {
+        "exchange_name": "BTCC",
+        "market_pair_symbol": "BNB/USDT",
+        "open_interest": 283144007.48,
+        "volume_24h": 152268345.1,
+        "funding_rate": 1e-05,
+        "index_basis": 8.62971752e-05
+      },
+      {
+        "exchange_name": "Gate",
+        "market_pair_symbol": "BNB/USDT",
+        "open_interest": 158191340.72,
+        "volume_24h": 24966952.64,
+        "funding_rate": 9.55e-05,
+        "index_basis": 0.00134929089347
+      }
+    ],
+    "venue_receipt_id": "20261203T151413Z:derivs_pairs_BNB"
   },
   {
     "event_id": "ZEC_20261203T055800",
@@ -1403,7 +1709,58 @@
         "20261203T144722Z:liquidations_crypto",
         "20261203T144722Z:derivs_pairs_ZEC"
       ]
-    }
+    },
+    "top_venues": [
+      {
+        "exchange_name": "Cofinex",
+        "market_pair_symbol": "ZEC/USDT",
+        "open_interest": 3656356089.27,
+        "volume_24h": 98234654.78,
+        "funding_rate": 0.0001,
+        "index_basis": 0.00255712924195
+      },
+      {
+        "exchange_name": "BKG",
+        "market_pair_symbol": "ZEC/USDT",
+        "open_interest": 624430114.91,
+        "volume_24h": 951497587.42,
+        "funding_rate": 6.8e-05,
+        "index_basis": -0.00075851370624
+      },
+      {
+        "exchange_name": "Binance",
+        "market_pair_symbol": "ZEC/USDT",
+        "open_interest": 429280268.5,
+        "volume_24h": 2950058046.71,
+        "funding_rate": 6.821e-05,
+        "index_basis": 0.00118044845968
+      },
+      {
+        "exchange_name": "OrangeX",
+        "market_pair_symbol": "ZEC/USDT",
+        "open_interest": 416057940.12,
+        "volume_24h": 1111690578.46,
+        "funding_rate": 0.0001,
+        "index_basis": 0.00046961365384
+      },
+      {
+        "exchange_name": "AEGET",
+        "market_pair_symbol": "ZEC/USDT",
+        "open_interest": 311622756.08,
+        "volume_24h": 276841790.38,
+        "funding_rate": 0.0,
+        "index_basis": -0.00106281053176
+      },
+      {
+        "exchange_name": "ASTX",
+        "market_pair_symbol": "ZEC/USDT",
+        "open_interest": 228107979.98,
+        "volume_24h": 289209352.12,
+        "funding_rate": 0.0,
+        "index_basis": -0.0002680571915
+      }
+    ],
+    "venue_receipt_id": "20261203T151413Z:derivs_pairs_ZEC"
   },
   {
     "event_id": "DOGE_20261203T095400",
@@ -1597,7 +1954,58 @@
         "20261203T144722Z:liquidations_crypto",
         "20261203T144722Z:derivs_pairs_DOGE"
       ]
-    }
+    },
+    "top_venues": [
+      {
+        "exchange_name": "BVOX",
+        "market_pair_symbol": "DOGE/USDT",
+        "open_interest": 928370949.8,
+        "volume_24h": 72073483.71,
+        "funding_rate": 3.1e-05,
+        "index_basis": 0.01157558231902
+      },
+      {
+        "exchange_name": "Coincall",
+        "market_pair_symbol": "DOGE/USD",
+        "open_interest": 364369347.15,
+        "volume_24h": 1084050.7,
+        "funding_rate": 6.437e-05,
+        "index_basis": 0.00099378257144
+      },
+      {
+        "exchange_name": "Binance",
+        "market_pair_symbol": "DOGE/USDT",
+        "open_interest": 134038888.89,
+        "volume_24h": 513710091.88,
+        "funding_rate": 6.549e-05,
+        "index_basis": -5.15261175e-05
+      },
+      {
+        "exchange_name": "OrangeX",
+        "market_pair_symbol": "DOGE/USDT",
+        "open_interest": 127830915.62,
+        "volume_24h": 360473898.07,
+        "funding_rate": 0.0001,
+        "index_basis": 0.00010875385231
+      },
+      {
+        "exchange_name": "DigiFinex",
+        "market_pair_symbol": "DOGE/USDT",
+        "open_interest": 119330789.1,
+        "volume_24h": 451815317.72,
+        "funding_rate": -0.00018,
+        "index_basis": 0.00062538586684
+      },
+      {
+        "exchange_name": "BKG",
+        "market_pair_symbol": "DOGE/USDT",
+        "open_interest": 89710969.44,
+        "volume_24h": 131399223.08,
+        "funding_rate": 6.5e-05,
+        "index_basis": -0.00043065879622
+      }
+    ],
+    "venue_receipt_id": "20261203T151413Z:derivs_pairs_DOGE"
   },
   {
     "event_id": "SOL_20261203T095400",
@@ -1791,7 +2199,58 @@
         "20261203T144722Z:liquidations_crypto",
         "20261203T144722Z:derivs_pairs_SOL"
       ]
-    }
+    },
+    "top_venues": [
+      {
+        "exchange_name": "OneEx",
+        "market_pair_symbol": "SOL/USDT",
+        "open_interest": 3421459865.57,
+        "volume_24h": 96752103.8,
+        "funding_rate": -7.4878630136961e-05,
+        "index_basis": -0.00111012172272
+      },
+      {
+        "exchange_name": "Cofinex",
+        "market_pair_symbol": "SOL/USDT",
+        "open_interest": 915865945.92,
+        "volume_24h": 109323041.42,
+        "funding_rate": -0.000105,
+        "index_basis": 0.00151201567793
+      },
+      {
+        "exchange_name": "OrangeX",
+        "market_pair_symbol": "SOL/USDT",
+        "open_interest": 732849716.9,
+        "volume_24h": 2315304423.56,
+        "funding_rate": -2e-05,
+        "index_basis": -0.0001289032032
+      },
+      {
+        "exchange_name": "Binance",
+        "market_pair_symbol": "SOL/USDT",
+        "open_interest": 618004645.75,
+        "volume_24h": 3322396563.59,
+        "funding_rate": -0.00017447,
+        "index_basis": 6.605834977e-05
+      },
+      {
+        "exchange_name": "DigiFinex",
+        "market_pair_symbol": "SOL/USDT",
+        "open_interest": 585097444.43,
+        "volume_24h": 1929606383.63,
+        "funding_rate": -0.00032,
+        "index_basis": 0.00084037993349
+      },
+      {
+        "exchange_name": "BKG",
+        "market_pair_symbol": "SOL/USDT",
+        "open_interest": 566799277.24,
+        "volume_24h": 861944956.92,
+        "funding_rate": 0.000174,
+        "index_basis": -0.00043073779241
+      }
+    ],
+    "venue_receipt_id": "20261203T151413Z:derivs_pairs_SOL"
   },
   {
     "event_id": "BTC_20261203T055900",
@@ -1997,7 +2456,58 @@
         "20261203T144722Z:liquidations_crypto",
         "20261203T144722Z:derivs_pairs_BTC"
       ]
-    }
+    },
+    "top_venues": [
+      {
+        "exchange_name": "DigiFinex",
+        "market_pair_symbol": "BTC/USDT",
+        "open_interest": 8309337170.49,
+        "volume_24h": 25414839192.66,
+        "funding_rate": 0.00011,
+        "index_basis": 0.00057871248887
+      },
+      {
+        "exchange_name": "Binance",
+        "market_pair_symbol": "BTC/USDT",
+        "open_interest": 6358595793.71,
+        "volume_24h": 38675733449.94,
+        "funding_rate": -1.449e-05,
+        "index_basis": 0.00044480323028
+      },
+      {
+        "exchange_name": "BTCC",
+        "market_pair_symbol": "BTC/USDT",
+        "open_interest": 6338057075.75,
+        "volume_24h": 15122164736.16,
+        "funding_rate": 1.8e-05,
+        "index_basis": 8.629716739e-05
+      },
+      {
+        "exchange_name": "FameEX",
+        "market_pair_symbol": "BTC/USDT",
+        "open_interest": 5152886522.34,
+        "volume_24h": 6594536739.43,
+        "funding_rate": 1.76e-06,
+        "index_basis": 0.00126761792245
+      },
+      {
+        "exchange_name": "BKG",
+        "market_pair_symbol": "BTC/USDT",
+        "open_interest": 5083839494.17,
+        "volume_24h": 10561516629.63,
+        "funding_rate": 1.4e-05,
+        "index_basis": -0.00024879060484
+      },
+      {
+        "exchange_name": "Deepcoin",
+        "market_pair_symbol": "BTC/USDT",
+        "open_interest": 4627927460.78,
+        "volume_24h": 7326988488.21,
+        "funding_rate": 0.00011583,
+        "index_basis": 0.00393748668149
+      }
+    ],
+    "venue_receipt_id": "20261203T151413Z:derivs_pairs_BTC"
   },
   {
     "event_id": "BTC_20261203T125500",
@@ -2155,7 +2665,58 @@
         "20261203T144722Z:liquidations_crypto",
         "20261203T144722Z:derivs_pairs_BTC"
       ]
-    }
+    },
+    "top_venues": [
+      {
+        "exchange_name": "DigiFinex",
+        "market_pair_symbol": "BTC/USDT",
+        "open_interest": 8309337170.49,
+        "volume_24h": 25414839192.66,
+        "funding_rate": 0.00011,
+        "index_basis": 0.00057871248887
+      },
+      {
+        "exchange_name": "Binance",
+        "market_pair_symbol": "BTC/USDT",
+        "open_interest": 6358595793.71,
+        "volume_24h": 38675733449.94,
+        "funding_rate": -1.449e-05,
+        "index_basis": 0.00044480323028
+      },
+      {
+        "exchange_name": "BTCC",
+        "market_pair_symbol": "BTC/USDT",
+        "open_interest": 6338057075.75,
+        "volume_24h": 15122164736.16,
+        "funding_rate": 1.8e-05,
+        "index_basis": 8.629716739e-05
+      },
+      {
+        "exchange_name": "FameEX",
+        "market_pair_symbol": "BTC/USDT",
+        "open_interest": 5152886522.34,
+        "volume_24h": 6594536739.43,
+        "funding_rate": 1.76e-06,
+        "index_basis": 0.00126761792245
+      },
+      {
+        "exchange_name": "BKG",
+        "market_pair_symbol": "BTC/USDT",
+        "open_interest": 5083839494.17,
+        "volume_24h": 10561516629.63,
+        "funding_rate": 1.4e-05,
+        "index_basis": -0.00024879060484
+      },
+      {
+        "exchange_name": "Deepcoin",
+        "market_pair_symbol": "BTC/USDT",
+        "open_interest": 4627927460.78,
+        "volume_24h": 7326988488.21,
+        "funding_rate": 0.00011583,
+        "index_basis": 0.00393748668149
+      }
+    ],
+    "venue_receipt_id": "20261203T151413Z:derivs_pairs_BTC"
   },
   {
     "event_id": "HYPE_20261203T125500",
@@ -2313,6 +2874,57 @@
         "20261203T144722Z:liquidations_crypto",
         "20261203T144722Z:derivs_pairs_HYPE"
       ]
-    }
+    },
+    "top_venues": [
+      {
+        "exchange_name": "Hyperliquid",
+        "market_pair_symbol": "HYPE/USDC",
+        "open_interest": 595676708.62,
+        "volume_24h": 1077661628.47,
+        "funding_rate": 1.25e-05,
+        "index_basis": 0.01031224790043
+      },
+      {
+        "exchange_name": "Cofinex",
+        "market_pair_symbol": "HYPE/USDT",
+        "open_interest": 412396266.26,
+        "volume_24h": 46872867.61,
+        "funding_rate": 5e-05,
+        "index_basis": 0.00012682953018
+      },
+      {
+        "exchange_name": "Gate",
+        "market_pair_symbol": "HYPE/USDT",
+        "open_interest": 362987060.04,
+        "volume_24h": 84276554.26,
+        "funding_rate": -3.8e-06,
+        "index_basis": 0.00158766914016
+      },
+      {
+        "exchange_name": "Binance",
+        "market_pair_symbol": "HYPE/USDT",
+        "open_interest": 282389953.21,
+        "volume_24h": 1279044989.58,
+        "funding_rate": 1.586e-05,
+        "index_basis": 9.7587924e-07
+      },
+      {
+        "exchange_name": "BKG",
+        "market_pair_symbol": "HYPE/USDT",
+        "open_interest": 236153617.38,
+        "volume_24h": 380878843.23,
+        "funding_rate": 1.6e-05,
+        "index_basis": -0.00057179797331
+      },
+      {
+        "exchange_name": "OrangeX",
+        "market_pair_symbol": "HYPE/USDT",
+        "open_interest": 218438761.34,
+        "volume_24h": 576960723.51,
+        "funding_rate": 0.0001,
+        "index_basis": 0.00116541953057
+      }
+    ],
+    "venue_receipt_id": "20261203T151413Z:derivs_pairs_HYPE"
   }
 ]

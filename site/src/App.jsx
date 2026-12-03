@@ -10,7 +10,13 @@ import MethodPage from './pages/MethodPage'
 
 export default function App() {
   const [hash, setHash] = useState(() => window.location.hash || '#/')
-  const [data, setData] = useState({ events: [], baseRate: null, receipts: {}, meta: null })
+  const [data, setData] = useState({
+    events: [],
+    baseRate: null,
+    receipts: {},
+    meta: null,
+    venues: null,
+  })
   const [loading, setLoading] = useState(true)
   const [error, setError] = useState(null)
   const [activeReceiptId, setActiveReceiptId] = useState(null)
@@ -25,23 +31,25 @@ export default function App() {
     let cancelled = false
     async function load() {
       try {
-        const [evRes, brRes, rcRes, mtRes] = await Promise.all([
+        const [evRes, brRes, rcRes, mtRes, vnRes] = await Promise.all([
           fetch('./data/events.json'),
           fetch('./data/base_rate.json'),
           fetch('./data/receipts.json'),
           fetch('./data/meta.json'),
+          fetch('./data/venues.json'),
         ])
-        if (!evRes.ok || !brRes.ok || !rcRes.ok || !mtRes.ok) {
+        if (!evRes.ok || !brRes.ok || !rcRes.ok || !mtRes.ok || !vnRes.ok) {
           throw new Error('Failed to load static forensic snapshot data')
         }
-        const [events, baseRate, receipts, meta] = await Promise.all([
+        const [events, baseRate, receipts, meta, venues] = await Promise.all([
           evRes.json(),
           brRes.json(),
           rcRes.json(),
           mtRes.json(),
+          vnRes.json(),
         ])
         if (!cancelled) {
-          setData({ events, baseRate, receipts, meta })
+          setData({ events, baseRate, receipts, meta, venues })
           setLoading(false)
         }
       } catch (err) {
@@ -69,6 +77,7 @@ export default function App() {
         <EventPage
           eventId={eventId}
           events={data.events}
+          venues={data.venues}
           onOpenReceipt={setActiveReceiptId}
         />
       )
@@ -84,7 +93,7 @@ export default function App() {
       )
     }
     if (hash === '#/method') {
-      return <MethodPage baseRate={data.baseRate} meta={data.meta} />
+      return <MethodPage baseRate={data.baseRate} meta={data.meta} events={data.events} />
     }
     if (hash === '#/feedback') {
       return <FeedbackPage />
@@ -94,6 +103,7 @@ export default function App() {
         events={data.events}
         baseRate={data.baseRate}
         meta={data.meta}
+        venues={data.venues}
         onOpenReceipt={setActiveReceiptId}
       />
     )

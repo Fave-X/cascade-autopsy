@@ -56,6 +56,40 @@ class AssetLiquidation:
 
 
 @dataclass(frozen=True)
+class ExchangeLiquidation:
+    exchange_id: int
+    name: str
+    slug: str
+    captured_at: str
+    total_1h: float
+    long_1h: float
+    short_1h: float
+    total_4h: float
+    long_4h: float
+    short_4h: float
+    total_24h: float
+    long_24h: float
+    short_24h: float
+    receipt_id: str
+
+    def to_dict(self) -> dict[str, Any]:
+        return asdict(self)
+
+
+@dataclass(frozen=True)
+class VenuePairSummary:
+    exchange_name: str
+    market_pair_symbol: str
+    open_interest: float
+    volume_24h: float
+    funding_rate: float | None
+    index_basis: float | None
+
+    def to_dict(self) -> dict[str, Any]:
+        return asdict(self)
+
+
+@dataclass(frozen=True)
 class AssetDerivsSummary:
     crypto_id: int
     symbol: str
@@ -66,6 +100,7 @@ class AssetDerivsSummary:
     median_index_basis: float | None
     top_venue: str | None
     receipt_id: str
+    top_venues: list[VenuePairSummary] = field(default_factory=list)
 
 
 @dataclass(frozen=True)
@@ -77,6 +112,7 @@ class SnapshotRecord:
     derivs: dict[str, AssetDerivsSummary]
     candles_by_symbol: dict[str, list[Candle]]
     receipts: dict[str, Receipt]
+    exchange_liquidations: list[ExchangeLiquidation] = field(default_factory=list)
 
 
 @dataclass(frozen=True)

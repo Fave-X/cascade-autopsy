@@ -1,6 +1,7 @@
 import { useMemo, useState } from 'react'
 import { ArrowRight, FileCheck2, Zap } from 'lucide-react'
 import { motion } from 'motion/react'
+import ExchangeLiqPanel from '../components/ExchangeLiqPanel'
 import {
   AnimatedCounter,
   LiquidationSplitBar,
@@ -8,7 +9,7 @@ import {
 } from '../components/MotionPrimitives'
 import { fmtPct, fmtPrice, fmtUsd, fmtUtc, verdictMeta } from '../utils/format'
 
-export default function HomePage({ events, baseRate, meta, onOpenReceipt }) {
+export default function HomePage({ events, baseRate, meta, venues, onOpenReceipt }) {
   const [minThreshold, setMinThreshold] = useState('all')
   const [verdictFilter, setVerdictFilter] = useState('all')
   const [assetFilter, setAssetFilter] = useState('all')
@@ -177,7 +178,10 @@ export default function HomePage({ events, baseRate, meta, onOpenReceipt }) {
                       <span className={`badge ${vm.cls}`}>{vm.label}</span>
                     </td>
                     <td>
-                      <div className="mono">{fmtUsd(f.long_liq_usd)} <span className="muted small">({f.liq_window_used || 'n/a'})</span></div>
+                      <div className="mono">
+                        {fmtUsd(f.long_liq_usd)}{' '}
+                        <span className="muted small">({f.liq_window_used || 'n/a'})</span>
+                      </div>
                       <LiquidationSplitBar longShare={f.long_share} compact />
                     </td>
                     <td className="mono">
@@ -219,6 +223,8 @@ export default function HomePage({ events, baseRate, meta, onOpenReceipt }) {
           </table>
         </div>
       </section>
+
+      <ExchangeLiqPanel venues={venues} onOpenReceipt={onOpenReceipt} />
     </div>
   )
 }
