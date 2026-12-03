@@ -1,4 +1,5 @@
-import { Activity, ExternalLink, ShieldCheck } from 'lucide-react'
+import { Activity, ExternalLink } from 'lucide-react'
+import { motion } from 'motion/react'
 
 const LINKS = [
   { href: '#/', label: 'Crash Feed', match: (h) => h === '#/' || h === '' || h.startsWith('#/event/') },
@@ -18,23 +19,33 @@ export default function Navbar({ hash, meta }) {
         </a>
 
         <nav className="nav-links" aria-label="Main navigation">
-          {LINKS.map((item) => (
-            <a
-              key={item.href}
-              href={item.href}
-              className={`nav-link ${item.match(hash) ? 'is-active' : ''}`}
-            >
-              {item.label}
-            </a>
-          ))}
+          {LINKS.map((item) => {
+            const active = item.match(hash)
+            return (
+              <a
+                key={item.href}
+                href={item.href}
+                className={`nav-link ${active ? 'is-active' : ''}`}
+              >
+                {active && (
+                  <motion.span
+                    layoutId="nav-active-pill"
+                    className="nav-pill-bg"
+                    transition={{ type: 'spring', stiffness: 420, damping: 32 }}
+                  />
+                )}
+                <span className="nav-link-label">{item.label}</span>
+              </a>
+            )
+          })}
         </nav>
 
         <div className="nav-right">
           {meta && (
-            <span className="status-pill" title="Backed by committed CMC JSON snapshots">
-              <ShieldCheck size={14} />
-              <span>
-                {meta.snapshot_count} snapshot{meta.snapshot_count === 1 ? '' : 's'} · {meta.total_credits_used} credits
+            <span className="status-pill" title="Backed by hourly committed CMC JSON snapshots">
+              <span className="live-dot" aria-hidden="true" />
+              <span className="mono">
+                {meta.snapshot_count} snapshot{meta.snapshot_count === 1 ? '' : 's'} · {meta.total_credits_used} cr
               </span>
             </span>
           )}

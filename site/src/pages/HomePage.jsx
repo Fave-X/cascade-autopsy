@@ -1,5 +1,11 @@
 import { useMemo, useState } from 'react'
 import { ArrowRight, FileCheck2, Zap } from 'lucide-react'
+import { motion } from 'motion/react'
+import {
+  AnimatedCounter,
+  LiquidationSplitBar,
+  SpotlightCard,
+} from '../components/MotionPrimitives'
 import { fmtPct, fmtPrice, fmtUsd, fmtUtc, verdictMeta } from '../utils/format'
 
 export default function HomePage({ events, baseRate, meta, onOpenReceipt }) {
@@ -29,7 +35,12 @@ export default function HomePage({ events, baseRate, meta, onOpenReceipt }) {
 
   return (
     <div className="page-stack">
-      <section className="hero-banner">
+      <motion.section
+        className="hero-banner"
+        initial={{ opacity: 0, y: 10 }}
+        animate={{ opacity: 1, y: 0 }}
+        transition={{ duration: 0.25, ease: [0.22, 1, 0.36, 1] }}
+      >
         <div className="hero-top">
           <div>
             <p className="eyebrow">DETERMINISTIC CRASH ADJUDICATOR · MARKETS &amp; TRADING TOOLS</p>
@@ -45,52 +56,85 @@ export default function HomePage({ events, baseRate, meta, onOpenReceipt }) {
           <span className="callout-label">HEADLINE BASE RATE</span>
           <p className="callout-text">{baseRate?.headline}</p>
         </div>
-      </section>
+      </motion.section>
 
       <section className="kpi-grid">
-        <div className="kpi-card">
+        <SpotlightCard className="kpi-card" delay={0.03}>
           <span className="kpi-label">Events Adjudicated</span>
-          <strong className="kpi-value mono">{events.length}</strong>
+          <strong className="kpi-value">
+            <AnimatedCounter value={events.length} />
+          </strong>
           <span className="kpi-sub">Across {meta?.assets_tracked?.length || 0} top assets</span>
-        </div>
-        <div className="kpi-card">
+        </SpotlightCard>
+
+        <SpotlightCard className="kpi-card" delay={0.07}>
           <span className="kpi-label">Leverage Flushes</span>
-          <strong className="kpi-value mono text-flush">{counts['LEVERAGE FLUSH']}</strong>
+          <strong className="kpi-value text-flush">
+            <AnimatedCounter value={counts['LEVERAGE FLUSH']} />
+          </strong>
           <span className="kpi-sub">Forced liquidation cascades</span>
-        </div>
-        <div className="kpi-card">
+        </SpotlightCard>
+
+        <SpotlightCard className="kpi-card" delay={0.11}>
           <span className="kpi-label">Spot-Led / Wick / Incomplete</span>
           <strong className="kpi-value mono">
             {counts['SPOT-LED SELLING']} / {counts['THIN-BOOK WICK']} / {counts.INCOMPLETE}
           </strong>
           <span className="kpi-sub">Never guessed when data is missing</span>
-        </div>
-        <div className="kpi-card">
+        </SpotlightCard>
+
+        <SpotlightCard className="kpi-card" delay={0.15}>
           <span className="kpi-label">Committed Snapshots</span>
-          <strong className="kpi-value mono">{meta?.snapshot_count || 0}</strong>
-          <span className="kpi-sub">{meta?.total_credits_used || 0} CMC credits logged</span>
-        </div>
+          <strong className="kpi-value text-emerald">
+            <AnimatedCounter value={meta?.snapshot_count || 0} />
+          </strong>
+          <span className="kpi-sub">
+            <AnimatedCounter value={meta?.total_credits_used || 0} /> CMC credits logged
+          </span>
+        </SpotlightCard>
       </section>
 
       <section className="panel">
         <div className="panel-header">
           <div>
             <h2>Adjudicated Crash Feed</h2>
-            <p className="muted">Click any event for price + liquidation breakdown, or inspect the SHA-256 CMC receipt directly.</p>
+            <p className="muted small">
+              Click any event for price + liquidation breakdown, or inspect the SHA-256 CMC receipt directly.
+            </p>
           </div>
           <div className="filters">
-            <select aria-label="Filter drawdown threshold" value={minThreshold} onChange={(e) => setMinThreshold(e.target.value)}>
-              <option value="all">All Drops (&ge;3%)</option>
-              <option value="5">Major Crashes (&ge;5%)</option>
-            </select>
-            <select aria-label="Filter verdict" value={verdictFilter} onChange={(e) => setVerdictFilter(e.target.value)}>
+            <div className="pill-group" role="group" aria-label="Drawdown threshold">
+              <button
+                type="button"
+                className={`pill-btn ${minThreshold === 'all' ? 'is-active' : ''}`}
+                onClick={() => setMinThreshold('all')}
+              >
+                All &ge;3%
+              </button>
+              <button
+                type="button"
+                className={`pill-btn ${minThreshold === '5' ? 'is-active' : ''}`}
+                onClick={() => setMinThreshold('5')}
+              >
+                Major &ge;5%
+              </button>
+            </div>
+            <select
+              aria-label="Filter verdict"
+              value={verdictFilter}
+              onChange={(e) => setVerdictFilter(e.target.value)}
+            >
               <option value="all">All Verdicts</option>
               <option value="LEVERAGE FLUSH">LEVERAGE FLUSH</option>
               <option value="SPOT-LED SELLING">SPOT-LED SELLING</option>
               <option value="THIN-BOOK WICK">THIN-BOOK WICK</option>
               <option value="INCOMPLETE">INCOMPLETE</option>
             </select>
-            <select aria-label="Filter asset" value={assetFilter} onChange={(e) => setAssetFilter(e.target.value)}>
+            <select
+              aria-label="Filter asset"
+              value={assetFilter}
+              onChange={(e) => setAssetFilter(e.target.value)}
+            >
               <option value="all">All Assets</option>
               {assets.map((a) => (
                 <option key={a} value={a}>{a}</option>
@@ -99,7 +143,7 @@ export default function HomePage({ events, baseRate, meta, onOpenReceipt }) {
           </div>
         </div>
 
-        <div className="table-wrap">
+        <div tabIndex={0} role="region" aria-label="Adjudicated crash events" className="table-wrap">
           <table className="data-table">
             <thead>
               <tr>
@@ -107,7 +151,7 @@ export default function HomePage({ events, baseRate, meta, onOpenReceipt }) {
                 <th>Trough (UTC)</th>
                 <th>Drawdown</th>
                 <th>Verdict</th>
-                <th>Long Liq (Window)</th>
+                <th>Long Liq Split</th>
                 <th>Liq / Vol</th>
                 <th>6h Recovery</th>
                 <th>Actions</th>
@@ -132,9 +176,9 @@ export default function HomePage({ events, baseRate, meta, onOpenReceipt }) {
                     <td>
                       <span className={`badge ${vm.cls}`}>{vm.label}</span>
                     </td>
-                    <td className="mono">
-                      {fmtUsd(f.long_liq_usd)}
-                      <div className="muted small">{f.liq_window_used || 'n/a'} · {f.long_share != null ? `${(f.long_share * 100).toFixed(0)}% longs` : 'n/a'}</div>
+                    <td>
+                      <div className="mono">{fmtUsd(f.long_liq_usd)} <span className="muted small">({f.liq_window_used || 'n/a'})</span></div>
+                      <LiquidationSplitBar longShare={f.long_share} compact />
                     </td>
                     <td className="mono">
                       {f.liq_share_of_vol != null ? `${(f.liq_share_of_vol * 100).toFixed(2)}%` : 'n/a'}

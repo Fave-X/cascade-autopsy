@@ -1,5 +1,7 @@
 import { ArrowLeft, FileCheck2 } from 'lucide-react'
+import { motion } from 'motion/react'
 import EventChart from '../components/EventChart'
+import { LiquidationSplitBar, SpotlightCard } from '../components/MotionPrimitives'
 import { fmtPct, fmtPrice, fmtUsd, fmtUtc, verdictMeta } from '../utils/format'
 
 export default function EventPage({ eventId, events, onOpenReceipt }) {
@@ -26,18 +28,32 @@ export default function EventPage({ eventId, events, onOpenReceipt }) {
         <span className="mono muted small">{ev.event_id}</span>
       </div>
 
-      <section className="panel verdict-panel">
+      <SpotlightCard className="verdict-panel">
         <div className="verdict-header">
           <div>
             <div className="verdict-title-row">
               <h1 className="mono">{ev.symbol}</h1>
-              <span className={`badge badge-lg ${vm.cls}`}>{vm.label}</span>
+              <motion.span
+                initial={{ scale: 0.9, opacity: 0 }}
+                animate={{ scale: 1, opacity: 1 }}
+                transition={{ duration: 0.22 }}
+                className={`badge badge-lg ${vm.cls}`}
+              >
+                {vm.label}
+              </motion.span>
               <span className="mono text-flush">-{fmtPct(ev.drawdown_pct)}</span>
             </div>
             <p className="lead">{ev.verdict.headline}</p>
             <p className="muted small mono">Rule triggered: {ev.verdict.rule_triggered}</p>
           </div>
         </div>
+
+        <LiquidationSplitBar
+          longShare={f.long_share}
+          longUsd={fmtUsd(f.long_liq_usd)}
+          shortUsd={fmtUsd(f.short_liq_usd)}
+          windowLabel={`${f.liq_window_used || '24h'} window`}
+        />
 
         <div className="stat-strip">
           <div>
@@ -63,7 +79,7 @@ export default function EventPage({ eventId, events, onOpenReceipt }) {
             </strong>
           </div>
         </div>
-      </section>
+      </SpotlightCard>
 
       <section className="panel">
         <div className="panel-header">
@@ -82,7 +98,7 @@ export default function EventPage({ eventId, events, onOpenReceipt }) {
             <p className="muted small">Every figure links directly to the raw CoinMarketCap response receipt.</p>
           </div>
         </div>
-        <div className="table-wrap">
+        <div tabIndex={0} role="region" aria-label="Evidence rows" className="table-wrap">
           <table className="data-table">
             <thead>
               <tr>

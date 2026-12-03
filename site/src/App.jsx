@@ -1,3 +1,4 @@
+import { AnimatePresence, MotionConfig, motion } from 'motion/react'
 import { useEffect, useState } from 'react'
 import Navbar from './components/Navbar'
 import ReceiptDrawer from './components/ReceiptDrawer'
@@ -99,16 +100,30 @@ export default function App() {
   }
 
   return (
-    <div className="app-shell">
-      <Navbar hash={hash} meta={data.meta} />
-      <main className="container main-content">{renderRoute()}</main>
-      <footer className="footer">
-        <div className="container footer-inner muted small">
-          <span>Cascade Autopsy · Built for CoinMarketCap API Hackathon Round 2 (#BuildwithCMC)</span>
-          <span>Powered by CoinMarketCap Pro API · Static snapshot demo (zero keys in browser)</span>
-        </div>
-      </footer>
-      <ReceiptDrawer receipt={activeReceipt} onClose={() => setActiveReceiptId(null)} />
-    </div>
+    <MotionConfig reducedMotion="user">
+      <div className="app-shell">
+        <Navbar hash={hash} meta={data.meta} />
+        <main className="container main-content">
+          <AnimatePresence mode="wait">
+            <motion.div
+              key={hash || '#/'}
+              initial={{ opacity: 0, y: 6 }}
+              animate={{ opacity: 1, y: 0 }}
+              exit={{ opacity: 0, y: -4 }}
+              transition={{ duration: 0.16, ease: [0.22, 1, 0.36, 1] }}
+            >
+              {renderRoute()}
+            </motion.div>
+          </AnimatePresence>
+        </main>
+        <footer className="footer">
+          <div className="container footer-inner muted small">
+            <span>Cascade Autopsy · Built for CoinMarketCap API Hackathon Round 2 (#BuildwithCMC)</span>
+            <span>Powered by CoinMarketCap Pro API · Static snapshot demo (zero keys in browser)</span>
+          </div>
+        </footer>
+        <ReceiptDrawer receipt={activeReceipt} onClose={() => setActiveReceiptId(null)} />
+      </div>
+    </MotionConfig>
   )
 }

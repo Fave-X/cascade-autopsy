@@ -1,21 +1,72 @@
-import { Check, Copy, X } from 'lucide-react'
-import { useEffect, useId, useRef, useState } from 'react'
+import { Check, Copy, ShieldCheck, X } from 'lucide-react'
+import { useCallback, useEffect, useId, useRef, useState } from 'react'
 import { fmtUtc } from '../utils/format'
+
+let cachedDisplayTransitionSupport
+
+function canTransitionDisplay() {
+  if (cachedDisplayTransitionSupport !== undefined) return cachedDisplayTransitionSupport
+  if (!window.CSS?.supports?.('transition-behavior', 'allow-discrete') || !document.body) {
+    return false
+  }
+  const probe = document.createElement('div')
+  probe.style.cssText = 'transition: display 1s allow-discrete !important; display: block;'
+  document.body.appendChild(probe)
+  getComputedStyle(probe).display
+  probe.style.display = 'none'
+  cachedDisplayTransitionSupport = getComputedStyle(probe).display === 'block'
+  probe.remove()
+  return cachedDisplayTransitionSupport
+}
+
+function supportsTopLayerExit() {
+  return Boolean(window.CSS?.supports?.('overlay', 'auto') && canTransitionDisplay())
+}
 
 export default function ReceiptDrawer({ receipt, onClose }) {
   const dialogRef = useRef(null)
   const titleId = useId()
   const [copied, setCopied] = useState(false)
 
+  const closeAnimated = useCallback(async () => {
+    const dlg = dialogRef.current
+    if (!dlg || !dlg.open) return
+    if (!supportsTopLayerExit()) {
+      dlg.setAttribute('data-closing', '')
+      const animations = dlg.getAnimations({ subtree: true })
+      if (animations.length > 0) {
+        await Promise.race([
+          Promise.allSettled(animations.map((a) => a.finished)),
+          new Promise((r) => setTimeout(r, 400)),
+        ])
+      }
+      if (!dlg.hasAttribute('data-closing')) return
+      dlg.removeAttribute('data-closing')
+    }
+    dlg.close()
+  }, [])
+
   useEffect(() => {
     const dlg = dialogRef.current
     if (!dlg) return
     if (receipt && !dlg.open) {
+      dlg.removeAttribute('data-closing')
       dlg.showModal()
     } else if (!receipt && dlg.open) {
-      dlg.close()
+      closeAnimated()
     }
-  }, [receipt])
+  }, [receipt, closeAnimated])
+
+  useEffect(() => {
+    const dlg = dialogRef.current
+    if (!dlg) return
+    const onCancel = (e) => {
+      e.preventDefault()
+      closeAnimated()
+    }
+    dlg.addEventListener('cancel', onCancel)
+    return () => dlg.removeEventListener('cancel', onCancel)
+  }, [closeAnimated])
 
   // Fallback for browsers without <dialog closedby="any"> support
   useEffect(() => {
@@ -29,11 +80,11 @@ export default function ReceiptDrawer({ receipt, onClose }) {
         event.clientY <= rect.top + rect.height &&
         rect.left <= event.clientX &&
         event.clientX <= rect.left + rect.width
-      if (!inside) dlg.close()
+      if (!inside) closeAnimated()
     }
     dlg.addEventListener('click', handleBackdropClick)
     return () => dlg.removeEventListener('click', handleBackdropClick)
-  }, [])
+  }, [closeAnimated])
 
   function handleCopyCurl() {
     if (!receipt?.curl) return
@@ -54,13 +105,16 @@ export default function ReceiptDrawer({ receipt, onClose }) {
         <div className="receipt-content">
           <div className="receipt-header">
             <div>
-              <p className="eyebrow">COINMARKETCAP API RECEIPT</p>
+              <p className="eyebrow">
+                <ShieldCheck size={13} style={{ verticalAlign: 'text-bottom', marginRight: 5 }} />
+                VERIFIED COINMARKETCAP API RECEIPT
+              </p>
               <h2 id={titleId} className="mono">{receipt.receipt_id}</h2>
             </div>
             <button
               type="button"
               className="btn btn-ghost btn-sm"
-              onClick={() => dialogRef.current?.close()}
+              onClick={closeAnimated}
               aria-label="Close receipt"
             >
               <X size={16} />
@@ -87,7 +141,7 @@ export default function ReceiptDrawer({ receipt, onClose }) {
             </div>
             <div>
               <dt>SHA-256 Digest</dt>
-              <dd className="mono break-all">{receipt.sha256}</dd>
+              <dd className="mono break-all text-emerald">{receipt.sha256}</dd>
             </div>
             <div>
               <dt>Committed Source File</dt>

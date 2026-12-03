@@ -1,6 +1,7 @@
 import { Check, Copy, FileCheck2, Terminal, Zap } from 'lucide-react'
 import { useState } from 'react'
 import EventChart from '../components/EventChart'
+import { LiquidationSplitBar, SpotlightCard } from '../components/MotionPrimitives'
 import { fmtPct, fmtPrice, fmtUsd, verdictMeta } from '../utils/format'
 
 const LOCAL_VERIFY_CMD = `git clone https://github.com/Fave-X/cascade-autopsy.git
@@ -48,7 +49,7 @@ export default function JudgePage({ events, baseRate, meta, onOpenReceipt }) {
       </section>
 
       {flagship && (
-        <section className="panel">
+        <SpotlightCard>
           <div className="panel-header">
             <div>
               <div className="verdict-title-row">
@@ -61,7 +62,7 @@ export default function JudgePage({ events, baseRate, meta, onOpenReceipt }) {
               <p className="lead">{flagship.verdict.headline}</p>
               <p className="muted small mono">
                 Peak {fmtPrice(flagship.peak_price)} &rarr; Trough {fmtPrice(flagship.trough_price)} ·
-                24h Long Liqs {fmtUsd(flagship.features.long_liq_usd)}
+                Long Liqs {fmtUsd(flagship.features.long_liq_usd)}
               </p>
             </div>
             <div className="row-actions">
@@ -81,7 +82,16 @@ export default function JudgePage({ events, baseRate, meta, onOpenReceipt }) {
             </div>
           </div>
 
-          <EventChart event={flagship} />
+          <LiquidationSplitBar
+            longShare={flagship.features.long_share}
+            longUsd={fmtUsd(flagship.features.long_liq_usd)}
+            shortUsd={fmtUsd(flagship.features.short_liq_usd)}
+            windowLabel={`${flagship.features.liq_window_used || '24h'} window`}
+          />
+
+          <div style={{ marginTop: '1rem' }}>
+            <EventChart event={flagship} />
+          </div>
 
           <div className="evidence-mini-grid">
             {flagship.verdict.evidence_rows.map((row, idx) => (
@@ -92,11 +102,11 @@ export default function JudgePage({ events, baseRate, meta, onOpenReceipt }) {
               </div>
             ))}
           </div>
-        </section>
+        </SpotlightCard>
       )}
 
       {contrast && (
-        <section className="panel">
+        <SpotlightCard>
           <div className="panel-header">
             <div>
               <div className="verdict-title-row">
@@ -111,7 +121,7 @@ export default function JudgePage({ events, baseRate, meta, onOpenReceipt }) {
               Inspect {contrast.symbol}
             </a>
           </div>
-        </section>
+        </SpotlightCard>
       )}
 
       <section className="panel">
