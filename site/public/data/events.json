@@ -20,9 +20,9 @@
       "1": 0.1989
     },
     "recovery_fraction_detail": {
-      "6": "pending (4.1h elapsed; need 6h)",
-      "12": "pending (4.1h elapsed; need 12h)",
-      "24": "pending (4.1h elapsed; need 24h)"
+      "6": "pending (5.1h elapsed; need 6h)",
+      "12": "pending (5.1h elapsed; need 12h)",
+      "24": "pending (5.1h elapsed; need 24h)"
     },
     "candles": [
       {
@@ -120,6 +120,18 @@
         "market_cap": 1053223352537.17,
         "t_high": "2026-12-03T13:52:00.000Z",
         "t_low": "2026-12-03T13:00:00.000Z"
+      },
+      {
+        "t_open": "2026-12-03T14:00:00.000Z",
+        "t_close": "2026-12-03T14:59:59.999Z",
+        "open": 52448.388171552906,
+        "high": 53675.20139030723,
+        "low": 52157.72933284723,
+        "close": 52744.33215018944,
+        "volume_24h": 98384683494.15,
+        "market_cap": 1061787286150.6,
+        "t_high": "2026-12-03T14:35:00.000Z",
+        "t_low": "2026-12-03T14:46:00.000Z"
       }
     ],
     "features": {
@@ -169,13 +181,13 @@
         },
         {
           "metric": "6h Recovery / Wick",
-          "value": "pending (4.1h elapsed; need 6h) | wick 21%",
+          "value": "pending (5.1h elapsed; need 6h) | wick 21%",
           "interpretation": "Post-trough retracement division and intrabar rebound ratio",
-          "receipt_id": "20261203T144722Z:ohlcv_1h_BTC"
+          "receipt_id": "20261203T151413Z:ohlcv_1h_BTC"
         }
       ],
       "receipt_ids": [
-        "20261203T144722Z:ohlcv_1h_BTC",
+        "20261203T151413Z:ohlcv_1h_BTC",
         "20261203T144722Z:liquidations_crypto",
         "20261203T144722Z:derivs_pairs_BTC"
       ]
@@ -202,9 +214,9 @@
       "1": 0.2193
     },
     "recovery_fraction_detail": {
-      "6": "pending (4.1h elapsed; need 6h)",
-      "12": "pending (4.1h elapsed; need 12h)",
-      "24": "pending (4.1h elapsed; need 24h)"
+      "6": "pending (5.1h elapsed; need 6h)",
+      "12": "pending (5.1h elapsed; need 12h)",
+      "24": "pending (5.1h elapsed; need 24h)"
     },
     "candles": [
       {
@@ -302,6 +314,18 @@
         "market_cap": 188814731941.08,
         "t_high": "2026-12-03T13:52:00.000Z",
         "t_low": "2026-12-03T13:00:00.000Z"
+      },
+      {
+        "t_open": "2026-12-03T14:00:00.000Z",
+        "t_close": "2026-12-03T14:59:59.999Z",
+        "open": 1547.0836703011935,
+        "high": 1584.126034749707,
+        "low": 1545.8014977704684,
+        "close": 1567.9123192127315,
+        "volume_24h": 25071553711.73,
+        "market_cap": 191837748672.14,
+        "t_high": "2026-12-03T14:39:00.000Z",
+        "t_low": "2026-12-03T14:00:00.000Z"
       }
     ],
     "features": {
@@ -351,13 +375,13 @@
         },
         {
           "metric": "6h Recovery / Wick",
-          "value": "pending (4.1h elapsed; need 6h) | wick 35%",
+          "value": "pending (5.1h elapsed; need 6h) | wick 35%",
           "interpretation": "Post-trough retracement division and intrabar rebound ratio",
-          "receipt_id": "20261203T144722Z:ohlcv_1h_ETH"
+          "receipt_id": "20261203T151413Z:ohlcv_1h_ETH"
         }
       ],
       "receipt_ids": [
-        "20261203T144722Z:ohlcv_1h_ETH",
+        "20261203T151413Z:ohlcv_1h_ETH",
         "20261203T144722Z:liquidations_crypto",
         "20261203T144722Z:derivs_pairs_ETH"
       ]
@@ -385,8 +409,8 @@
     },
     "recovery_fraction_detail": {
       "6": "$25.28 / $66.42 = 38.1% (peak rebound $1,606.10 from $1,580.82)",
-      "12": "pending (8.0h elapsed; need 12h)",
-      "24": "pending (8.0h elapsed; need 24h)"
+      "12": "pending (9.0h elapsed; need 12h)",
+      "24": "pending (9.0h elapsed; need 24h)"
     },
     "candles": [
       {
@@ -559,11 +583,11 @@
           "metric": "6h Recovery / Wick",
           "value": "$25.28 / $66.42 = 38.1% (peak rebound $1,606.10 from $1,580.82) | wick 1%",
           "interpretation": "Post-trough retracement division and intrabar rebound ratio",
-          "receipt_id": "20261203T144722Z:ohlcv_1h_ETH"
+          "receipt_id": "20261203T151413Z:ohlcv_1h_ETH"
         }
       ],
       "receipt_ids": [
-        "20261203T144722Z:ohlcv_1h_ETH",
+        "20261203T151413Z:ohlcv_1h_ETH",
         "20261203T144722Z:liquidations_crypto",
         "20261203T144722Z:derivs_pairs_ETH"
       ]
@@ -591,8 +615,8 @@
     },
     "recovery_fraction_detail": {
       "6": "$1.03 / $2.50 = 41.0% (peak rebound $62.41 from $61.39)",
-      "12": "pending (8.0h elapsed; need 12h)",
-      "24": "pending (8.0h elapsed; need 24h)"
+      "12": "pending (9.0h elapsed; need 12h)",
+      "24": "pending (9.0h elapsed; need 24h)"
     },
     "candles": [
       {
@@ -765,11 +789,11 @@
           "metric": "6h Recovery / Wick",
           "value": "$1.03 / $2.50 = 41.0% (peak rebound $62.41 from $61.39) | wick 1%",
           "interpretation": "Post-trough retracement division and intrabar rebound ratio",
-          "receipt_id": "20261203T144722Z:ohlcv_1h_HYPE"
+          "receipt_id": "20261203T151413Z:ohlcv_1h_HYPE"
         }
       ],
       "receipt_ids": [
-        "20261203T144722Z:ohlcv_1h_HYPE",
+        "20261203T151413Z:ohlcv_1h_HYPE",
         "20261203T144722Z:liquidations_crypto",
         "20261203T144722Z:derivs_pairs_HYPE"
       ]
@@ -797,8 +821,8 @@
     },
     "recovery_fraction_detail": {
       "6": "$0.52 / $2.73 = 19.0% (peak rebound $68.38 from $67.86)",
-      "12": "pending (8.0h elapsed; need 12h)",
-      "24": "pending (8.0h elapsed; need 24h)"
+      "12": "pending (9.0h elapsed; need 12h)",
+      "24": "pending (9.0h elapsed; need 24h)"
     },
     "candles": [
       {
@@ -971,11 +995,11 @@
           "metric": "6h Recovery / Wick",
           "value": "$0.52 / $2.73 = 19.0% (peak rebound $68.38 from $67.86) | wick 0%",
           "interpretation": "Post-trough retracement division and intrabar rebound ratio",
-          "receipt_id": "20261203T144722Z:ohlcv_1h_SOL"
+          "receipt_id": "20261203T151413Z:ohlcv_1h_SOL"
         }
       ],
       "receipt_ids": [
-        "20261203T144722Z:ohlcv_1h_SOL",
+        "20261203T151413Z:ohlcv_1h_SOL",
         "20261203T144722Z:liquidations_crypto",
         "20261203T144722Z:derivs_pairs_SOL"
       ]
@@ -1002,9 +1026,9 @@
       "1": 0.0
     },
     "recovery_fraction_detail": {
-      "6": "pending (4.0h elapsed; need 6h)",
-      "12": "pending (4.0h elapsed; need 12h)",
-      "24": "pending (4.0h elapsed; need 24h)"
+      "6": "pending (5.0h elapsed; need 6h)",
+      "12": "pending (5.0h elapsed; need 12h)",
+      "24": "pending (5.0h elapsed; need 24h)"
     },
     "candles": [
       {
@@ -1102,6 +1126,18 @@
         "market_cap": 67182210290.78,
         "t_high": "2026-12-03T13:54:00.000Z",
         "t_low": "2026-12-03T13:00:00.000Z"
+      },
+      {
+        "t_open": "2026-12-03T14:00:00.000Z",
+        "t_close": "2026-12-03T14:59:59.999Z",
+        "open": 510.86272339016983,
+        "high": 519.3008924497047,
+        "low": 510.57796507482556,
+        "close": 516.5392173679166,
+        "volume_24h": 1721108606.17,
+        "market_cap": 68000912259.74,
+        "t_high": "2026-12-03T14:41:00.000Z",
+        "t_low": "2026-12-03T14:00:00.000Z"
       }
     ],
     "features": {
@@ -1151,13 +1187,13 @@
         },
         {
           "metric": "6h Recovery / Wick",
-          "value": "pending (4.0h elapsed; need 6h) | wick 2%",
+          "value": "pending (5.0h elapsed; need 6h) | wick 2%",
           "interpretation": "Post-trough retracement division and intrabar rebound ratio",
-          "receipt_id": "20261203T144722Z:ohlcv_1h_BNB"
+          "receipt_id": "20261203T151413Z:ohlcv_1h_BNB"
         }
       ],
       "receipt_ids": [
-        "20261203T144722Z:ohlcv_1h_BNB",
+        "20261203T151413Z:ohlcv_1h_BNB",
         "20261203T144722Z:liquidations_crypto",
         "20261203T144722Z:derivs_pairs_BNB"
       ]
@@ -1185,8 +1221,8 @@
     },
     "recovery_fraction_detail": {
       "6": "$5.75 / $28.66 = 20.1% (peak rebound $740.70 from $734.96)",
-      "12": "pending (8.0h elapsed; need 12h)",
-      "24": "pending (8.0h elapsed; need 24h)"
+      "12": "pending (9.0h elapsed; need 12h)",
+      "24": "pending (9.0h elapsed; need 24h)"
     },
     "candles": [
       {
@@ -1359,11 +1395,11 @@
           "metric": "6h Recovery / Wick",
           "value": "$5.75 / $28.66 = 20.1% (peak rebound $740.70 from $734.96) | wick 2%",
           "interpretation": "Post-trough retracement division and intrabar rebound ratio",
-          "receipt_id": "20261203T144722Z:ohlcv_1h_ZEC"
+          "receipt_id": "20261203T151413Z:ohlcv_1h_ZEC"
         }
       ],
       "receipt_ids": [
-        "20261203T144722Z:ohlcv_1h_ZEC",
+        "20261203T151413Z:ohlcv_1h_ZEC",
         "20261203T144722Z:liquidations_crypto",
         "20261203T144722Z:derivs_pairs_ZEC"
       ]
@@ -1390,9 +1426,9 @@
       "1": 0.1272
     },
     "recovery_fraction_detail": {
-      "6": "pending (4.1h elapsed; need 6h)",
-      "12": "pending (4.1h elapsed; need 12h)",
-      "24": "pending (4.1h elapsed; need 24h)"
+      "6": "pending (5.1h elapsed; need 6h)",
+      "12": "pending (5.1h elapsed; need 12h)",
+      "24": "pending (5.1h elapsed; need 24h)"
     },
     "candles": [
       {
@@ -1490,6 +1526,18 @@
         "market_cap": 8536940563.79,
         "t_high": "2026-12-03T13:52:00.000Z",
         "t_low": "2026-12-03T13:00:00.000Z"
+      },
+      {
+        "t_open": "2026-12-03T14:00:00.000Z",
+        "t_close": "2026-12-03T14:59:59.999Z",
+        "open": 0.054372007996795355,
+        "high": 0.05627957340476779,
+        "low": 0.05435402092226645,
+        "close": 0.05598851174445138,
+        "volume_24h": 895464611.91,
+        "market_cap": 8802815706.48,
+        "t_high": "2026-12-03T14:41:00.000Z",
+        "t_low": "2026-12-03T14:00:00.000Z"
       }
     ],
     "features": {
@@ -1539,13 +1587,13 @@
         },
         {
           "metric": "6h Recovery / Wick",
-          "value": "pending (4.1h elapsed; need 6h) | wick 8%",
+          "value": "pending (5.1h elapsed; need 6h) | wick 8%",
           "interpretation": "Post-trough retracement division and intrabar rebound ratio",
-          "receipt_id": "20261203T144722Z:ohlcv_1h_DOGE"
+          "receipt_id": "20261203T151413Z:ohlcv_1h_DOGE"
         }
       ],
       "receipt_ids": [
-        "20261203T144722Z:ohlcv_1h_DOGE",
+        "20261203T151413Z:ohlcv_1h_DOGE",
         "20261203T144722Z:liquidations_crypto",
         "20261203T144722Z:derivs_pairs_DOGE"
       ]
@@ -1572,9 +1620,9 @@
       "1": 0.0
     },
     "recovery_fraction_detail": {
-      "6": "pending (4.1h elapsed; need 6h)",
-      "12": "pending (4.1h elapsed; need 12h)",
-      "24": "pending (4.1h elapsed; need 24h)"
+      "6": "pending (5.1h elapsed; need 6h)",
+      "12": "pending (5.1h elapsed; need 12h)",
+      "24": "pending (5.1h elapsed; need 24h)"
     },
     "candles": [
       {
@@ -1672,6 +1720,18 @@
         "market_cap": 38631719858.27,
         "t_high": "2026-12-03T13:59:00.000Z",
         "t_low": "2026-12-03T13:00:00.000Z"
+      },
+      {
+        "t_open": "2026-12-03T14:00:00.000Z",
+        "t_close": "2026-12-03T14:59:59.999Z",
+        "open": 65.21569075752815,
+        "high": 66.8474262726518,
+        "low": 65.20050686975196,
+        "close": 66.36616236970555,
+        "volume_24h": 6676700699.89,
+        "market_cap": 39380176727.95,
+        "t_high": "2026-12-03T14:40:00.000Z",
+        "t_low": "2026-12-03T14:00:00.000Z"
       }
     ],
     "features": {
@@ -1721,13 +1781,13 @@
         },
         {
           "metric": "6h Recovery / Wick",
-          "value": "pending (4.1h elapsed; need 6h) | wick 20%",
+          "value": "pending (5.1h elapsed; need 6h) | wick 20%",
           "interpretation": "Post-trough retracement division and intrabar rebound ratio",
-          "receipt_id": "20261203T144722Z:ohlcv_1h_SOL"
+          "receipt_id": "20261203T151413Z:ohlcv_1h_SOL"
         }
       ],
       "receipt_ids": [
-        "20261203T144722Z:ohlcv_1h_SOL",
+        "20261203T151413Z:ohlcv_1h_SOL",
         "20261203T144722Z:liquidations_crypto",
         "20261203T144722Z:derivs_pairs_SOL"
       ]
@@ -1755,8 +1815,8 @@
     },
     "recovery_fraction_detail": {
       "6": "$751.44 / $1,946.26 = 38.6% (peak rebound $57,502.61 from $56,751.17)",
-      "12": "pending (8.0h elapsed; need 12h)",
-      "24": "pending (8.0h elapsed; need 24h)"
+      "12": "pending (9.0h elapsed; need 12h)",
+      "24": "pending (9.0h elapsed; need 24h)"
     },
     "candles": [
       {
@@ -1929,11 +1989,11 @@
           "metric": "6h Recovery / Wick",
           "value": "$751.44 / $1,946.26 = 38.6% (peak rebound $57,502.61 from $56,751.17) | wick 1%",
           "interpretation": "Post-trough retracement division and intrabar rebound ratio",
-          "receipt_id": "20261203T144722Z:ohlcv_1h_BTC"
+          "receipt_id": "20261203T151413Z:ohlcv_1h_BTC"
         }
       ],
       "receipt_ids": [
-        "20261203T144722Z:ohlcv_1h_BTC",
+        "20261203T151413Z:ohlcv_1h_BTC",
         "20261203T144722Z:liquidations_crypto",
         "20261203T144722Z:derivs_pairs_BTC"
       ]
@@ -1960,9 +2020,9 @@
       "1": 0.9969
     },
     "recovery_fraction_detail": {
-      "6": "pending (1.1h elapsed; need 6h)",
-      "12": "pending (1.1h elapsed; need 12h)",
-      "24": "pending (1.1h elapsed; need 24h)"
+      "6": "pending (2.1h elapsed; need 6h)",
+      "12": "pending (2.1h elapsed; need 12h)",
+      "24": "pending (2.1h elapsed; need 24h)"
     },
     "candles": [
       {
@@ -2024,6 +2084,18 @@
         "market_cap": 1053223352537.17,
         "t_high": "2026-12-03T13:52:00.000Z",
         "t_low": "2026-12-03T13:00:00.000Z"
+      },
+      {
+        "t_open": "2026-12-03T14:00:00.000Z",
+        "t_close": "2026-12-03T14:59:59.999Z",
+        "open": 52448.388171552906,
+        "high": 53675.20139030723,
+        "low": 52157.72933284723,
+        "close": 52744.33215018944,
+        "volume_24h": 98384683494.15,
+        "market_cap": 1061787286150.6,
+        "t_high": "2026-12-03T14:35:00.000Z",
+        "t_low": "2026-12-03T14:46:00.000Z"
       }
     ],
     "features": {
@@ -2073,13 +2145,13 @@
         },
         {
           "metric": "6h Recovery / Wick",
-          "value": "pending (1.1h elapsed; need 6h) | wick 32%",
+          "value": "pending (2.1h elapsed; need 6h) | wick 32%",
           "interpretation": "Post-trough retracement division and intrabar rebound ratio",
-          "receipt_id": "20261203T144722Z:ohlcv_1h_BTC"
+          "receipt_id": "20261203T151413Z:ohlcv_1h_BTC"
         }
       ],
       "receipt_ids": [
-        "20261203T144722Z:ohlcv_1h_BTC",
+        "20261203T151413Z:ohlcv_1h_BTC",
         "20261203T144722Z:liquidations_crypto",
         "20261203T144722Z:derivs_pairs_BTC"
       ]
@@ -2106,9 +2178,9 @@
       "1": 1.0
     },
     "recovery_fraction_detail": {
-      "6": "pending (1.1h elapsed; need 6h)",
-      "12": "pending (1.1h elapsed; need 12h)",
-      "24": "pending (1.1h elapsed; need 24h)"
+      "6": "pending (2.1h elapsed; need 6h)",
+      "12": "pending (2.1h elapsed; need 12h)",
+      "24": "pending (2.1h elapsed; need 24h)"
     },
     "candles": [
       {
@@ -2170,6 +2242,18 @@
         "market_cap": 15180738689.79,
         "t_high": "2026-12-03T13:59:00.000Z",
         "t_low": "2026-12-03T13:00:00.000Z"
+      },
+      {
+        "t_open": "2026-12-03T14:00:00.000Z",
+        "t_close": "2026-12-03T14:59:59.999Z",
+        "open": 60.52513960627438,
+        "high": 64.11600975337976,
+        "low": 60.51344464951397,
+        "close": 63.7983905836067,
+        "volume_24h": 2116141357.62,
+        "market_cap": 16050972923.74,
+        "t_high": "2026-12-03T14:57:00.000Z",
+        "t_low": "2026-12-03T14:00:00.000Z"
       }
     ],
     "features": {
@@ -2219,13 +2303,13 @@
         },
         {
           "metric": "6h Recovery / Wick",
-          "value": "pending (1.1h elapsed; need 6h) | wick 6%",
+          "value": "pending (2.1h elapsed; need 6h) | wick 6%",
           "interpretation": "Post-trough retracement division and intrabar rebound ratio",
-          "receipt_id": "20261203T144722Z:ohlcv_1h_HYPE"
+          "receipt_id": "20261203T151413Z:ohlcv_1h_HYPE"
         }
       ],
       "receipt_ids": [
-        "20261203T144722Z:ohlcv_1h_HYPE",
+        "20261203T151413Z:ohlcv_1h_HYPE",
         "20261203T144722Z:liquidations_crypto",
         "20261203T144722Z:derivs_pairs_HYPE"
       ]

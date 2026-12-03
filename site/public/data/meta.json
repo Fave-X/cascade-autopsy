@@ -1,8 +1,9 @@
 {
-  "generated_at": "2026-12-03T15:06:56.171983+00:00",
-  "snapshot_count": 1,
+  "generated_at": "2026-12-03T15:27:28.879012+00:00",
+  "snapshot_count": 2,
   "snapshots": [
-    "2026-12-03T14:47:22.956804+00:00"
+    "2026-12-03T14:47:22.956804+00:00",
+    "2026-12-03T15:14:13.996410+00:00"
   ],
   "assets_tracked": [
     "BNB",
@@ -16,7 +17,7 @@
     "XRP",
     "ZEC"
   ],
-  "total_credits_used": 24,
+  "total_credits_used": 48,
   "event_count": 12,
   "config": {
     "drawdown_pct": 5.0,
