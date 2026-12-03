@@ -1,0 +1,44 @@
+name: Hourly CMC snapshot
+
+# CMC liquidations / funding / OI are latest-only feeds. This job captures one
+# timestamped snapshot every hour and commits it, building a dated evidence log.
+on:
+  schedule:
+    - cron: "7 * * * *"   # every hour at :07 UTC
+  workflow_dispatch: {}    # allow manual runs from the Actions tab
+
+permissions:
+  contents: write
+
+concurrency:
+  group: snapshot
+  cancel-in-progress: false
+
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Capture snapshot
+        env:
+          CMC_API_KEY: ${{ secrets.CMC_API_KEY }}
+        run: python snapshot.py --top 10
+
+      - name: Commit snapshot
+        run: |
+          git config user.name "cascade-autopsy-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/snapshots
+          git diff --cached --quiet && exit 0
+          git commit -m "snapshot: $(date -u +%Y-%m-%dT%H:%MZ)"
+          for i in 1 2 3; do
+            git pull --rebase --quiet && git push && exit 0
+            sleep 5
+          done
+          exit 1

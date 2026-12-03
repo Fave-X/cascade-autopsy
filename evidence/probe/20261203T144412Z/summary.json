@@ -1,0 +1,240 @@
+{
+  "tier_guess": "BASIC (not upgraded yet)",
+  "plan": {
+    "credit_limit_monthly": 15000,
+    "credit_limit_monthly_reset": "In 28 days, 9 hours, 16 minutes",
+    "credit_limit_monthly_reset_timestamp": "2027-01-01T00:00:00.000Z",
+    "rate_limit_minute": 50
+  },
+  "results": [
+    {
+      "name": "key_info",
+      "purpose": "Plan tier + credit headroom",
+      "endpoint": "/v1/key/info",
+      "params": {},
+      "http": 200,
+      "ok": true,
+      "error_code": 0,
+      "error_message": null,
+      "credit_count": 0,
+      "latency_ms": 1193,
+      "shape": "dict keys=['plan', 'usage']"
+    },
+    {
+      "name": "quotes_latest_v2",
+      "purpose": "Latest quotes",
+      "endpoint": "/v2/cryptocurrency/quotes/latest",
+      "params": {
+        "symbol": "BTC,ETH,SOL"
+      },
+      "http": 200,
+      "ok": true,
+      "error_code": 0,
+      "error_message": null,
+      "credit_count": 1,
+      "latency_ms": 662,
+      "shape": "dict keys=['BTC', 'ETH', 'SOL']"
+    },
+    {
+      "name": "quotes_latest_v3",
+      "purpose": "Latest quotes (v3)",
+      "endpoint": "/v3/cryptocurrency/quotes/latest",
+      "params": {
+        "id": "1,1027,5426"
+      },
+      "http": 200,
+      "ok": true,
+      "error_code": "0",
+      "error_message": null,
+      "credit_count": 1,
+      "latency_ms": 857,
+      "shape": "list[3] keys=['tags', 'id', 'name', 'symbol', 'slug', 'is_active', 'infinite_supply', 'is_fiat', 'circulating_supply', 'total_supply', 'max_supply', 'date_added']"
+    },
+    {
+      "name": "listings_latest",
+      "purpose": "Top assets universe",
+      "endpoint": "/v1/cryptocurrency/listings/latest",
+      "params": {
+        "limit": "5"
+      },
+      "http": 200,
+      "ok": true,
+      "error_code": 0,
+      "error_message": null,
+      "credit_count": 1,
+      "latency_ms": 810,
+      "shape": "list[5] keys=['id', 'name', 'symbol', 'slug', 'infinite_supply', 'circulating_supply', 'total_supply', 'max_supply', 'date_added', 'num_market_pairs', 'cmc_rank', 'last_updated']"
+    },
+    {
+      "name": "global_metrics",
+      "purpose": "Market context",
+      "endpoint": "/v1/global-metrics/quotes/latest",
+      "params": {},
+      "http": 200,
+      "ok": true,
+      "error_code": 0,
+      "error_message": null,
+      "credit_count": 1,
+      "latency_ms": 862,
+      "shape": "dict keys=['quote', 'btc_dominance', 'eth_dominance', 'active_cryptocurrencies', 'total_cryptocurrencies', 'active_market_pairs', 'active_exchanges', 'total_exchanges', 'last_updated', 'eth_dominance_yesterday', 'btc_dominance_yesterday', 'eth_dominance_24h_percentage_change']"
+    },
+    {
+      "name": "ohlcv_1h_recent",
+      "purpose": "Hourly OHLCV, last 24h",
+      "endpoint": "/v2/cryptocurrency/ohlcv/historical",
+      "params": {
+        "id": "1",
+        "time_period": "hourly",
+        "interval": "1h",
+        "count": "24"
+      },
+      "http": 403,
+      "ok": false,
+      "error_code": 1006,
+      "error_message": "Your API Key subscription plan doesn't support this endpoint.",
+      "credit_count": 0,
+      "latency_ms": 920,
+      "shape": null
+    },
+    {
+      "name": "ohlcv_1h_45d_ago",
+      "purpose": "Hourly OHLCV 45 days back (tests >1 month cap)",
+      "endpoint": "/v2/cryptocurrency/ohlcv/historical",
+      "params": {
+        "id": "1",
+        "time_period": "hourly",
+        "interval": "1h",
+        "time_start": "2026-10-19T14:44:12Z",
+        "time_end": "2026-10-20T14:44:12Z"
+      },
+      "http": 403,
+      "ok": false,
+      "error_code": 1006,
+      "error_message": "Your API Key subscription plan doesn't support this endpoint.",
+      "credit_count": 0,
+      "latency_ms": 304,
+      "shape": null
+    },
+    {
+      "name": "ohlcv_1h_400d_ago",
+      "purpose": "Hourly OHLCV 400 days back (tests >1 year)",
+      "endpoint": "/v2/cryptocurrency/ohlcv/historical",
+      "params": {
+        "id": "1",
+        "time_period": "hourly",
+        "interval": "1h",
+        "time_start": "2025-10-29T14:44:12Z",
+        "time_end": "2025-10-30T14:44:12Z"
+      },
+      "http": 403,
+      "ok": false,
+      "error_code": 1006,
+      "error_message": "Your API Key subscription plan doesn't support this endpoint.",
+      "credit_count": 0,
+      "latency_ms": 411,
+      "shape": null
+    },
+    {
+      "name": "ohlcv_daily_2020",
+      "purpose": "Daily OHLCV, March 2020 crash",
+      "endpoint": "/v2/cryptocurrency/ohlcv/historical",
+      "params": {
+        "id": "1",
+        "time_period": "daily",
+        "time_start": "2020-03-01",
+        "time_end": "2020-03-31"
+      },
+      "http": 403,
+      "ok": false,
+      "error_code": 1006,
+      "error_message": "Your API Key subscription plan doesn't support this endpoint.",
+      "credit_count": 0,
+      "latency_ms": 355,
+      "shape": null
+    },
+    {
+      "name": "ohlcv_v5_candidate_a",
+      "purpose": "OHLCV Historical v5 (candidate path)",
+      "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+      "params": {
+        "id": "1",
+        "interval": "1h",
+        "count": "24"
+      },
+      "http": 200,
+      "ok": true,
+      "error_code": "0",
+      "error_message": null,
+      "credit_count": 1,
+      "latency_ms": 358,
+      "shape": "list[24] keys=[]"
+    },
+    {
+      "name": "liquidations_crypto",
+      "purpose": "Liquidations by cryptocurrency (rolling 24h)",
+      "endpoint": "/v5/derivatives/liquidations/cryptocurrency/list/latest",
+      "params": {},
+      "http": 200,
+      "ok": true,
+      "error_code": "0",
+      "error_message": null,
+      "credit_count": 1,
+      "latency_ms": 794,
+      "shape": "dict keys=['cryptocurrencies', 'total_size', 'has_more']"
+    },
+    {
+      "name": "derivs_market_pairs",
+      "purpose": "Derivatives market pairs: funding, OI, basis",
+      "endpoint": "/v5/cryptocurrency/derivatives/market-pairs/list/latest",
+      "params": {
+        "id": "1"
+      },
+      "http": 400,
+      "ok": false,
+      "error_code": "400",
+      "error_message": "'value' must contain at least one of [crypto_id, crypto_symbol, crypto_slug]",
+      "credit_count": 0,
+      "latency_ms": 1101,
+      "shape": null
+    },
+    {
+      "name": "derivs_exchanges",
+      "purpose": "Derivatives exchanges",
+      "endpoint": "/v5/exchange/derivatives/list",
+      "params": {},
+      "http": 200,
+      "ok": true,
+      "error_code": "0",
+      "error_message": null,
+      "credit_count": 1,
+      "latency_ms": 1517,
+      "shape": "dict keys=['exchanges']"
+    },
+    {
+      "name": "rwa_map",
+      "purpose": "RWA ID map (fallback option)",
+      "endpoint": "/v5/real-world-assets/map",
+      "params": {},
+      "http": 200,
+      "ok": true,
+      "error_code": "0",
+      "error_message": null,
+      "credit_count": 0,
+      "latency_ms": 1066,
+      "shape": "dict keys=['rwa_assets', 'total_size', 'has_more']"
+    },
+    {
+      "name": "rwa_quotes_historical",
+      "purpose": "RWA Quotes Historical (fallback option)",
+      "endpoint": "/v5/real-world-assets/quotes/historical",
+      "params": {},
+      "http": 400,
+      "ok": false,
+      "error_code": "4002",
+      "error_message": "Missing required parameter.",
+      "credit_count": 0,
+      "latency_ms": 356,
+      "shape": null
+    }
+  ]
+}

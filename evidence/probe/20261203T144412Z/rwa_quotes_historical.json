@@ -1,0 +1,19 @@
+{
+  "request": {
+    "endpoint": "/v5/real-world-assets/quotes/historical",
+    "params": {}
+  },
+  "http": 400,
+  "response": {
+    "status": {
+      "timestamp": "2026-12-03T14:44:21.953Z",
+      "error_code": "4002",
+      "error_message": "Missing required parameter.",
+      "elapsed": 1,
+      "credit_count": 0,
+      "category": "VALIDATION",
+      "error_detail": "At least one of 'rwa_id', 'rwa_slug', or 'symbol' is required. "
+    }
+  },
+  "raw_error": null
+}

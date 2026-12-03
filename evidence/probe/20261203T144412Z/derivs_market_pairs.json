@@ -1,0 +1,19 @@
+{
+  "request": {
+    "endpoint": "/v5/cryptocurrency/derivatives/market-pairs/list/latest",
+    "params": {
+      "id": "1"
+    }
+  },
+  "http": 400,
+  "response": {
+    "status": {
+      "timestamp": "2026-12-03T14:44:12.463Z",
+      "error_code": "400",
+      "error_message": "'value' must contain at least one of [crypto_id, crypto_symbol, crypto_slug]",
+      "elapsed": 1,
+      "credit_count": 0
+    }
+  },
+  "raw_error": null
+}

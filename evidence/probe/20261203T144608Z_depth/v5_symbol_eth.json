@@ -1,0 +1,22 @@
+{
+  "request": {
+    "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+    "params": {
+      "symbol": "ETH",
+      "interval": "1h",
+      "count": "5"
+    }
+  },
+  "http": 400,
+  "response": {
+    "status": {
+      "timestamp": "2026-12-03T14:45:47.213Z",
+      "error_code": "4001",
+      "error_message": "Invalid parameter.",
+      "elapsed": 1,
+      "credit_count": 0,
+      "category": "VALIDATION",
+      "error_detail": "symbol is not supported by this endpoint."
+    }
+  }
+}

@@ -1,0 +1,2323 @@
+{
+  "request": {
+    "endpoint": "/v5/derivatives/liquidations/cryptocurrency/list/latest",
+    "params": {}
+  },
+  "http": 200,
+  "response": {
+    "data": {
+      "cryptocurrencies": [
+        {
+          "name": "Bitcoin",
+          "symbol": "BTC",
+          "slug": "bitcoin",
+          "quotes": [
+            {
+              "symbol": "USD",
+              "crypto_id": 2781,
+              "total_liquidations_1h": 52739977.083347,
+              "long_liquidations_1h": 8685985.236946,
+              "short_liquidations_1h": 44053991.846401,
+              "total_liquidations_4h": 1014638090.261045,
+              "long_liquidations_4h": 925725085.2222311,
+              "short_liquidations_4h": 88913005.03881392,
+              "total_liquidations_24h": 2609605944.5882397,
+              "long_liquidations_24h": 2447126193.1112356,
+              "short_liquidations_24h": 162479751.477004,
+              "last_updated": "2026-12-03T14:43:00.000Z"
+            }
+          ],
+          "crypto_id": 1,
+          "cmc_rank": 1
+        },
+        {
+          "name": "Ethereum",
+          "symbol": "ETH",
+          "slug": "ethereum",
+          "quotes": [
+            {
+              "symbol": "USD",
+              "crypto_id": 2781,
+              "total_liquidations_1h": 20803383.6893,
+              "long_liquidations_1h": 2566782.82881,
+              "short_liquidations_1h": 18236600.86049,
+              "total_liquidations_4h": 123743117.5629574,
+              "long_liquidations_4h": 88199203.2560274,
+              "short_liquidations_4h": 35543914.30693,
+              "total_liquidations_24h": 457985469.5665684,
+              "long_liquidations_24h": 397761800.31664836,
+              "short_liquidations_24h": 60223669.24992,
+              "last_updated": "2026-12-03T14:43:00.000Z"
+            }
+          ],
+          "crypto_id": 1027,
+          "cmc_rank": 2
+        },
+        {
+          "name": "Solana",
+          "symbol": "SOL",
+          "slug": "solana",
+          "quotes": [
+            {
+              "symbol": "USD",
+              "crypto_id": 2781,
+              "total_liquidations_1h": 3514265.1593529996,
+              "long_liquidations_1h": 488707.219901,
+              "short_liquidations_1h": 3025557.939452,
+              "total_liquidations_4h": 21318781.954973567,
+              "long_liquidations_4h": 17539189.35298557,
+              "short_liquidations_4h": 3779592.6019879994,
+              "total_liquidations_24h": 65812140.92597472,
+              "long_liquidations_24h": 59835982.31839172,
+              "short_liquidations_24h": 5976158.607582999,
+              "last_updated": "2026-12-03T14:43:00.000Z"
+            }
+          ],
+          "crypto_id": 5426,
+          "cmc_rank": 7
+        },
+        {
+          "name": "Zcash",
+          "symbol": "ZEC",
+          "slug": "zcash",
+          "quotes": [
+            {
+              "symbol": "USD",
+              "crypto_id": 2781,
+              "total_liquidations_1h": 9179725.5063279,
+              "long_liquidations_1h": 735442.32908,
+              "short_liquidations_1h": 8444283.1772479,
+              "total_liquidations_4h": 17434140.5309102,
+              "long_liquidations_4h": 5976232.3508244,
+              "short_liquidations_4h": 11457908.1800858,
+              "total_liquidations_24h": 42045435.383672886,
+              "long_liquidations_24h": 28271056.562129084,
+              "short_liquidations_24h": 13774378.8215438,
+              "last_updated": "2026-12-03T14:43:00.000Z"
+            }
+          ],
+          "crypto_id": 1437,
+          "cmc_rank": 10
+        },
+        {
+          "name": "XRP",
+          "symbol": "XRP",
+          "slug": "xrp",
+          "quotes": [
+            {
+              "symbol": "USD",
+              "crypto_id": 2781,
+              "total_liquidations_1h": 649700.55394,
+              "long_liquidations_1h": 58588.60565,
+              "short_liquidations_1h": 591111.94829,
+              "total_liquidations_4h": 7545902.22670437,
+              "long_liquidations_4h": 6531211.087064369,
+              "short_liquidations_4h": 1014691.1396400011,
+              "total_liquidations_24h": 26206575.39886278,
+              "long_liquidations_24h": 23738631.07897278,
+              "short_liquidations_24h": 2467944.319890001,
+              "last_updated": "2026-12-03T14:43:00.000Z"
+            }
+          ],
+          "crypto_id": 52,
+          "cmc_rank": 6
+        },
+        {
+          "name": "Hyperliquid",
+          "symbol": "HYPE",
+          "slug": "hyperliquid",
+          "quotes": [
+            {
+              "symbol": "USD",
+              "crypto_id": 2781,
+              "total_liquidations_1h": 1160953.9619125007,
+              "long_liquidations_1h": 11244.9830568,
+              "short_liquidations_1h": 1149708.9788557007,
+              "total_liquidations_4h": 8599698.8395842,
+              "long_liquidations_4h": 7333813.4103946,
+              "short_liquidations_4h": 1265885.4291896005,
+              "total_liquidations_24h": 20617391.9552866,
+              "long_liquidations_24h": 18738602.7085877,
+              "short_liquidations_24h": 1878789.2466989006,
+              "last_updated": "2026-12-03T14:43:00.000Z"
+            }
+          ],
+          "crypto_id": 32196,
+          "cmc_rank": 9
+        },
+        {
+          "name": "Direxion Daily Semiconductor ETF (Derivatives)",
+          "symbol": "SOXL",
+          "slug": "direxion-daily-semiconductor-etf-derivatives",
+          "quotes": [
+            {
+              "symbol": "USD",
+              "crypto_id": 2781,
+              "total_liquidations_1h": 2335519.4476005,
+              "long_liquidations_1h": 130725.5672436,
+              "short_liquidations_1h": 2204793.8803569,
+              "total_liquidations_4h": 3852788.2281037,
+              "long_liquidations_4h": 1176642.1753412,
+              "short_liquidations_4h": 2676146.0527625,
+              "total_liquidations_24h": 16268082.0023137,
+              "long_liquidations_24h": 7904583.652208701,
+              "short_liquidations_24h": 8363498.350105,
+              "last_updated": "2026-12-03T14:43:00.000Z"
+            }
+          ],
+          "crypto_id": 39964,
+          "cmc_rank": 7266
+        },
+        {
+          "name": "NEAR Protocol",
+          "symbol": "NEAR",
+          "slug": "near-protocol",
+          "quotes": [
+            {
+              "symbol": "USD",
+              "crypto_id": 2781,
+              "total_liquidations_1h": 952725.0652353641,
+              "long_liquidations_1h": 72709.6843,
+              "short_liquidations_1h": 880015.3809353642,
+              "total_liquidations_4h": 2456944.1506588343,
+              "long_liquidations_4h": 695026.010640003,
+              "short_liquidations_4h": 1761918.1400188315,
+              "total_liquidations_24h": 13466081.263006773,
+              "long_liquidations_24h": 9423547.278406579,
+              "short_liquidations_24h": 4042533.9846001933,
+              "last_updated": "2026-12-03T14:43:00.000Z"
+            }
+          ],
+          "crypto_id": 6535,
+          "cmc_rank": 17
+        },
+        {
+          "name": "SanDisk Corporation (Derivatives)",
+          "symbol": "SNDK",
+          "slug": "sandisk-corporation-derivatives",
+          "quotes": [
+            {
+              "symbol": "USD",
+              "crypto_id": 2781,
+              "total_liquidations_1h": 2638007.0062298,
+              "long_liquidations_1h": 192760.3994828,
+              "short_liquidations_1h": 2445246.606747,
+              "total_liquidations_4h": 3113575.824448,
+              "long_liquidations_4h": 531248.9197155,
+              "short_liquidations_4h": 2582326.9047325,
+              "total_liquidations_24h": 9642749.7999201,
+              "long_liquidations_24h": 2816541.4461473,
+              "short_liquidations_24h": 6826208.3537728,
+              "last_updated": "2026-12-03T14:43:00.000Z"
+            }
+          ],
+          "crypto_id": 39507,
+          "cmc_rank": 7172
+        },
+        {
+          "name": "Pepe",
+          "symbol": "PEPE",
+          "slug": "pepe",
+          "quotes": [
+            {
+              "symbol": "USD",
+              "crypto_id": 2781,
+              "total_liquidations_1h": 988330.5553597,
+              "long_liquidations_1h": 13525.2434536,
+              "short_liquidations_1h": 974805.3119061,
+              "total_liquidations_4h": 2600554.338142,
+              "long_liquidations_4h": 1303429.2844041,
+              "short_liquidations_4h": 1297125.0537379,
+              "total_liquidations_24h": 8975421.2119755,
+              "long_liquidations_24h": 7483612.9564793,
+              "short_liquidations_24h": 1491808.2554962,
+              "last_updated": "2026-12-03T14:43:00.000Z"
+            }
+          ],
+          "crypto_id": 24478,
+          "cmc_rank": 43
+        },
+        {
+          "name": "Dogecoin",
+          "symbol": "DOGE",
+          "slug": "dogecoin",
+          "quotes": [
+            {
+              "symbol": "USD",
+              "crypto_id": 2781,
+              "total_liquidations_1h": 319414.841795,
+              "long_liquidations_1h": 17305.48278,
+              "short_liquidations_1h": 302109.359015,
+              "total_liquidations_4h": 1543547.7903697996,
+              "long_liquidations_4h": 1097476.2809777996,
+              "short_liquidations_4h": 446071.509392,
+              "total_liquidations_24h": 8436091.271713754,
+              "long_liquidations_24h": 7654846.0522196395,
+              "short_liquidations_24h": 781245.2194941149,
+              "last_updated": "2026-12-03T14:43:00.000Z"
+            }
+          ],
+          "crypto_id": 74,
+          "cmc_rank": 11
+        },
+        {
+          "name": "Gold (Derivatives)",
+          "symbol": "XAU",
+          "slug": "gold-derivatives",
+          "quotes": [
+            {
+              "symbol": "USD",
+              "crypto_id": 2781,
+              "total_liquidations_1h": 301366.232761,
+              "long_liquidations_1h": 114480.448326,
+              "short_liquidations_1h": 186885.784435,
+              "total_liquidations_4h": 2767372.350048,
+              "long_liquidations_4h": 269646.828734,
+              "short_liquidations_4h": 2497725.521314,
+              "total_liquidations_24h": 8116203.7237648005,
+              "long_liquidations_24h": 2557077.700291,
+              "short_liquidations_24h": 5559126.0234738,
+              "last_updated": "2026-12-03T14:43:00.000Z"
+            }
+          ],
+          "crypto_id": 39344,
+          "cmc_rank": 7123
+        },
+        {
+          "name": "BNB",
+          "symbol": "BNB",
+          "slug": "bnb",
+          "quotes": [
+            {
+              "symbol": "USD",
+              "crypto_id": 2781,
+              "total_liquidations_1h": 100590.21588,
+              "long_liquidations_1h": 42143.46655,
+              "short_liquidations_1h": 58446.74933,
+              "total_liquidations_4h": 2267509.053888688,
+              "long_liquidations_4h": 2179855.23979,
+              "short_liquidations_4h": 87653.81409868808,
+              "total_liquidations_24h": 7630010.998776688,
+              "long_liquidations_24h": 7361580.544278,
+              "short_liquidations_24h": 268430.45449868805,
+              "last_updated": "2026-12-03T14:43:00.000Z"
+            }
+          ],
+          "crypto_id": 1839,
+          "cmc_rank": 5
+        },
+        {
+          "name": "NVIDIA (Derivatives)",
+          "symbol": "NVDA",
+          "slug": "nvidia-derivatives",
+          "quotes": [
+            {
+              "symbol": "USD",
+              "crypto_id": 2781,
+              "total_liquidations_1h": 101494.2723312,
+              "long_liquidations_1h": 59046.624631199986,
+              "short_liquidations_1h": 42447.647700000016,
+              "total_liquidations_4h": 3067851.4658960197,
+              "long_liquidations_4h": 3015401.47039602,
+              "short_liquidations_4h": 52449.99550000002,
+              "total_liquidations_24h": 6329125.6145364195,
+              "long_liquidations_24h": 5950939.8592895195,
+              "short_liquidations_24h": 378185.7552469,
+              "last_updated": "2026-12-03T14:43:00.000Z"
+            }
+          ],
+          "crypto_id": 38153,
+          "cmc_rank": 7018
+        },
+        {
+          "name": "Memecoin",
+          "symbol": "MEME",
+          "slug": "meme",
+          "quotes": [
+            {
+              "symbol": "USD",
+              "crypto_id": 2781,
+              "total_liquidations_1h": 29207.3047377,
+              "long_liquidations_1h": 8128.8406569,
+              "short_liquidations_1h": 21078.4640808,
+              "total_liquidations_4h": 242535.99785600824,
+              "long_liquidations_4h": 136635.1483009,
+              "short_liquidations_4h": 105900.84955510825,
+              "total_liquidations_24h": 5845684.785285091,
+              "long_liquidations_24h": 2573854.8190503013,
+              "short_liquidations_24h": 3271829.96623479,
+              "last_updated": "2026-12-03T14:43:00.000Z"
+            }
+          ],
+          "crypto_id": 28301,
+          "cmc_rank": 437
+        },
+        {
+          "name": "Direxion Daily MSCI South Korea Bull 3X ETF (Derivatives)",
+          "symbol": "KORU",
+          "slug": "direxion-daily-msci-south-korea-bull-3x-etf-derivatives",
+          "quotes": [
+            {
+              "symbol": "USD",
+              "crypto_id": 2781,
+              "total_liquidations_1h": 1575865.5341428,
+              "long_liquidations_1h": 9.3368,
+              "short_liquidations_1h": 1575856.1973428,
+              "total_liquidations_4h": 1650721.4997328,
+              "long_liquidations_4h": 65255.32398,
+              "short_liquidations_4h": 1585466.1757528,
+              "total_liquidations_24h": 5520740.7283715,
+              "long_liquidations_24h": 196518.56881660002,
+              "short_liquidations_24h": 5324222.1595549,
+              "last_updated": "2026-12-03T14:43:00.000Z"
+            }
+          ],
+          "crypto_id": 40551,
+          "cmc_rank": 7347
+        },
+        {
+          "name": "River",
+          "symbol": "RIVER",
+          "slug": "river",
+          "quotes": [
+            {
+              "symbol": "USD",
+              "crypto_id": 2781,
+              "total_liquidations_1h": 133176.7177141,
+              "long_liquidations_1h": 45953.9936698,
+              "short_liquidations_1h": 87222.7240443,
+              "total_liquidations_4h": 1151563.4761164996,
+              "long_liquidations_4h": 717277.4827467,
+              "short_liquidations_4h": 434285.9933697995,
+              "total_liquidations_24h": 4982437.5727886055,
+              "long_liquidations_24h": 2694587.610591806,
+              "short_liquidations_24h": 2287849.9621967995,
+              "last_updated": "2026-12-03T14:43:00.000Z"
+            }
+          ],
+          "crypto_id": 38417,
+          "cmc_rank": 373
+        },
+        {
+          "name": "EVAA Protocol",
+          "symbol": "EVAA",
+          "slug": "evaa-protocol",
+          "quotes": [
+            {
+              "symbol": "USD",
+              "crypto_id": 2781,
+              "total_liquidations_1h": 240573.8788608001,
+              "long_liquidations_1h": 147054.35791460017,
+              "short_liquidations_1h": 93519.52094619992,
+              "total_liquidations_4h": 1488063.691924101,
+              "long_liquidations_4h": 831430.9793123007,
+              "short_liquidations_4h": 656632.7126118002,
+              "total_liquidations_24h": 4842968.024063001,
+              "long_liquidations_24h": 2745238.5211799014,
+              "short_liquidations_24h": 2097729.5028831,
+              "last_updated": "2026-12-03T14:43:00.000Z"
+            }
+          ],
+          "crypto_id": 38376,
+          "cmc_rank": 249
+        },
+        {
+          "name": "Sui",
+          "symbol": "SUI",
+          "slug": "sui",
+          "quotes": [
+            {
+              "symbol": "USD",
+              "crypto_id": 2781,
+              "total_liquidations_1h": 180687.0825883,
+              "long_liquidations_1h": 5344.4767028,
+              "short_liquidations_1h": 175342.6058855,
+              "total_liquidations_4h": 1451107.6899442966,
+              "long_liquidations_4h": 1255942.4367676966,
+              "short_liquidations_4h": 195165.2531766,
+              "total_liquidations_24h": 4506933.031608595,
+              "long_liquidations_24h": 4273844.511404394,
+              "short_liquidations_24h": 233088.5202042,
+              "last_updated": "2026-12-03T14:43:00.000Z"
+            }
+          ],
+          "crypto_id": 20947,
+          "cmc_rank": 27
+        },
+        {
+          "name": "Anthropic PBC (Derivatives)",
+          "symbol": "ANT",
+          "slug": "anthropic-pbc-derivatives",
+          "quotes": [
+            {
+              "symbol": "USD",
+              "crypto_id": 2781,
+              "total_liquidations_1h": 632324.2378781998,
+              "long_liquidations_1h": 820.8994,
+              "short_liquidations_1h": 631503.3384781998,
+              "total_liquidations_4h": 792018.2529340998,
+              "long_liquidations_4h": 93569.6138689,
+              "short_liquidations_4h": 698448.6390651998,
+              "total_liquidations_24h": 4047210.8866127003,
+              "long_liquidations_24h": 415484.11526149994,
+              "short_liquidations_24h": 3631726.7713512,
+              "last_updated": "2026-12-03T14:43:00.000Z"
+            }
+          ],
+          "crypto_id": 42868,
+          "cmc_rank": 7559
+        },
+        {
+          "name": "Aster",
+          "symbol": "ASTER",
+          "slug": "aster",
+          "quotes": [
+            {
+              "symbol": "USD",
+              "crypto_id": 2781,
+              "total_liquidations_1h": 26512.4753329,
+              "long_liquidations_1h": 23332.6469294,
+              "short_liquidations_1h": 3179.8284035,
+              "total_liquidations_4h": 705198.1034305005,
+              "long_liquidations_4h": 699011.2694495005,
+              "short_liquidations_4h": 6186.833981,
+              "total_liquidations_24h": 3995678.8315913025,
+              "long_liquidations_24h": 3975878.933710302,
+              "short_liquidations_24h": 19799.897881,
+              "last_updated": "2026-12-03T14:43:00.000Z"
+            }
+          ],
+          "crypto_id": 36341,
+          "cmc_rank": 50
+        },
+        {
+          "name": "Filecoin",
+          "symbol": "FIL",
+          "slug": "filecoin",
+          "quotes": [
+            {
+              "symbol": "USD",
+              "crypto_id": 2781,
+              "total_liquidations_1h": 18835.224763999988,
+              "long_liquidations_1h": 224.13606,
+              "short_liquidations_1h": 18611.08870399999,
+              "total_liquidations_4h": 765344.0780795697,
+              "long_liquidations_4h": 731707.8661625697,
+              "short_liquidations_4h": 33636.211916999986,
+              "total_liquidations_24h": 3873852.6948249675,
+              "long_liquidations_24h": 3654738.7248946675,
+              "short_liquidations_24h": 219113.96993029982,
+              "last_updated": "2026-12-03T14:43:00.000Z"
+            }
+          ],
+          "crypto_id": 2280,
+          "cmc_rank": 80
+        },
+        {
+          "name": "Starknet",
+          "symbol": "STRK",
+          "slug": "starknet-token",
+          "quotes": [
+            {
+              "symbol": "USD",
+              "crypto_id": 2781,
+              "total_liquidations_1h": 882755.6698724624,
+              "long_liquidations_1h": 332852.1635017199,
+              "short_liquidations_1h": 549903.5063707426,
+              "total_liquidations_4h": 2328584.073630934,
+              "long_liquidations_4h": 746387.1605645118,
+              "short_liquidations_4h": 1582196.9130664223,
+              "total_liquidations_24h": 3642653.623456436,
+              "long_liquidations_24h": 1649821.438190854,
+              "short_liquidations_24h": 1992832.1852655823,
+              "last_updated": "2026-12-03T14:43:00.000Z"
+            }
+          ],
+          "crypto_id": 22691,
+          "cmc_rank": 94
+        },
+        {
+          "name": "Cardano",
+          "symbol": "ADA",
+          "slug": "cardano",
+          "quotes": [
+            {
+              "symbol": "USD",
+              "crypto_id": 2781,
+              "total_liquidations_1h": 79978.84149,
+              "long_liquidations_1h": 201.00406,
+              "short_liquidations_1h": 79777.83743,
+              "total_liquidations_4h": 1018887.8221762229,
+              "long_liquidations_4h": 919995.3707862229,
+              "short_liquidations_4h": 98892.45139,
+              "total_liquidations_24h": 3601323.226099747,
+              "long_liquidations_24h": 3414387.1915297466,
+              "short_liquidations_24h": 186936.03457,
+              "last_updated": "2026-12-03T14:43:00.000Z"
+            }
+          ],
+          "crypto_id": 2010,
+          "cmc_rank": 15
+        },
+        {
+          "name": "SK hynix Inc (Derivatives)",
+          "symbol": "000660",
+          "slug": "sk-hynix-inc-derivatives",
+          "quotes": [
+            {
+              "symbol": "USD",
+              "crypto_id": 2781,
+              "total_liquidations_1h": 120759.7729302,
+              "long_liquidations_1h": 0.0,
+              "short_liquidations_1h": 120759.7729302,
+              "total_liquidations_4h": 405741.0380901,
+              "long_liquidations_4h": 77509.9569643,
+              "short_liquidations_4h": 328231.0811258,
+              "total_liquidations_24h": 3311592.5884676,
+              "long_liquidations_24h": 258129.24233,
+              "short_liquidations_24h": 3053463.3461376,
+              "last_updated": "2026-12-03T14:43:00.000Z"
+            }
+          ],
+          "crypto_id": 39500,
+          "cmc_rank": 7167
+        },
+        {
+          "name": "OFFICIAL TRUMP",
+          "symbol": "TRUMP",
+          "slug": "official-trump",
+          "quotes": [
+            {
+              "symbol": "USD",
+              "crypto_id": 2781,
+              "total_liquidations_1h": 692844.5254826321,
+              "long_liquidations_1h": 36303.02034,
+              "short_liquidations_1h": 656541.505142632,
+              "total_liquidations_4h": 1337750.4745265446,
+              "long_liquidations_4h": 525491.7388632726,
+              "short_liquidations_4h": 812258.7356632721,
+              "total_liquidations_24h": 3227624.9268205087,
+              "long_liquidations_24h": 2064113.4592752364,
+              "short_liquidations_24h": 1163511.467545272,
+              "last_updated": "2026-12-03T14:43:00.000Z"
+            }
+          ],
+          "crypto_id": 35336,
+          "cmc_rank": 103
+        },
+        {
+          "name": "Ethena",
+          "symbol": "ENA",
+          "slug": "ethena",
+          "quotes": [
+            {
+              "symbol": "USD",
+              "crypto_id": 2781,
+              "total_liquidations_1h": 63843.74627139975,
+              "long_liquidations_1h": 196.56496,
+              "short_liquidations_1h": 63647.18131139975,
+              "total_liquidations_4h": 822701.0448447951,
+              "long_liquidations_4h": 672404.0945333955,
+              "short_liquidations_4h": 150296.95031139976,
+              "total_liquidations_24h": 3046158.496454316,
+              "long_liquidations_24h": 2790506.0718973163,
+              "short_liquidations_24h": 255652.42455699976,
+              "last_updated": "2026-12-03T14:43:00.000Z"
+            }
+          ],
+          "crypto_id": 30171,
+          "cmc_rank": 44
+        },
+        {
+          "name": "Uniswap",
+          "symbol": "UNI",
+          "slug": "uniswap",
+          "quotes": [
+            {
+              "symbol": "USD",
+              "crypto_id": 2781,
+              "total_liquidations_1h": 114647.1544,
+              "long_liquidations_1h": 746.8514,
+              "short_liquidations_1h": 113900.303,
+              "total_liquidations_4h": 583787.0413300045,
+              "long_liquidations_4h": 450266.8852800044,
+              "short_liquidations_4h": 133520.15605,
+              "total_liquidations_24h": 2991002.6736980123,
+              "long_liquidations_24h": 2783903.364688012,
+              "short_liquidations_24h": 207099.30901000003,
+              "last_updated": "2026-12-03T14:43:00.000Z"
+            }
+          ],
+          "crypto_id": 7083,
+          "cmc_rank": 23
+        },
+        {
+          "name": "Silver (Derivatives)",
+          "symbol": "XAG",
+          "slug": "silver-derivatives",
+          "quotes": [
+            {
+              "symbol": "USD",
+              "crypto_id": 2781,
+              "total_liquidations_1h": 63549.23886,
+              "long_liquidations_1h": 23604.01408,
+              "short_liquidations_1h": 39945.22478,
+              "total_liquidations_4h": 588808.2545807,
+              "long_liquidations_4h": 148045.82383,
+              "short_liquidations_4h": 440762.4307507,
+              "total_liquidations_24h": 2961172.5111855,
+              "long_liquidations_24h": 1116135.0270704,
+              "short_liquidations_24h": 1845037.4841151,
+              "last_updated": "2026-12-03T14:43:00.000Z"
+            }
+          ],
+          "crypto_id": 39343,
+          "cmc_rank": 7122
+        },
+        {
+          "name": "Monero",
+          "symbol": "XMR",
+          "slug": "monero",
+          "quotes": [
+            {
+              "symbol": "USD",
+              "crypto_id": 2781,
+              "total_liquidations_1h": 13326.447250000003,
+              "long_liquidations_1h": 3715.0920200000032,
+              "short_liquidations_1h": 9611.35523,
+              "total_liquidations_4h": 586707.60974,
+              "long_liquidations_4h": 570195.56372,
+              "short_liquidations_4h": 16512.04602,
+              "total_liquidations_24h": 2929208.7151430002,
+              "long_liquidations_24h": 2894055.239713,
+              "short_liquidations_24h": 35153.47543,
+              "last_updated": "2026-12-03T14:43:00.000Z"
+            }
+          ],
+          "crypto_id": 328,
+          "cmc_rank": 14
+        },
+        {
+          "name": "Chainlink",
+          "symbol": "LINK",
+          "slug": "chainlink",
+          "quotes": [
+            {
+              "symbol": "USD",
+              "crypto_id": 2781,
+              "total_liquidations_1h": 130330.66291,
+              "long_liquidations_1h": 988.08518,
+              "short_liquidations_1h": 129342.57773,
+              "total_liquidations_4h": 555384.6729899988,
+              "long_liquidations_4h": 420552.6036699988,
+              "short_liquidations_4h": 134832.06932,
+              "total_liquidations_24h": 2910189.7434799974,
+              "long_liquidations_24h": 2697462.2543699974,
+              "short_liquidations_24h": 212727.48911,
+              "last_updated": "2026-12-03T14:43:00.000Z"
+            }
+          ],
+          "crypto_id": 1975,
+          "cmc_rank": 13
+        },
+        {
+          "name": "Micron Technology Inc (Derivatives)",
+          "symbol": "MU",
+          "slug": "micron-technology-inc-derivatives",
+          "quotes": [
+            {
+              "symbol": "USD",
+              "crypto_id": 2781,
+              "total_liquidations_1h": 128171.351115,
+              "long_liquidations_1h": 6331.9862632,
+              "short_liquidations_1h": 121839.3648518,
+              "total_liquidations_4h": 203064.8202586,
+              "long_liquidations_4h": 70401.5756068,
+              "short_liquidations_4h": 132663.2446518,
+              "total_liquidations_24h": 2855400.9470481,
+              "long_liquidations_24h": 928949.2911643,
+              "short_liquidations_24h": 1926451.6558838,
+              "last_updated": "2026-12-03T14:43:00.000Z"
+            }
+          ],
+          "crypto_id": 39469,
+          "cmc_rank": 7144
+        },
+        {
+          "name": "Pump.fun",
+          "symbol": "PUMP",
+          "slug": "pump-fun",
+          "quotes": [
+            {
+              "symbol": "USD",
+              "crypto_id": 2781,
+              "total_liquidations_1h": 61819.8158944,
+              "long_liquidations_1h": 746.483451,
+              "short_liquidations_1h": 61073.3324434,
+              "total_liquidations_4h": 879151.0432244,
+              "long_liquidations_4h": 787059.3222929,
+              "short_liquidations_4h": 92091.7209315,
+              "total_liquidations_24h": 2710364.443384526,
+              "long_liquidations_24h": 2482320.304438826,
+              "short_liquidations_24h": 228044.1389457,
+              "last_updated": "2026-12-03T14:43:00.000Z"
+            }
+          ],
+          "crypto_id": 36507,
+          "cmc_rank": 46
+        },
+        {
+          "name": "Worldcoin",
+          "symbol": "WLD",
+          "slug": "worldcoin-org",
+          "quotes": [
+            {
+              "symbol": "USD",
+              "crypto_id": 2781,
+              "total_liquidations_1h": 68355.3613162,
+              "long_liquidations_1h": 12.74924,
+              "short_liquidations_1h": 68342.6120762,
+              "total_liquidations_4h": 590161.2851111001,
+              "long_liquidations_4h": 478225.9790019,
+              "short_liquidations_4h": 111935.3061092,
+              "total_liquidations_24h": 2591685.4903129074,
+              "long_liquidations_24h": 2436531.309945707,
+              "short_liquidations_24h": 155154.1803672,
+              "last_updated": "2026-12-03T14:43:00.000Z"
+            }
+          ],
+          "crypto_id": 13502,
+          "cmc_rank": 57
+        },
+        {
+          "name": "Avalanche",
+          "symbol": "AVAX",
+          "slug": "avalanche",
+          "quotes": [
+            {
+              "symbol": "USD",
+              "crypto_id": 2781,
+              "total_liquidations_1h": 157278.987625,
+              "long_liquidations_1h": 288.389,
+              "short_liquidations_1h": 156990.598625,
+              "total_liquidations_4h": 629383.5435059905,
+              "long_liquidations_4h": 461683.94680299057,
+              "short_liquidations_4h": 167699.596703,
+              "total_liquidations_24h": 2507700.170747371,
+              "long_liquidations_24h": 2329229.605538491,
+              "short_liquidations_24h": 178470.56520888,
+              "last_updated": "2026-12-03T14:43:00.000Z"
+            }
+          ],
+          "crypto_id": 5805,
+          "cmc_rank": 26
+        },
+        {
+          "name": "Litecoin",
+          "symbol": "LTC",
+          "slug": "litecoin",
+          "quotes": [
+            {
+              "symbol": "USD",
+              "crypto_id": 2781,
+              "total_liquidations_1h": 18310.79498,
+              "long_liquidations_1h": 869.142,
+              "short_liquidations_1h": 17441.65298,
+              "total_liquidations_4h": 622265.7575,
+              "long_liquidations_4h": 596198.8302699999,
+              "short_liquidations_4h": 26066.92723,
+              "total_liquidations_24h": 2438660.7764133275,
+              "long_liquidations_24h": 2332981.7724033277,
+              "short_liquidations_24h": 105679.00401,
+              "last_updated": "2026-12-03T14:43:00.000Z"
+            }
+          ],
+          "crypto_id": 2,
+          "cmc_rank": 21
+        },
+        {
+          "name": "FIGHT",
+          "symbol": "FIGHT",
+          "slug": "fight-id",
+          "quotes": [
+            {
+              "symbol": "USD",
+              "crypto_id": 2781,
+              "total_liquidations_1h": 27651.7263065,
+              "long_liquidations_1h": 7908.0267254,
+              "short_liquidations_1h": 19743.6995811,
+              "total_liquidations_4h": 576739.3723037,
+              "long_liquidations_4h": 316462.6548583,
+              "short_liquidations_4h": 260276.7174454,
+              "total_liquidations_24h": 2393748.1833908,
+              "long_liquidations_24h": 784649.8406229,
+              "short_liquidations_24h": 1609098.3427679,
+              "last_updated": "2026-12-03T14:43:00.000Z"
+            }
+          ],
+          "crypto_id": 38963,
+          "cmc_rank": 193
+        },
+        {
+          "name": "MicroStrategy Inc (Derivatives)",
+          "symbol": "MSTR",
+          "slug": "microstrategy-inc-derivatives",
+          "quotes": [
+            {
+              "symbol": "USD",
+              "crypto_id": 2781,
+              "total_liquidations_1h": 158680.6440026,
+              "long_liquidations_1h": 15592.1066428,
+              "short_liquidations_1h": 143088.5373598,
+              "total_liquidations_4h": 595486.9849118,
+              "long_liquidations_4h": 429921.267652,
+              "short_liquidations_4h": 165565.7172598,
+              "total_liquidations_24h": 2178507.7752771988,
+              "long_liquidations_24h": 1976683.655293899,
+              "short_liquidations_24h": 201824.11998329998,
+              "last_updated": "2026-12-03T14:43:00.000Z"
+            }
+          ],
+          "crypto_id": 39473,
+          "cmc_rank": 7148
+        },
+        {
+          "name": "Bittensor",
+          "symbol": "TAO",
+          "slug": "bittensor",
+          "quotes": [
+            {
+              "symbol": "USD",
+              "crypto_id": 2781,
+              "total_liquidations_1h": 18307.93813,
+              "long_liquidations_1h": 765.3515,
+              "short_liquidations_1h": 17542.58663,
+              "total_liquidations_4h": 328634.383068,
+              "long_liquidations_4h": 300292.327028,
+              "short_liquidations_4h": 28342.05604,
+              "total_liquidations_24h": 2167790.28193,
+              "long_liquidations_24h": 2112325.106782,
+              "short_liquidations_24h": 55465.175148,
+              "last_updated": "2026-12-03T14:43:00.000Z"
+            }
+          ],
+          "crypto_id": 22974,
+          "cmc_rank": 34
+        },
+        {
+          "name": "Anthropic (Derivatives)",
+          "symbol": "ANTHROPIC",
+          "slug": "anthropic-derivatives",
+          "quotes": [
+            {
+              "symbol": "USD",
+              "crypto_id": 2781,
+              "total_liquidations_1h": 121074.52493,
+              "long_liquidations_1h": 22139.97428,
+              "short_liquidations_1h": 98934.55065,
+              "total_liquidations_4h": 454915.35316,
+              "long_liquidations_4h": 212378.97356,
+              "short_liquidations_4h": 242536.3796,
+              "total_liquidations_24h": 2035820.22934,
+              "long_liquidations_24h": 427039.7694,
+              "short_liquidations_24h": 1608780.45994,
+              "last_updated": "2026-12-03T14:43:00.000Z"
+            }
+          ],
+          "crypto_id": 39496,
+          "cmc_rank": 7163
+        },
+        {
+          "name": "Aave",
+          "symbol": "AAVE",
+          "slug": "aave",
+          "quotes": [
+            {
+              "symbol": "USD",
+              "crypto_id": 2781,
+              "total_liquidations_1h": 6427.160349999999,
+              "long_liquidations_1h": 237.7205,
+              "short_liquidations_1h": 6189.43985,
+              "total_liquidations_4h": 551684.43666,
+              "long_liquidations_4h": 540581.35841,
+              "short_liquidations_4h": 11103.078249999999,
+              "total_liquidations_24h": 2017726.290038,
+              "long_liquidations_24h": 1963595.1538580002,
+              "short_liquidations_24h": 54131.13618,
+              "last_updated": "2026-12-03T14:43:00.000Z"
+            }
+          ],
+          "crypto_id": 7278,
+          "cmc_rank": 42
+        },
+        {
+          "name": "Stellar",
+          "symbol": "XLM",
+          "slug": "stellar",
+          "quotes": [
+            {
+              "symbol": "USD",
+              "crypto_id": 2781,
+              "total_liquidations_1h": 10752.36099001541,
+              "long_liquidations_1h": 389.48862,
+              "short_liquidations_1h": 10362.87237001541,
+              "total_liquidations_4h": 174337.31435001592,
+              "long_liquidations_4h": 142404.4741100005,
+              "short_liquidations_4h": 31932.84024001541,
+              "total_liquidations_24h": 1939208.6814170126,
+              "long_liquidations_24h": 1904039.601156997,
+              "short_liquidations_24h": 35169.08026001541,
+              "last_updated": "2026-12-03T14:43:00.000Z"
+            }
+          ],
+          "crypto_id": 512,
+          "cmc_rank": 19
+        },
+        {
+          "name": "Tradr 2X Long SNDK Daily ETF (Derivatives)",
+          "symbol": "SNXX",
+          "slug": "tradr-2x-long-sndk-daily-etf-derivaties",
+          "quotes": [
+            {
+              "symbol": "USD",
+              "crypto_id": 2781,
+              "total_liquidations_1h": 440974.3052875026,
+              "long_liquidations_1h": 13175.629456,
+              "short_liquidations_1h": 427798.6758315026,
+              "total_liquidations_4h": 474986.0092511026,
+              "long_liquidations_4h": 44760.8030196,
+              "short_liquidations_4h": 430225.2062315026,
+              "total_liquidations_24h": 1844561.3705285026,
+              "long_liquidations_24h": 496073.1863216,
+              "short_liquidations_24h": 1348488.1842069025,
+              "last_updated": "2026-12-03T14:43:00.000Z"
+            }
+          ],
+          "crypto_id": 40826,
+          "cmc_rank": 7378
+        },
+        {
+          "name": "Crude Oil Futures (Derivatives)",
+          "symbol": "CL",
+          "slug": "crude-oil-futures-derivatives",
+          "quotes": [
+            {
+              "symbol": "USD",
+              "crypto_id": 2781,
+              "total_liquidations_1h": 13041.030500000004,
+              "long_liquidations_1h": 4068.918400000005,
+              "short_liquidations_1h": 8972.1121,
+              "total_liquidations_4h": 293656.59219000005,
+              "long_liquidations_4h": 192865.25539000003,
+              "short_liquidations_4h": 100791.3368,
+              "total_liquidations_24h": 1759739.7087541001,
+              "long_liquidations_24h": 1304117.3189981,
+              "short_liquidations_24h": 455622.389756,
+              "last_updated": "2026-12-03T14:43:00.000Z"
+            }
+          ],
+          "crypto_id": 39487,
+          "cmc_rank": 7157
+        },
+        {
+          "name": "Bitcoin Cash",
+          "symbol": "BCH",
+          "slug": "bitcoin-cash",
+          "quotes": [
+            {
+              "symbol": "USD",
+              "crypto_id": 2781,
+              "total_liquidations_1h": 136356.50632,
+              "long_liquidations_1h": 33.048,
+              "short_liquidations_1h": 136323.45832,
+              "total_liquidations_4h": 608715.9844000001,
+              "long_liquidations_4h": 457132.67491,
+              "short_liquidations_4h": 151583.30949,
+              "total_liquidations_24h": 1737125.21446,
+              "long_liquidations_24h": 1508830.07181,
+              "short_liquidations_24h": 228295.14265,
+              "last_updated": "2026-12-03T14:43:00.000Z"
+            }
+          ],
+          "crypto_id": 1831,
+          "cmc_rank": 20
+        },
+        {
+          "name": "Direxion Daily Semiconductor Bear 3X Shares (Derivatives)",
+          "symbol": "SOXS",
+          "slug": "direxion-daily-semiconductor-bear-3x-shares-derivaties",
+          "quotes": [
+            {
+              "symbol": "USD",
+              "crypto_id": 2781,
+              "total_liquidations_1h": 397501.6938805,
+              "long_liquidations_1h": 397021.2978805,
+              "short_liquidations_1h": 480.396,
+              "total_liquidations_4h": 609409.2489975,
+              "long_liquidations_4h": 542098.9011975,
+              "short_liquidations_4h": 67310.3478,
+              "total_liquidations_24h": 1619586.7000462,
+              "long_liquidations_24h": 1329484.3260797,
+              "short_liquidations_24h": 290102.3739665,
+              "last_updated": "2026-12-03T14:43:00.000Z"
+            }
+          ],
+          "crypto_id": 40862,
+          "cmc_rank": 7388
+        },
+        {
+          "name": "World Liberty Financial",
+          "symbol": "WLFI",
+          "slug": "world-liberty-financial-wlfi",
+          "quotes": [
+            {
+              "symbol": "USD",
+              "crypto_id": 2781,
+              "total_liquidations_1h": 15404.2708900013,
+              "long_liquidations_1h": 3328.1898,
+              "short_liquidations_1h": 12076.0810900013,
+              "total_liquidations_4h": 351870.9644730791,
+              "long_liquidations_4h": 339132.43534307776,
+              "short_liquidations_4h": 12738.5291300013,
+              "total_liquidations_24h": 1608102.976036584,
+              "long_liquidations_24h": 1523012.6103414185,
+              "short_liquidations_24h": 85090.36569516544,
+              "last_updated": "2026-12-03T14:43:00.000Z"
+            }
+          ],
+          "crypto_id": 33251,
+          "cmc_rank": 89
+        },
+        {
+          "name": "Algorand",
+          "symbol": "ALGO",
+          "slug": "algorand",
+          "quotes": [
+            {
+              "symbol": "USD",
+              "crypto_id": 2781,
+              "total_liquidations_1h": 269084.6211320969,
+              "long_liquidations_1h": 214099.7946519969,
+              "short_liquidations_1h": 54984.8264801,
+              "total_liquidations_4h": 1188535.011235939,
+              "long_liquidations_4h": 509692.8876471025,
+              "short_liquidations_4h": 678842.1235888365,
+              "total_liquidations_24h": 1545282.105150497,
+              "long_liquidations_24h": 652763.6804802397,
+              "short_liquidations_24h": 892518.4246702573,
+              "last_updated": "2026-12-03T14:43:00.000Z"
+            }
+          ],
+          "crypto_id": 4030,
+          "cmc_rank": 56
+        },
+        {
+          "name": "Polkadot",
+          "symbol": "DOT",
+          "slug": "polkadot-new",
+          "quotes": [
+            {
+              "symbol": "USD",
+              "crypto_id": 2781,
+              "total_liquidations_1h": 27511.4776367,
+              "long_liquidations_1h": 268.54116,
+              "short_liquidations_1h": 27242.9364767,
+              "total_liquidations_4h": 516465.29784959793,
+              "long_liquidations_4h": 476588.14097329794,
+              "short_liquidations_4h": 39877.1568763,
+              "total_liquidations_24h": 1357530.6479587245,
+              "long_liquidations_24h": 1301422.8556624246,
+              "short_liquidations_24h": 56107.7922963,
+              "last_updated": "2026-12-03T14:43:00.000Z"
+            }
+          ],
+          "crypto_id": 6636,
+          "cmc_rank": 52
+        },
+        {
+          "name": "Celestia",
+          "symbol": "TIA",
+          "slug": "celestia",
+          "quotes": [
+            {
+              "symbol": "USD",
+              "crypto_id": 2781,
+              "total_liquidations_1h": 11790.9673,
+              "long_liquidations_1h": 0.0,
+              "short_liquidations_1h": 11790.9673,
+              "total_liquidations_4h": 440748.5894801912,
+              "long_liquidations_4h": 427238.8927701912,
+              "short_liquidations_4h": 13509.69671,
+              "total_liquidations_24h": 1331969.194236791,
+              "long_liquidations_24h": 1317000.8074287912,
+              "short_liquidations_24h": 14968.386808,
+              "last_updated": "2026-12-03T14:43:00.000Z"
+            }
+          ],
+          "crypto_id": 22861,
+          "cmc_rank": 92
+        },
+        {
+          "name": "Circle Internet Group (Derivatives)",
+          "symbol": "CRCL",
+          "slug": "circle-internet-group-derivatives",
+          "quotes": [
+            {
+              "symbol": "USD",
+              "crypto_id": 2781,
+              "total_liquidations_1h": 50180.5759238,
+              "long_liquidations_1h": 11203.6038098,
+              "short_liquidations_1h": 38976.972114,
+              "total_liquidations_4h": 243035.7698749,
+              "long_liquidations_4h": 204028.4522609,
+              "short_liquidations_4h": 39007.317614,
+              "total_liquidations_24h": 1298021.1130393012,
+              "long_liquidations_24h": 1256147.178600301,
+              "short_liquidations_24h": 41873.934439,
+              "last_updated": "2026-12-03T14:43:00.000Z"
+            }
+          ],
+          "crypto_id": 38154,
+          "cmc_rank": 7019
+        },
+        {
+          "name": "Curve DAO Token",
+          "symbol": "CRV",
+          "slug": "curve-dao-token",
+          "quotes": [
+            {
+              "symbol": "USD",
+              "crypto_id": 2781,
+              "total_liquidations_1h": 2126.023190000515,
+              "long_liquidations_1h": 0.0,
+              "short_liquidations_1h": 2126.023190000515,
+              "total_liquidations_4h": 556091.8502480156,
+              "long_liquidations_4h": 553759.6089900151,
+              "short_liquidations_4h": 2332.2412580005152,
+              "total_liquidations_24h": 1297023.8528980897,
+              "long_liquidations_24h": 1280579.801696089,
+              "short_liquidations_24h": 16444.051202000515,
+              "last_updated": "2026-12-03T14:43:00.000Z"
+            }
+          ],
+          "crypto_id": 6538,
+          "cmc_rank": 102
+        },
+        {
+          "name": "Hedera",
+          "symbol": "HBAR",
+          "slug": "hedera",
+          "quotes": [
+            {
+              "symbol": "USD",
+              "crypto_id": 2781,
+              "total_liquidations_1h": 4908.25467,
+              "long_liquidations_1h": 0.0,
+              "short_liquidations_1h": 4908.25467,
+              "total_liquidations_4h": 361177.6147882006,
+              "long_liquidations_4h": 346812.7541072006,
+              "short_liquidations_4h": 14364.860681,
+              "total_liquidations_24h": 1245069.5954142276,
+              "long_liquidations_24h": 1222852.0950762276,
+              "short_liquidations_24h": 22217.500338,
+              "last_updated": "2026-12-03T14:43:00.000Z"
+            }
+          ],
+          "crypto_id": 4642,
+          "cmc_rank": 32
+        },
+        {
+          "name": "Bloom Energy Corp (Derivatives)",
+          "symbol": "BE",
+          "slug": "bloom-energy-corp-derivatives",
+          "quotes": [
+            {
+              "symbol": "USD",
+              "crypto_id": 2781,
+              "total_liquidations_1h": 850.3522778,
+              "long_liquidations_1h": 0.0,
+              "short_liquidations_1h": 850.3522778,
+              "total_liquidations_4h": 1003126.2918708,
+              "long_liquidations_4h": 973488.471113,
+              "short_liquidations_4h": 29637.8207578,
+              "total_liquidations_24h": 1241932.4426111,
+              "long_liquidations_24h": 984891.5788132,
+              "short_liquidations_24h": 257040.8637979,
+              "last_updated": "2026-12-03T14:43:00.000Z"
+            }
+          ],
+          "crypto_id": 40064,
+          "cmc_rank": 7296
+        },
+        {
+          "name": "Ondo",
+          "symbol": "ONDO",
+          "slug": "ondo-finance",
+          "quotes": [
+            {
+              "symbol": "USD",
+              "crypto_id": 2781,
+              "total_liquidations_1h": 14350.421400002942,
+              "long_liquidations_1h": 2648.287200002942,
+              "short_liquidations_1h": 11702.1342,
+              "total_liquidations_4h": 372580.563805205,
+              "long_liquidations_4h": 351119.510065205,
+              "short_liquidations_4h": 21461.05374,
+              "total_liquidations_24h": 1198725.569909624,
+              "long_liquidations_24h": 1163184.349519624,
+              "short_liquidations_24h": 35541.22039,
+              "last_updated": "2026-12-03T14:43:00.000Z"
+            }
+          ],
+          "crypto_id": 21159,
+          "cmc_rank": 45
+        },
+        {
+          "name": "Shiba Inu",
+          "symbol": "SHIB",
+          "slug": "shiba-inu",
+          "quotes": [
+            {
+              "symbol": "USD",
+              "crypto_id": 2781,
+              "total_liquidations_1h": 80705.164469,
+              "long_liquidations_1h": 2568.448244,
+              "short_liquidations_1h": 78136.716225,
+              "total_liquidations_4h": 378277.40679498,
+              "long_liquidations_4h": 278459.13651598,
+              "short_liquidations_4h": 99818.270279,
+              "total_liquidations_24h": 1130943.5878916802,
+              "long_liquidations_24h": 1025061.4826726803,
+              "short_liquidations_24h": 105882.105219,
+              "last_updated": "2026-12-03T14:43:00.000Z"
+            }
+          ],
+          "crypto_id": 5994,
+          "cmc_rank": 33
+        },
+        {
+          "name": "Gram (prev. Toncoin)",
+          "symbol": "GRAM",
+          "slug": "gram",
+          "quotes": [
+            {
+              "symbol": "USD",
+              "crypto_id": 2781,
+              "total_liquidations_1h": 127.2869,
+              "long_liquidations_1h": 29.9636,
+              "short_liquidations_1h": 97.3233,
+              "total_liquidations_4h": 303365.7594072,
+              "long_liquidations_4h": 302803.3944072,
+              "short_liquidations_4h": 562.365,
+              "total_liquidations_24h": 1082584.3958643,
+              "long_liquidations_24h": 1079541.4309643,
+              "short_liquidations_24h": 3042.9649,
+              "last_updated": "2026-12-03T14:43:00.000Z"
+            }
+          ],
+          "crypto_id": 11419,
+          "cmc_rank": 28
+        },
+        {
+          "name": "DeAgentAI",
+          "symbol": "AIA",
+          "slug": "deagentai",
+          "quotes": [
+            {
+              "symbol": "USD",
+              "crypto_id": 2781,
+              "total_liquidations_1h": 3015.54365680104,
+              "long_liquidations_1h": 593.83746600104,
+              "short_liquidations_1h": 2421.7061908,
+              "total_liquidations_4h": 1034405.8807193849,
+              "long_liquidations_4h": 1018281.9884977775,
+              "short_liquidations_4h": 16123.89222160735,
+              "total_liquidations_24h": 1068302.1583565008,
+              "long_liquidations_24h": 1051593.5783010935,
+              "short_liquidations_24h": 16708.58005540735,
+              "last_updated": "2026-12-03T14:43:00.000Z"
+            }
+          ],
+          "crypto_id": 38430,
+          "cmc_rank": 924
+        },
+        {
+          "name": "ApeCoin",
+          "symbol": "APE",
+          "slug": "apecoin-ape",
+          "quotes": [
+            {
+              "symbol": "USD",
+              "crypto_id": 2781,
+              "total_liquidations_1h": 17653.908563,
+              "long_liquidations_1h": 2276.22,
+              "short_liquidations_1h": 15377.688563,
+              "total_liquidations_4h": 74822.50592801665,
+              "long_liquidations_4h": 55179.45517701664,
+              "short_liquidations_4h": 19643.050751,
+              "total_liquidations_24h": 1060586.2555988806,
+              "long_liquidations_24h": 860791.1470348231,
+              "short_liquidations_24h": 199795.1085640575,
+              "last_updated": "2026-12-03T14:43:00.000Z"
+            }
+          ],
+          "crypto_id": 18876,
+          "cmc_rank": 314
+        },
+        {
+          "name": "Internet Computer",
+          "symbol": "ICP",
+          "slug": "internet-computer",
+          "quotes": [
+            {
+              "symbol": "USD",
+              "crypto_id": 2781,
+              "total_liquidations_1h": 678.274,
+              "long_liquidations_1h": 0.0,
+              "short_liquidations_1h": 678.274,
+              "total_liquidations_4h": 317249.5894940071,
+              "long_liquidations_4h": 315811.66369400715,
+              "short_liquidations_4h": 1437.9258,
+              "total_liquidations_24h": 1054844.0281487058,
+              "long_liquidations_24h": 1051920.7237887057,
+              "short_liquidations_24h": 2923.30436,
+              "last_updated": "2026-12-03T14:43:00.000Z"
+            }
+          ],
+          "crypto_id": 8916,
+          "cmc_rank": 53
+        },
+        {
+          "name": "SpaceX (Derivatives)",
+          "symbol": "SPCX",
+          "slug": "spacex-derivatives",
+          "quotes": [
+            {
+              "symbol": "USD",
+              "crypto_id": 2781,
+              "total_liquidations_1h": 165861.148873,
+              "long_liquidations_1h": 260.8596,
+              "short_liquidations_1h": 165600.289273,
+              "total_liquidations_4h": 256785.1454,
+              "long_liquidations_4h": 74365.25992699999,
+              "short_liquidations_4h": 182419.885473,
+              "total_liquidations_24h": 989812.5346852,
+              "long_liquidations_24h": 358332.22478749993,
+              "short_liquidations_24h": 631480.3098977,
+              "last_updated": "2026-12-03T14:43:00.000Z"
+            }
+          ],
+          "crypto_id": 39501,
+          "cmc_rank": 7168
+        },
+        {
+          "name": "AKEDO",
+          "symbol": "AKE",
+          "slug": "akedo",
+          "quotes": [
+            {
+              "symbol": "USD",
+              "crypto_id": 2781,
+              "total_liquidations_1h": 15689.55025176,
+              "long_liquidations_1h": 13209.0624517,
+              "short_liquidations_1h": 2480.48780006,
+              "total_liquidations_4h": 296191.6008544972,
+              "long_liquidations_4h": 100089.48546369991,
+              "short_liquidations_4h": 196102.11539079732,
+              "total_liquidations_24h": 988922.7894942132,
+              "long_liquidations_24h": 783526.2760866559,
+              "short_liquidations_24h": 205396.5134075573,
+              "last_updated": "2026-12-03T14:43:00.000Z"
+            }
+          ],
+          "crypto_id": 38127,
+          "cmc_rank": 630
+        },
+        {
+          "name": "Aptos",
+          "symbol": "APT",
+          "slug": "aptos",
+          "quotes": [
+            {
+              "symbol": "USD",
+              "crypto_id": 2781,
+              "total_liquidations_1h": 21335.283616,
+              "long_liquidations_1h": 9.796432,
+              "short_liquidations_1h": 21325.487184,
+              "total_liquidations_4h": 220825.200693,
+              "long_liquidations_4h": 184401.112377,
+              "short_liquidations_4h": 36424.088316,
+              "total_liquidations_24h": 953298.5033840012,
+              "long_liquidations_24h": 911315.3219700012,
+              "short_liquidations_24h": 41983.181414,
+              "last_updated": "2026-12-03T14:43:00.000Z"
+            }
+          ],
+          "crypto_id": 21794,
+          "cmc_rank": 88
+        },
+        {
+          "name": "Arbitrum",
+          "symbol": "ARB",
+          "slug": "arbitrum",
+          "quotes": [
+            {
+              "symbol": "USD",
+              "crypto_id": 2781,
+              "total_liquidations_1h": 93173.03455950905,
+              "long_liquidations_1h": 0.0,
+              "short_liquidations_1h": 93173.03455950905,
+              "total_liquidations_4h": 451125.5294668456,
+              "long_liquidations_4h": 340143.1294928366,
+              "short_liquidations_4h": 110982.39997400905,
+              "total_liquidations_24h": 937646.6734797697,
+              "long_liquidations_24h": 786653.5128730607,
+              "short_liquidations_24h": 150993.16060670905,
+              "last_updated": "2026-12-03T14:43:00.000Z"
+            }
+          ],
+          "crypto_id": 11841,
+          "cmc_rank": 59
+        },
+        {
+          "name": "Lighter",
+          "symbol": "LIT",
+          "slug": "lighter",
+          "quotes": [
+            {
+              "symbol": "USD",
+              "crypto_id": 2781,
+              "total_liquidations_1h": 14303.9298269,
+              "long_liquidations_1h": 281.73136,
+              "short_liquidations_1h": 14022.1984669,
+              "total_liquidations_4h": 385299.4790151,
+              "long_liquidations_4h": 364174.9151255,
+              "short_liquidations_4h": 21124.5638896,
+              "total_liquidations_24h": 920494.5809717157,
+              "long_liquidations_24h": 889468.9900499157,
+              "short_liquidations_24h": 31025.5909218,
+              "last_updated": "2026-12-03T14:43:00.000Z"
+            }
+          ],
+          "crypto_id": 39125,
+          "cmc_rank": 70
+        },
+        {
+          "name": "Coinbase Global Inc (Derivatives)",
+          "symbol": "COIN",
+          "slug": "coinbase-global-inc-derivatives",
+          "quotes": [
+            {
+              "symbol": "USD",
+              "crypto_id": 2781,
+              "total_liquidations_1h": 36715.91023,
+              "long_liquidations_1h": 9.601,
+              "short_liquidations_1h": 36706.30923,
+              "total_liquidations_4h": 657613.5329238,
+              "long_liquidations_4h": 619488.5354208,
+              "short_liquidations_4h": 38124.997503,
+              "total_liquidations_24h": 891545.0089442,
+              "long_liquidations_24h": 853369.4630412,
+              "short_liquidations_24h": 38175.545903,
+              "last_updated": "2026-12-03T14:43:00.000Z"
+            }
+          ],
+          "crypto_id": 39483,
+          "cmc_rank": 7155
+        },
+        {
+          "name": "Pudgy Penguins",
+          "symbol": "PENGU",
+          "slug": "pudgy-penguins",
+          "quotes": [
+            {
+              "symbol": "USD",
+              "crypto_id": 2781,
+              "total_liquidations_1h": 43345.4128494858,
+              "long_liquidations_1h": 0.0,
+              "short_liquidations_1h": 43345.4128494858,
+              "total_liquidations_4h": 397605.7952624703,
+              "long_liquidations_4h": 338604.3550469845,
+              "short_liquidations_4h": 59001.4402154858,
+              "total_liquidations_24h": 856876.3684797712,
+              "long_liquidations_24h": 793346.7486022854,
+              "short_liquidations_24h": 63529.6198774858,
+              "last_updated": "2026-12-03T14:43:00.000Z"
+            }
+          ],
+          "crypto_id": 34466,
+          "cmc_rank": 100
+        },
+        {
+          "name": "Injective",
+          "symbol": "INJ",
+          "slug": "injective",
+          "quotes": [
+            {
+              "symbol": "USD",
+              "crypto_id": 2781,
+              "total_liquidations_1h": 65299.2256488,
+              "long_liquidations_1h": 160.992,
+              "short_liquidations_1h": 65138.2336488,
+              "total_liquidations_4h": 276342.6697683,
+              "long_liquidations_4h": 128670.000126,
+              "short_liquidations_4h": 147672.6696423,
+              "total_liquidations_24h": 791045.8925437992,
+              "long_liquidations_24h": 556979.3796602992,
+              "short_liquidations_24h": 234066.5128835,
+              "last_updated": "2026-12-03T14:43:00.000Z"
+            }
+          ],
+          "crypto_id": 7226,
+          "cmc_rank": 69
+        },
+        {
+          "name": "Standard and Poor's 500 index (Derivatives)",
+          "symbol": "S&P500",
+          "slug": "standard-and-poors-500-index-derivatives",
+          "quotes": [
+            {
+              "symbol": "USD",
+              "crypto_id": 2781,
+              "total_liquidations_1h": 400406.08,
+              "long_liquidations_1h": 0.0,
+              "short_liquidations_1h": 400406.08,
+              "total_liquidations_4h": 752291.4401,
+              "long_liquidations_4h": 351885.3601,
+              "short_liquidations_4h": 400406.08,
+              "total_liquidations_24h": 774032.4581,
+              "long_liquidations_24h": 373626.3781,
+              "short_liquidations_24h": 400406.08,
+              "last_updated": "2026-12-03T14:43:00.000Z"
+            }
+          ],
+          "crypto_id": 39474,
+          "cmc_rank": 7149
+        },
+        {
+          "name": "Cosmos",
+          "symbol": "ATOM",
+          "slug": "cosmos",
+          "quotes": [
+            {
+              "symbol": "USD",
+              "crypto_id": 2781,
+              "total_liquidations_1h": 1905.35681,
+              "long_liquidations_1h": 0.0,
+              "short_liquidations_1h": 1905.35681,
+              "total_liquidations_4h": 169798.009714,
+              "long_liquidations_4h": 165421.776954,
+              "short_liquidations_4h": 4376.23276,
+              "total_liquidations_24h": 727500.1908240013,
+              "long_liquidations_24h": 714327.7075940014,
+              "short_liquidations_24h": 13172.48323,
+              "last_updated": "2026-12-03T14:43:00.000Z"
+            }
+          ],
+          "crypto_id": 3794,
+          "cmc_rank": 71
+        },
+        {
+          "name": "SK Hynix (Derivatives)",
+          "symbol": "SKHY",
+          "slug": "sk-hynix-derivatives",
+          "quotes": [
+            {
+              "symbol": "USD",
+              "crypto_id": 2781,
+              "total_liquidations_1h": 11787.252199999988,
+              "long_liquidations_1h": 37.5735,
+              "short_liquidations_1h": 11749.678699999988,
+              "total_liquidations_4h": 17690.644499999988,
+              "long_liquidations_4h": 5360.4775,
+              "short_liquidations_4h": 12330.166999999989,
+              "total_liquidations_24h": 710194.5895927,
+              "long_liquidations_24h": 73234.5530049,
+              "short_liquidations_24h": 636960.0365878,
+              "last_updated": "2026-12-03T14:43:00.000Z"
+            }
+          ],
+          "crypto_id": 40824,
+          "cmc_rank": 7376
+        },
+        {
+          "name": "Bitway",
+          "symbol": "BTW",
+          "slug": "bitway-btw",
+          "quotes": [
+            {
+              "symbol": "USD",
+              "crypto_id": 2781,
+              "total_liquidations_1h": 12230.664896,
+              "long_liquidations_1h": 2870.3965,
+              "short_liquidations_1h": 9360.268396,
+              "total_liquidations_4h": 89415.1820397997,
+              "long_liquidations_4h": 22227.8737473,
+              "short_liquidations_4h": 67187.3082924997,
+              "total_liquidations_24h": 708446.1834993986,
+              "long_liquidations_24h": 96359.91761189995,
+              "short_liquidations_24h": 612086.2658874987,
+              "last_updated": "2026-12-03T14:43:00.000Z"
+            }
+          ],
+          "crypto_id": 39158,
+          "cmc_rank": 202
+        },
+        {
+          "name": "Bitmine Immersion Technologies (Derivatives)",
+          "symbol": "BMNR",
+          "slug": "bitmine-immersion-technologies-derivatives",
+          "quotes": [
+            {
+              "symbol": "USD",
+              "crypto_id": 2781,
+              "total_liquidations_1h": 3490.0370056,
+              "long_liquidations_1h": 0.0,
+              "short_liquidations_1h": 3490.0370056,
+              "total_liquidations_4h": 201143.92718779983,
+              "long_liquidations_4h": 197653.89018219983,
+              "short_liquidations_4h": 3490.0370056,
+              "total_liquidations_24h": 615090.0881527938,
+              "long_liquidations_24h": 611600.0511471938,
+              "short_liquidations_24h": 3490.0370056,
+              "last_updated": "2026-12-03T14:43:00.000Z"
+            }
+          ],
+          "crypto_id": 39670,
+          "cmc_rank": 7219
+        },
+        {
+          "name": "Optimism",
+          "symbol": "OP",
+          "slug": "optimism-ethereum",
+          "quotes": [
+            {
+              "symbol": "USD",
+              "crypto_id": 2781,
+              "total_liquidations_1h": 50197.65551488,
+              "long_liquidations_1h": 744.99589252,
+              "short_liquidations_1h": 49452.65962236,
+              "total_liquidations_4h": 233121.16418371146,
+              "long_liquidations_4h": 163464.93617439148,
+              "short_liquidations_4h": 69656.22800932,
+              "total_liquidations_24h": 590861.5421398423,
+              "long_liquidations_24h": 517736.08555748226,
+              "short_liquidations_24h": 73125.45658236,
+              "last_updated": "2026-12-03T14:43:00.000Z"
+            }
+          ],
+          "crypto_id": 11840,
+          "cmc_rank": 124
+        },
+        {
+          "name": "Alphabet Inc (Derivatives)",
+          "symbol": "GOOGL",
+          "slug": "alphabet-inc-derivatives",
+          "quotes": [
+            {
+              "symbol": "USD",
+              "crypto_id": 2781,
+              "total_liquidations_1h": 1048.6131,
+              "long_liquidations_1h": 849.4003,
+              "short_liquidations_1h": 199.2128,
+              "total_liquidations_4h": 56659.03753152,
+              "long_liquidations_4h": 56181.08273152,
+              "short_liquidations_4h": 477.9548,
+              "total_liquidations_24h": 583877.55270832,
+              "long_liquidations_24h": 581987.95642192,
+              "short_liquidations_24h": 1889.5962864,
+              "last_updated": "2026-12-03T14:43:00.000Z"
+            }
+          ],
+          "crypto_id": 39470,
+          "cmc_rank": 7145
+        },
+        {
+          "name": "Alaya Governance Token",
+          "symbol": "AGT",
+          "slug": "alaya-ai",
+          "quotes": [
+            {
+              "symbol": "USD",
+              "crypto_id": 2781,
+              "total_liquidations_1h": 24301.437928,
+              "long_liquidations_1h": 13776.6798685,
+              "short_liquidations_1h": 10524.7580595,
+              "total_liquidations_4h": 252839.9768169882,
+              "long_liquidations_4h": 148512.1816478118,
+              "short_liquidations_4h": 104327.7951691764,
+              "total_liquidations_24h": 577353.1565052997,
+              "long_liquidations_24h": 265512.0582193297,
+              "short_liquidations_24h": 311841.09828597,
+              "last_updated": "2026-12-03T14:43:00.000Z"
+            }
+          ],
+          "crypto_id": 36195,
+          "cmc_rank": 266
+        },
+        {
+          "name": "Ethereum Classic",
+          "symbol": "ETC",
+          "slug": "ethereum-classic",
+          "quotes": [
+            {
+              "symbol": "USD",
+              "crypto_id": 2781,
+              "total_liquidations_1h": 392.61739,
+              "long_liquidations_1h": 0.0,
+              "short_liquidations_1h": 392.61739,
+              "total_liquidations_4h": 129323.58820399758,
+              "long_liquidations_4h": 126001.45195899758,
+              "short_liquidations_4h": 3322.136245,
+              "total_liquidations_24h": 557896.4834559973,
+              "long_liquidations_24h": 548899.6079659973,
+              "short_liquidations_24h": 8996.87549,
+              "last_updated": "2026-12-03T14:43:00.000Z"
+            }
+          ],
+          "crypto_id": 1321,
+          "cmc_rank": 58
+        },
+        {
+          "name": "LayerZero",
+          "symbol": "ZRO",
+          "slug": "layerzero",
+          "quotes": [
+            {
+              "symbol": "USD",
+              "crypto_id": 2781,
+              "total_liquidations_1h": 5252.78053548,
+              "long_liquidations_1h": 635.04675,
+              "short_liquidations_1h": 4617.73378548,
+              "total_liquidations_4h": 76476.05786528149,
+              "long_liquidations_4h": 68128.74770740149,
+              "short_liquidations_4h": 8347.31015788,
+              "total_liquidations_24h": 547355.4671667918,
+              "long_liquidations_24h": 534343.5579566117,
+              "short_liquidations_24h": 13011.90921018,
+              "last_updated": "2026-12-03T14:43:00.000Z"
+            }
+          ],
+          "crypto_id": 26997,
+          "cmc_rank": 63
+        },
+        {
+          "name": "MarsCoin",
+          "symbol": "MARSCOIN",
+          "slug": "marscoin-meme-bsc",
+          "quotes": [
+            {
+              "symbol": "USD",
+              "crypto_id": 2781,
+              "total_liquidations_1h": 3125.2214451,
+              "long_liquidations_1h": 1496.84565,
+              "short_liquidations_1h": 1628.3757951,
+              "total_liquidations_4h": 40281.4029602968,
+              "long_liquidations_4h": 33482.1432885,
+              "short_liquidations_4h": 6799.2596717968,
+              "total_liquidations_24h": 538218.0730231538,
+              "long_liquidations_24h": 292718.9107364572,
+              "short_liquidations_24h": 245499.1622866966,
+              "last_updated": "2026-12-03T14:43:00.000Z"
+            }
+          ],
+          "crypto_id": 40944,
+          "cmc_rank": 348
+        },
+        {
+          "name": "TRON",
+          "symbol": "TRX",
+          "slug": "tron",
+          "quotes": [
+            {
+              "symbol": "USD",
+              "crypto_id": 2781,
+              "total_liquidations_1h": 860.31206,
+              "long_liquidations_1h": 46.33072,
+              "short_liquidations_1h": 813.98134,
+              "total_liquidations_4h": 280302.5660209112,
+              "long_liquidations_4h": 266107.38792021124,
+              "short_liquidations_4h": 14195.1781007,
+              "total_liquidations_24h": 504115.5750477658,
+              "long_liquidations_24h": 477553.6752260658,
+              "short_liquidations_24h": 26561.8998217,
+              "last_updated": "2026-12-03T14:43:00.000Z"
+            }
+          ],
+          "crypto_id": 1958,
+          "cmc_rank": 8
+        },
+        {
+          "name": "Fartcoin",
+          "symbol": "FARTCOIN",
+          "slug": "fartcoin",
+          "quotes": [
+            {
+              "symbol": "USD",
+              "crypto_id": 2781,
+              "total_liquidations_1h": 22262.818002,
+              "long_liquidations_1h": 4.1115,
+              "short_liquidations_1h": 22258.706502,
+              "total_liquidations_4h": 214421.60072151714,
+              "long_liquidations_4h": 191216.79261951713,
+              "short_liquidations_4h": 23204.808102,
+              "total_liquidations_24h": 485310.4491738769,
+              "long_liquidations_24h": 443503.63252119743,
+              "short_liquidations_24h": 41806.81665267949,
+              "last_updated": "2026-12-03T14:43:00.000Z"
+            }
+          ],
+          "crypto_id": 33597,
+          "cmc_rank": 168
+        },
+        {
+          "name": "Bless",
+          "symbol": "BLESS",
+          "slug": "bless",
+          "quotes": [
+            {
+              "symbol": "USD",
+              "crypto_id": 2781,
+              "total_liquidations_1h": 14419.6682670027,
+              "long_liquidations_1h": 14335.4670340027,
+              "short_liquidations_1h": 84.201233,
+              "total_liquidations_4h": 145554.9545831027,
+              "long_liquidations_4h": 123303.5930978027,
+              "short_liquidations_4h": 22251.3614853,
+              "total_liquidations_24h": 477182.0926223307,
+              "long_liquidations_24h": 445094.5320021335,
+              "short_liquidations_24h": 32087.5606201972,
+              "last_updated": "2026-12-03T14:43:00.000Z"
+            }
+          ],
+          "crypto_id": 38466,
+          "cmc_rank": 415
+        },
+        {
+          "name": "Brent Oil (Derivatives)",
+          "symbol": "BZ",
+          "slug": "brent-oil-derivatives",
+          "quotes": [
+            {
+              "symbol": "USD",
+              "crypto_id": 2781,
+              "total_liquidations_1h": 48628.9792,
+              "long_liquidations_1h": 0.0,
+              "short_liquidations_1h": 48628.9792,
+              "total_liquidations_4h": 71172.79903,
+              "long_liquidations_4h": 11541.55173,
+              "short_liquidations_4h": 59631.2473,
+              "total_liquidations_24h": 458800.3351440001,
+              "long_liquidations_24h": 257223.4086300001,
+              "short_liquidations_24h": 201576.92651400002,
+              "last_updated": "2026-12-03T14:43:00.000Z"
+            }
+          ],
+          "crypto_id": 39804,
+          "cmc_rank": 7229
+        },
+        {
+          "name": "Sei",
+          "symbol": "SEI",
+          "slug": "sei",
+          "quotes": [
+            {
+              "symbol": "USD",
+              "crypto_id": 2781,
+              "total_liquidations_1h": 24657.6274771,
+              "long_liquidations_1h": 577.35842,
+              "short_liquidations_1h": 24080.2690571,
+              "total_liquidations_4h": 68212.3660472,
+              "long_liquidations_4h": 36282.7336082,
+              "short_liquidations_4h": 31929.632439,
+              "total_liquidations_24h": 437544.88994859904,
+              "long_liquidations_24h": 388881.32360669906,
+              "short_liquidations_24h": 48663.5663419,
+              "last_updated": "2026-12-03T14:43:00.000Z"
+            }
+          ],
+          "crypto_id": 23149,
+          "cmc_rank": 98
+        },
+        {
+          "name": "Billions Network",
+          "symbol": "BILL",
+          "slug": "billions-network",
+          "quotes": [
+            {
+              "symbol": "USD",
+              "crypto_id": 2781,
+              "total_liquidations_1h": 1227.2471642,
+              "long_liquidations_1h": 21.11554,
+              "short_liquidations_1h": 1206.1316242,
+              "total_liquidations_4h": 31770.7732791,
+              "long_liquidations_4h": 27957.7138247,
+              "short_liquidations_4h": 3813.0594544,
+              "total_liquidations_24h": 425969.8314751883,
+              "long_liquidations_24h": 293480.0518767883,
+              "short_liquidations_24h": 132489.7795984,
+              "last_updated": "2026-12-03T14:43:00.000Z"
+            }
+          ],
+          "crypto_id": 39545,
+          "cmc_rank": 775
+        },
+        {
+          "name": "Useless Coin",
+          "symbol": "USELESS",
+          "slug": "theuselesscoin",
+          "quotes": [
+            {
+              "symbol": "USD",
+              "crypto_id": 2781,
+              "total_liquidations_1h": 24554.2112048,
+              "long_liquidations_1h": 245.7879832,
+              "short_liquidations_1h": 24308.4232216,
+              "total_liquidations_4h": 131522.51026849923,
+              "long_liquidations_4h": 104529.84440989922,
+              "short_liquidations_4h": 26992.6658586,
+              "total_liquidations_24h": 399543.688058508,
+              "long_liquidations_24h": 274256.0798605083,
+              "short_liquidations_24h": 125287.60819799968,
+              "last_updated": "2026-12-03T14:43:00.000Z"
+            }
+          ],
+          "crypto_id": 36828,
+          "cmc_rank": 157
+        },
+        {
+          "name": "Artificial Superintelligence Alliance",
+          "symbol": "FET",
+          "slug": "artificial-superintelligence-alliance",
+          "quotes": [
+            {
+              "symbol": "USD",
+              "crypto_id": 2781,
+              "total_liquidations_1h": 5008.2023,
+              "long_liquidations_1h": 0.0,
+              "short_liquidations_1h": 5008.2023,
+              "total_liquidations_4h": 65958.21634656972,
+              "long_liquidations_4h": 60228.12604656972,
+              "short_liquidations_4h": 5730.0903,
+              "total_liquidations_24h": 394822.7832474697,
+              "long_liquidations_24h": 384925.9960274697,
+              "short_liquidations_24h": 9896.78722,
+              "last_updated": "2026-12-03T14:43:00.000Z"
+            }
+          ],
+          "crypto_id": 3773,
+          "cmc_rank": 95
+        },
+        {
+          "name": "ZhongJi Innolight Co., Ltd. (Derivatives)",
+          "symbol": "ZHONGJI",
+          "slug": "zhongji-innolight-co-ltd-derivatives",
+          "quotes": [
+            {
+              "symbol": "USD",
+              "crypto_id": 2781,
+              "total_liquidations_1h": 4911.1372491,
+              "long_liquidations_1h": 4899.6351491,
+              "short_liquidations_1h": 11.5021,
+              "total_liquidations_4h": 48588.44371969998,
+              "long_liquidations_4h": 48495.46261969998,
+              "short_liquidations_4h": 92.9811,
+              "total_liquidations_24h": 393892.6209168,
+              "long_liquidations_24h": 369379.0023734,
+              "short_liquidations_24h": 24513.6185434,
+              "last_updated": "2026-12-03T14:43:00.000Z"
+            }
+          ],
+          "crypto_id": 41778,
+          "cmc_rank": 7423
+        },
+        {
+          "name": "EigenCloud",
+          "symbol": "EIGEN",
+          "slug": "eigencloud",
+          "quotes": [
+            {
+              "symbol": "USD",
+              "crypto_id": 2781,
+              "total_liquidations_1h": 238.536,
+              "long_liquidations_1h": 0.0,
+              "short_liquidations_1h": 238.536,
+              "total_liquidations_4h": 126691.1937168355,
+              "long_liquidations_4h": 126151.7913068355,
+              "short_liquidations_4h": 539.40241,
+              "total_liquidations_24h": 389704.90576514363,
+              "long_liquidations_24h": 388910.05118514365,
+              "short_liquidations_24h": 794.85458,
+              "last_updated": "2026-12-03T14:43:00.000Z"
+            }
+          ],
+          "crypto_id": 30494,
+          "cmc_rank": 153
+        },
+        {
+          "name": "Momentum",
+          "symbol": "MMT",
+          "slug": "momentum-token",
+          "quotes": [
+            {
+              "symbol": "USD",
+              "crypto_id": 2781,
+              "total_liquidations_1h": 4283.3392,
+              "long_liquidations_1h": 1113.0034,
+              "short_liquidations_1h": 3170.3358,
+              "total_liquidations_4h": 72127.6364578628,
+              "long_liquidations_4h": 67897.8743578628,
+              "short_liquidations_4h": 4229.7621,
+              "total_liquidations_24h": 368729.9736368722,
+              "long_liquidations_24h": 331307.5453494722,
+              "short_liquidations_24h": 37422.4282874,
+              "last_updated": "2026-12-03T14:43:00.000Z"
+            }
+          ],
+          "crypto_id": 38231,
+          "cmc_rank": 543
+        },
+        {
+          "name": "Dash",
+          "symbol": "DASH",
+          "slug": "dash",
+          "quotes": [
+            {
+              "symbol": "USD",
+              "crypto_id": 2781,
+              "total_liquidations_1h": 3716.28016,
+              "long_liquidations_1h": 0.0,
+              "short_liquidations_1h": 3716.28016,
+              "total_liquidations_4h": 168510.49325994338,
+              "long_liquidations_4h": 163496.5617499434,
+              "short_liquidations_4h": 5013.93151,
+              "total_liquidations_24h": 354614.7041949434,
+              "long_liquidations_24h": 344246.3529349434,
+              "short_liquidations_24h": 10368.35126,
+              "last_updated": "2026-12-03T14:43:00.000Z"
+            }
+          ],
+          "crypto_id": 131,
+          "cmc_rank": 81
+        },
+        {
+          "name": "Lido DAO",
+          "symbol": "LDO",
+          "slug": "lido-dao",
+          "quotes": [
+            {
+              "symbol": "USD",
+              "crypto_id": 2781,
+              "total_liquidations_1h": 459.14682,
+              "long_liquidations_1h": 0.0,
+              "short_liquidations_1h": 459.14682,
+              "total_liquidations_4h": 107993.67201599861,
+              "long_liquidations_4h": 106477.7712439986,
+              "short_liquidations_4h": 1515.900772,
+              "total_liquidations_24h": 348960.91833499714,
+              "long_liquidations_24h": 344520.9917629971,
+              "short_liquidations_24h": 4439.926572,
+              "last_updated": "2026-12-03T14:43:00.000Z"
+            }
+          ],
+          "crypto_id": 8000,
+          "cmc_rank": 113
+        },
+        {
+          "name": "Virtuals Protocol",
+          "symbol": "VIRTUAL",
+          "slug": "virtual-protocol",
+          "quotes": [
+            {
+              "symbol": "USD",
+              "crypto_id": 2781,
+              "total_liquidations_1h": 16110.03577936,
+              "long_liquidations_1h": 81.19618,
+              "short_liquidations_1h": 16028.83959936,
+              "total_liquidations_4h": 154866.3370046992,
+              "long_liquidations_4h": 131124.9716876092,
+              "short_liquidations_4h": 23741.36531709,
+              "total_liquidations_24h": 347884.847090487,
+              "long_liquidations_24h": 323645.431583397,
+              "short_liquidations_24h": 24239.41550709,
+              "last_updated": "2026-12-03T14:43:00.000Z"
+            }
+          ],
+          "crypto_id": 29420,
+          "cmc_rank": 107
+        },
+        {
+          "name": "Pons",
+          "symbol": "PONS",
+          "slug": "pons",
+          "quotes": [
+            {
+              "symbol": "USD",
+              "crypto_id": 2781,
+              "total_liquidations_1h": 1348.38,
+              "long_liquidations_1h": 86.1255,
+              "short_liquidations_1h": 1262.2545,
+              "total_liquidations_4h": 43097.3244072,
+              "long_liquidations_4h": 37186.1670312,
+              "short_liquidations_4h": 5911.157376,
+              "total_liquidations_24h": 340906.52919524227,
+              "long_liquidations_24h": 317666.6698677423,
+              "short_liquidations_24h": 23239.8593275,
+              "last_updated": "2026-12-03T14:43:00.000Z"
+            }
+          ],
+          "crypto_id": 40938,
+          "cmc_rank": 178
+        },
+        {
+          "name": "Swarms",
+          "symbol": "SWARMS",
+          "slug": "swarms",
+          "quotes": [
+            {
+              "symbol": "USD",
+              "crypto_id": 2781,
+              "total_liquidations_1h": 34.5770854,
+              "long_liquidations_1h": 0.0,
+              "short_liquidations_1h": 34.5770854,
+              "total_liquidations_4h": 16479.3744586,
+              "long_liquidations_4h": 15056.8782438,
+              "short_liquidations_4h": 1422.4962148,
+              "total_liquidations_24h": 331072.7265004486,
+              "long_liquidations_24h": 51605.23839020868,
+              "short_liquidations_24h": 279467.4881102399,
+              "last_updated": "2026-12-03T14:43:00.000Z"
+            }
+          ],
+          "crypto_id": 34993,
+          "cmc_rank": 961
+        },
+        {
+          "name": "Venice Token",
+          "symbol": "VVV",
+          "slug": "venice-token",
+          "quotes": [
+            {
+              "symbol": "USD",
+              "crypto_id": 2781,
+              "total_liquidations_1h": 13913.12049054,
+              "long_liquidations_1h": 0.0,
+              "short_liquidations_1h": 13913.12049054,
+              "total_liquidations_4h": 61316.137750489994,
+              "long_liquidations_4h": 40082.24244365,
+              "short_liquidations_4h": 21233.895306839993,
+              "total_liquidations_24h": 325914.92548078997,
+              "long_liquidations_24h": 295514.31909135,
+              "short_liquidations_24h": 30400.606389439992,
+              "last_updated": "2026-12-03T14:43:00.000Z"
+            }
+          ],
+          "crypto_id": 35509,
+          "cmc_rank": 49
+        },
+        {
+          "name": "Aero",
+          "symbol": "AERO",
+          "slug": "aerodrome-finance",
+          "quotes": [
+            {
+              "symbol": "USD",
+              "crypto_id": 2781,
+              "total_liquidations_1h": 4940.99599656,
+              "long_liquidations_1h": 0.0,
+              "short_liquidations_1h": 4940.99599656,
+              "total_liquidations_4h": 60900.34509534555,
+              "long_liquidations_4h": 55900.28597878555,
+              "short_liquidations_4h": 5000.05911656,
+              "total_liquidations_24h": 322649.915212532,
+              "long_liquidations_24h": 316465.674939462,
+              "short_liquidations_24h": 6184.24027307,
+              "last_updated": "2026-12-03T14:43:00.000Z"
+            }
+          ],
+          "crypto_id": 29270,
+          "cmc_rank": 93
+        },
+        {
+          "name": "PAX Gold",
+          "symbol": "PAXG",
+          "slug": "pax-gold",
+          "quotes": [
+            {
+              "symbol": "USD",
+              "crypto_id": 2781,
+              "total_liquidations_1h": 11013.27501,
+              "long_liquidations_1h": 4908.30025,
+              "short_liquidations_1h": 6104.974759999999,
+              "total_liquidations_4h": 199769.1798972,
+              "long_liquidations_4h": 174622.9968508,
+              "short_liquidations_4h": 25146.183046399998,
+              "total_liquidations_24h": 318734.0640192,
+              "long_liquidations_24h": 277723.0108988,
+              "short_liquidations_24h": 41011.0531204,
+              "last_updated": "2026-12-03T14:43:00.000Z"
+            }
+          ],
+          "crypto_id": 4705,
+          "cmc_rank": 38
+        },
+        {
+          "name": "dogwifhat",
+          "symbol": "WIF",
+          "slug": "dogwifhat",
+          "quotes": [
+            {
+              "symbol": "USD",
+              "crypto_id": 2781,
+              "total_liquidations_1h": 17379.43241842,
+              "long_liquidations_1h": 0.0,
+              "short_liquidations_1h": 17379.43241842,
+              "total_liquidations_4h": 122862.22936757287,
+              "long_liquidations_4h": 93587.82593035288,
+              "short_liquidations_4h": 29274.40343722,
+              "total_liquidations_24h": 312706.28847937286,
+              "long_liquidations_24h": 267038.23080967285,
+              "short_liquidations_24h": 45668.0576697,
+              "last_updated": "2026-12-03T14:43:00.000Z"
+            }
+          ],
+          "crypto_id": 28752,
+          "cmc_rank": 134
+        },
+        {
+          "name": "Portal",
+          "symbol": "PORTAL",
+          "slug": "portal-gaming",
+          "quotes": [
+            {
+              "symbol": "USD",
+              "crypto_id": 2781,
+              "total_liquidations_1h": 18.0400393,
+              "long_liquidations_1h": 0.0,
+              "short_liquidations_1h": 18.0400393,
+              "total_liquidations_4h": 11203.14304324,
+              "long_liquidations_4h": 10264.77941414,
+              "short_liquidations_4h": 938.3636291,
+              "total_liquidations_24h": 310235.24735577,
+              "long_liquidations_24h": 307897.23821453,
+              "short_liquidations_24h": 2338.00914124,
+              "last_updated": "2026-12-03T14:43:00.000Z"
+            }
+          ],
+          "crypto_id": 29555,
+          "cmc_rank": 842
+        }
+      ],
+      "total_size": 1030,
+      "has_more": true
+    },
+    "status": {
+      "timestamp": "2026-12-03T14:44:08.681Z",
+      "error_code": "0",
+      "error_message": "",
+      "elapsed": 8,
+      "credit_count": 1
+    }
+  },
+  "raw_error": null
+}

@@ -1,0 +1,211 @@
+{
+  "request": {
+    "endpoint": "/v5/derivatives/liquidations/exchange/list/latest",
+    "params": {}
+  },
+  "http": 200,
+  "response": {
+    "data": {
+      "exchanges": [
+        {
+          "name": "Bitfinex",
+          "slug": "bitfinex",
+          "quotes": [
+            {
+              "symbol": "USD",
+              "crypto_id": 2781,
+              "total_liquidations_1h": 1024.764555363158,
+              "long_liquidations_1h": 474.73,
+              "short_liquidations_1h": 550.034555363158,
+              "total_liquidations_4h": 722766544.3894054,
+              "long_liquidations_4h": 722744293.1184657,
+              "short_liquidations_4h": 22251.270939750804,
+              "total_liquidations_24h": 1277490467.2231061,
+              "long_liquidations_24h": 1277468080.797323,
+              "short_liquidations_24h": 22386.425783172555,
+              "last_updated": "2026-12-03T14:45:00.000Z"
+            }
+          ],
+          "exchange_id": 37
+        },
+        {
+          "name": "Binance",
+          "slug": "binance",
+          "quotes": [
+            {
+              "symbol": "USD",
+              "crypto_id": 2781,
+              "total_liquidations_1h": 44358221.0211826,
+              "long_liquidations_1h": 10342691.10230026,
+              "short_liquidations_1h": 34015529.91888234,
+              "total_liquidations_4h": 204604321.5437821,
+              "long_liquidations_4h": 138630527.35028622,
+              "short_liquidations_4h": 65973794.19349588,
+              "total_liquidations_24h": 788027667.1126901,
+              "long_liquidations_24h": 662553830.3460248,
+              "short_liquidations_24h": 125473836.76666528,
+              "last_updated": "2026-12-03T14:45:00.000Z"
+            }
+          ],
+          "exchange_id": 270
+        },
+        {
+          "name": "Hyperliquid",
+          "slug": "hyperliquid",
+          "quotes": [
+            {
+              "symbol": "USD",
+              "crypto_id": 2781,
+              "total_liquidations_1h": 29178578.980034,
+              "long_liquidations_1h": 3590533.41506,
+              "short_liquidations_1h": 25588045.564974,
+              "total_liquidations_4h": 152312255.479335,
+              "long_liquidations_4h": 107921994.527434,
+              "short_liquidations_4h": 44390260.951901,
+              "total_liquidations_24h": 622641953.976657,
+              "long_liquidations_24h": 554431066.133222,
+              "short_liquidations_24h": 68210887.843435,
+              "last_updated": "2026-12-03T14:45:00.000Z"
+            }
+          ],
+          "exchange_id": 8112
+        },
+        {
+          "name": "Bybit",
+          "slug": "bybit",
+          "quotes": [
+            {
+              "symbol": "USD",
+              "crypto_id": 2781,
+              "total_liquidations_1h": 9760546.5043893,
+              "long_liquidations_1h": 1914127.598087,
+              "short_liquidations_1h": 7846418.9063023,
+              "total_liquidations_4h": 72651979.7831018,
+              "long_liquidations_4h": 57636459.0509953,
+              "short_liquidations_4h": 15015520.7321065,
+              "total_liquidations_24h": 308953281.3963771,
+              "long_liquidations_24h": 281750331.2527771,
+              "short_liquidations_24h": 27202950.1436,
+              "last_updated": "2026-12-03T14:45:00.000Z"
+            }
+          ],
+          "exchange_id": 521
+        },
+        {
+          "name": "Gate",
+          "slug": "gate",
+          "quotes": [
+            {
+              "symbol": "USD",
+              "crypto_id": 2781,
+              "total_liquidations_1h": 8895468.114636382,
+              "long_liquidations_1h": 2080857.6521093035,
+              "short_liquidations_1h": 6814610.462527078,
+              "total_liquidations_4h": 45358126.62977662,
+              "long_liquidations_4h": 31535787.96380942,
+              "short_liquidations_4h": 13822338.665967198,
+              "total_liquidations_24h": 237891123.46531275,
+              "long_liquidations_24h": 212509519.9363599,
+              "short_liquidations_24h": 25381603.528952833,
+              "last_updated": "2026-12-03T14:45:00.000Z"
+            }
+          ],
+          "exchange_id": 302
+        },
+        {
+          "name": "OKX",
+          "slug": "okx",
+          "quotes": [
+            {
+              "symbol": "USD",
+              "crypto_id": 2781,
+              "total_liquidations_1h": 6732687.997688,
+              "long_liquidations_1h": 1922528.76126,
+              "short_liquidations_1h": 4810159.236428,
+              "total_liquidations_4h": 33699633.342941,
+              "long_liquidations_4h": 20428261.447937,
+              "short_liquidations_4h": 13271371.895004,
+              "total_liquidations_24h": 142081498.594654,
+              "long_liquidations_24h": 106828348.469673,
+              "short_liquidations_24h": 35253150.124981,
+              "last_updated": "2026-12-03T14:45:00.000Z"
+            }
+          ],
+          "exchange_id": 294
+        },
+        {
+          "name": "HTX",
+          "slug": "htx",
+          "quotes": [
+            {
+              "symbol": "USD",
+              "crypto_id": 2781,
+              "total_liquidations_1h": 2038259.444188,
+              "long_liquidations_1h": 1019129.722094,
+              "short_liquidations_1h": 1019129.722094,
+              "total_liquidations_4h": 23768985.679608,
+              "long_liquidations_4h": 11884492.839804,
+              "short_liquidations_4h": 11884492.839804,
+              "total_liquidations_24h": 69454474.014488,
+              "long_liquidations_24h": 34727237.007244,
+              "short_liquidations_24h": 34727237.007244,
+              "last_updated": "2026-12-03T14:45:00.000Z"
+            }
+          ],
+          "exchange_id": 102
+        },
+        {
+          "name": "Aster",
+          "slug": "aster-pro",
+          "quotes": [
+            {
+              "symbol": "USD",
+              "crypto_id": 2781,
+              "total_liquidations_1h": 1177057.8962152,
+              "long_liquidations_1h": 79084.7626798,
+              "short_liquidations_1h": 1097973.1335354,
+              "total_liquidations_4h": 5956171.8782085385,
+              "long_liquidations_4h": 3926046.00510775,
+              "short_liquidations_4h": 2030125.873100788,
+              "total_liquidations_24h": 18221057.01335653,
+              "long_liquidations_24h": 14616479.47632074,
+              "short_liquidations_24h": 3604577.537035788,
+              "last_updated": "2026-12-03T14:45:00.000Z"
+            }
+          ],
+          "exchange_id": 1452
+        },
+        {
+          "name": "Kraken",
+          "slug": "kraken",
+          "quotes": [
+            {
+              "symbol": "USD",
+              "crypto_id": 2781,
+              "total_liquidations_1h": 556940.137319,
+              "long_liquidations_1h": 100375.39428,
+              "short_liquidations_1h": 456564.743039,
+              "total_liquidations_4h": 5416562.3124619,
+              "long_liquidations_4h": 4472416.8158129,
+              "short_liquidations_4h": 944145.496649,
+              "total_liquidations_24h": 13066445.10330186,
+              "long_liquidations_24h": 11812284.94505286,
+              "short_liquidations_24h": 1254160.158249,
+              "last_updated": "2026-12-03T14:45:00.000Z"
+            }
+          ],
+          "exchange_id": 24
+        }
+      ],
+      "total_size": 9,
+      "has_more": false
+    },
+    "status": {
+      "timestamp": "2026-12-03T14:45:52.000Z",
+      "error_code": "0",
+      "error_message": "",
+      "elapsed": 3,
+      "credit_count": 1
+    }
+  }
+}

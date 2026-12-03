@@ -1,0 +1,23 @@
+{
+  "request": {
+    "endpoint": "/v2/cryptocurrency/ohlcv/historical",
+    "params": {
+      "id": "1",
+      "time_period": "daily",
+      "time_start": "2020-03-01",
+      "time_end": "2020-03-31"
+    }
+  },
+  "http": 403,
+  "response": {
+    "status": {
+      "timestamp": "2026-12-03T14:44:03.575Z",
+      "error_code": 1006,
+      "error_message": "Your API Key subscription plan doesn't support this endpoint.",
+      "elapsed": 0,
+      "credit_count": 0,
+      "notice": null
+    }
+  },
+  "raw_error": null
+}
