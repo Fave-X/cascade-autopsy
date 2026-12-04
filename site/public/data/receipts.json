@@ -1206,5 +1206,307 @@
     "sha256": "070df8f66137e00385bcf5dbbfe255ddcc4484fff36a9a998c25d24048727ad1",
     "source_file": "data/snapshots/20261204T084347Z.json",
     "curl": "curl -sS -H \"X-CMC_PRO_API_KEY: $CMC_API_KEY\" \"https://pro-api.coinmarketcap.com/v5/cryptocurrency/ohlcv/historical?id=3957&interval=1h&count=24\""
+  },
+  "20261204T175309Z:listings": {
+    "receipt_id": "20261204T175309Z:listings",
+    "endpoint": "/v1/cryptocurrency/listings/latest",
+    "params": {
+      "limit": "15"
+    },
+    "captured_at": "2026-12-04T17:53:09.422653+00:00",
+    "credit_count": 1,
+    "sha256": "1f83a186cb2b63883cc128c17be449abd0f2ce71920c09ff25e49ea2d85d726d",
+    "source_file": "data/snapshots/20261204T175309Z.json",
+    "curl": "curl -sS -H \"X-CMC_PRO_API_KEY: $CMC_API_KEY\" \"https://pro-api.coinmarketcap.com/v1/cryptocurrency/listings/latest?limit=15\""
+  },
+  "20261204T175309Z:global_metrics": {
+    "receipt_id": "20261204T175309Z:global_metrics",
+    "endpoint": "/v1/global-metrics/quotes/latest",
+    "params": {},
+    "captured_at": "2026-12-04T17:53:09.422653+00:00",
+    "credit_count": 1,
+    "sha256": "cd95a32811e426c02b64103232ae79fd21313394b242708887e788b1ea0908de",
+    "source_file": "data/snapshots/20261204T175309Z.json",
+    "curl": "curl -sS -H \"X-CMC_PRO_API_KEY: $CMC_API_KEY\" \"https://pro-api.coinmarketcap.com/v1/global-metrics/quotes/latest\""
+  },
+  "20261204T175309Z:liquidations_crypto": {
+    "receipt_id": "20261204T175309Z:liquidations_crypto",
+    "endpoint": "/v5/derivatives/liquidations/cryptocurrency/list/latest",
+    "params": {},
+    "captured_at": "2026-12-04T17:53:09.422653+00:00",
+    "credit_count": 1,
+    "sha256": "444f98bf22fe96e8de701228ee57511f174d18f568c1752b1af73ba63e0a96e8",
+    "source_file": "data/snapshots/20261204T175309Z.json",
+    "curl": "curl -sS -H \"X-CMC_PRO_API_KEY: $CMC_API_KEY\" \"https://pro-api.coinmarketcap.com/v5/derivatives/liquidations/cryptocurrency/list/latest\""
+  },
+  "20261204T175309Z:liquidations_exchange": {
+    "receipt_id": "20261204T175309Z:liquidations_exchange",
+    "endpoint": "/v5/derivatives/liquidations/exchange/list/latest",
+    "params": {},
+    "captured_at": "2026-12-04T17:53:09.422653+00:00",
+    "credit_count": 1,
+    "sha256": "e7a45b149a2e58d0b103ac461e6953d0f255a86e61db2a5e4d8f6eb4a7f3014f",
+    "source_file": "data/snapshots/20261204T175309Z.json",
+    "curl": "curl -sS -H \"X-CMC_PRO_API_KEY: $CMC_API_KEY\" \"https://pro-api.coinmarketcap.com/v5/derivatives/liquidations/exchange/list/latest\""
+  },
+  "20261204T175309Z:derivs_pairs_BTC": {
+    "receipt_id": "20261204T175309Z:derivs_pairs_BTC",
+    "endpoint": "/v5/cryptocurrency/derivatives/market-pairs/list/latest",
+    "params": {
+      "crypto_id": "1"
+    },
+    "captured_at": "2026-12-04T17:53:09.422653+00:00",
+    "credit_count": 1,
+    "sha256": "df96d9849dff8c864abaa7820d5af1848072ff5a4ac08bf01e8ce189a2a26f52",
+    "source_file": "data/snapshots/20261204T175309Z.json",
+    "curl": "curl -sS -H \"X-CMC_PRO_API_KEY: $CMC_API_KEY\" \"https://pro-api.coinmarketcap.com/v5/cryptocurrency/derivatives/market-pairs/list/latest?crypto_id=1\""
+  },
+  "20261204T175309Z:ohlcv_1h_BTC": {
+    "receipt_id": "20261204T175309Z:ohlcv_1h_BTC",
+    "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+    "params": {
+      "id": "1",
+      "interval": "1h",
+      "count": "24"
+    },
+    "captured_at": "2026-12-04T17:53:09.422653+00:00",
+    "credit_count": 1,
+    "sha256": "049da497c217ac25e22214cd2bbeb1d376b0a828b317e595b2dd8a53f234f67f",
+    "source_file": "data/snapshots/20261204T175309Z.json",
+    "curl": "curl -sS -H \"X-CMC_PRO_API_KEY: $CMC_API_KEY\" \"https://pro-api.coinmarketcap.com/v5/cryptocurrency/ohlcv/historical?id=1&interval=1h&count=24\""
+  },
+  "20261204T175309Z:derivs_pairs_ETH": {
+    "receipt_id": "20261204T175309Z:derivs_pairs_ETH",
+    "endpoint": "/v5/cryptocurrency/derivatives/market-pairs/list/latest",
+    "params": {
+      "crypto_id": "1027"
+    },
+    "captured_at": "2026-12-04T17:53:09.422653+00:00",
+    "credit_count": 1,
+    "sha256": "42cc20cf1f40d2bc801b79ac96da923ebecffb2f2aa83f927400e62957521b97",
+    "source_file": "data/snapshots/20261204T175309Z.json",
+    "curl": "curl -sS -H \"X-CMC_PRO_API_KEY: $CMC_API_KEY\" \"https://pro-api.coinmarketcap.com/v5/cryptocurrency/derivatives/market-pairs/list/latest?crypto_id=1027\""
+  },
+  "20261204T175309Z:ohlcv_1h_ETH": {
+    "receipt_id": "20261204T175309Z:ohlcv_1h_ETH",
+    "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+    "params": {
+      "id": "1027",
+      "interval": "1h",
+      "count": "24"
+    },
+    "captured_at": "2026-12-04T17:53:09.422653+00:00",
+    "credit_count": 1,
+    "sha256": "4401d9ab4bcbdf6d19a8de6877a2f2e89053cb03dd65b0abbe54af9982b3d460",
+    "source_file": "data/snapshots/20261204T175309Z.json",
+    "curl": "curl -sS -H \"X-CMC_PRO_API_KEY: $CMC_API_KEY\" \"https://pro-api.coinmarketcap.com/v5/cryptocurrency/ohlcv/historical?id=1027&interval=1h&count=24\""
+  },
+  "20261204T175309Z:derivs_pairs_BNB": {
+    "receipt_id": "20261204T175309Z:derivs_pairs_BNB",
+    "endpoint": "/v5/cryptocurrency/derivatives/market-pairs/list/latest",
+    "params": {
+      "crypto_id": "1839"
+    },
+    "captured_at": "2026-12-04T17:53:09.422653+00:00",
+    "credit_count": 1,
+    "sha256": "34a453909fb7c35aa65c306a318fb7666a96a36539f73bc3bd81bb270c6054c4",
+    "source_file": "data/snapshots/20261204T175309Z.json",
+    "curl": "curl -sS -H \"X-CMC_PRO_API_KEY: $CMC_API_KEY\" \"https://pro-api.coinmarketcap.com/v5/cryptocurrency/derivatives/market-pairs/list/latest?crypto_id=1839\""
+  },
+  "20261204T175309Z:ohlcv_1h_BNB": {
+    "receipt_id": "20261204T175309Z:ohlcv_1h_BNB",
+    "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+    "params": {
+      "id": "1839",
+      "interval": "1h",
+      "count": "24"
+    },
+    "captured_at": "2026-12-04T17:53:09.422653+00:00",
+    "credit_count": 1,
+    "sha256": "4787db94469237b0471430c07aac2b6134313211fabd0c164389106fa5ca155b",
+    "source_file": "data/snapshots/20261204T175309Z.json",
+    "curl": "curl -sS -H \"X-CMC_PRO_API_KEY: $CMC_API_KEY\" \"https://pro-api.coinmarketcap.com/v5/cryptocurrency/ohlcv/historical?id=1839&interval=1h&count=24\""
+  },
+  "20261204T175309Z:derivs_pairs_XRP": {
+    "receipt_id": "20261204T175309Z:derivs_pairs_XRP",
+    "endpoint": "/v5/cryptocurrency/derivatives/market-pairs/list/latest",
+    "params": {
+      "crypto_id": "52"
+    },
+    "captured_at": "2026-12-04T17:53:09.422653+00:00",
+    "credit_count": 1,
+    "sha256": "1ae2a5864320cb87a087100bb95e91238fa2a83d2e33898d6e0629840eb3bde7",
+    "source_file": "data/snapshots/20261204T175309Z.json",
+    "curl": "curl -sS -H \"X-CMC_PRO_API_KEY: $CMC_API_KEY\" \"https://pro-api.coinmarketcap.com/v5/cryptocurrency/derivatives/market-pairs/list/latest?crypto_id=52\""
+  },
+  "20261204T175309Z:ohlcv_1h_XRP": {
+    "receipt_id": "20261204T175309Z:ohlcv_1h_XRP",
+    "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+    "params": {
+      "id": "52",
+      "interval": "1h",
+      "count": "24"
+    },
+    "captured_at": "2026-12-04T17:53:09.422653+00:00",
+    "credit_count": 1,
+    "sha256": "867655fecb6644fc11a18ee76cb07ec95b8f9c26c0315726a8409c660b334d9c",
+    "source_file": "data/snapshots/20261204T175309Z.json",
+    "curl": "curl -sS -H \"X-CMC_PRO_API_KEY: $CMC_API_KEY\" \"https://pro-api.coinmarketcap.com/v5/cryptocurrency/ohlcv/historical?id=52&interval=1h&count=24\""
+  },
+  "20261204T175309Z:derivs_pairs_SOL": {
+    "receipt_id": "20261204T175309Z:derivs_pairs_SOL",
+    "endpoint": "/v5/cryptocurrency/derivatives/market-pairs/list/latest",
+    "params": {
+      "crypto_id": "5426"
+    },
+    "captured_at": "2026-12-04T17:53:09.422653+00:00",
+    "credit_count": 1,
+    "sha256": "65cb8c69aeb1c9cfc4973af02cff7970c2fb247d134a5d32d9383e56f0d08883",
+    "source_file": "data/snapshots/20261204T175309Z.json",
+    "curl": "curl -sS -H \"X-CMC_PRO_API_KEY: $CMC_API_KEY\" \"https://pro-api.coinmarketcap.com/v5/cryptocurrency/derivatives/market-pairs/list/latest?crypto_id=5426\""
+  },
+  "20261204T175309Z:ohlcv_1h_SOL": {
+    "receipt_id": "20261204T175309Z:ohlcv_1h_SOL",
+    "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+    "params": {
+      "id": "5426",
+      "interval": "1h",
+      "count": "24"
+    },
+    "captured_at": "2026-12-04T17:53:09.422653+00:00",
+    "credit_count": 1,
+    "sha256": "43560d625be01ff7a1e00d1034951f4137f94daf89ee2bfd6ed5f2be4c5e1e33",
+    "source_file": "data/snapshots/20261204T175309Z.json",
+    "curl": "curl -sS -H \"X-CMC_PRO_API_KEY: $CMC_API_KEY\" \"https://pro-api.coinmarketcap.com/v5/cryptocurrency/ohlcv/historical?id=5426&interval=1h&count=24\""
+  },
+  "20261204T175309Z:derivs_pairs_TRX": {
+    "receipt_id": "20261204T175309Z:derivs_pairs_TRX",
+    "endpoint": "/v5/cryptocurrency/derivatives/market-pairs/list/latest",
+    "params": {
+      "crypto_id": "1958"
+    },
+    "captured_at": "2026-12-04T17:53:09.422653+00:00",
+    "credit_count": 1,
+    "sha256": "7370b7ee49ebb72b544a077da1b4b1f0ff884ebf01db2641d9107711b7d4fc5f",
+    "source_file": "data/snapshots/20261204T175309Z.json",
+    "curl": "curl -sS -H \"X-CMC_PRO_API_KEY: $CMC_API_KEY\" \"https://pro-api.coinmarketcap.com/v5/cryptocurrency/derivatives/market-pairs/list/latest?crypto_id=1958\""
+  },
+  "20261204T175309Z:ohlcv_1h_TRX": {
+    "receipt_id": "20261204T175309Z:ohlcv_1h_TRX",
+    "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+    "params": {
+      "id": "1958",
+      "interval": "1h",
+      "count": "24"
+    },
+    "captured_at": "2026-12-04T17:53:09.422653+00:00",
+    "credit_count": 1,
+    "sha256": "39fc89953d0f99af9fa5a3d70959bfac6f6fdd8258812f805ecbb457b09a4a36",
+    "source_file": "data/snapshots/20261204T175309Z.json",
+    "curl": "curl -sS -H \"X-CMC_PRO_API_KEY: $CMC_API_KEY\" \"https://pro-api.coinmarketcap.com/v5/cryptocurrency/ohlcv/historical?id=1958&interval=1h&count=24\""
+  },
+  "20261204T175309Z:derivs_pairs_HYPE": {
+    "receipt_id": "20261204T175309Z:derivs_pairs_HYPE",
+    "endpoint": "/v5/cryptocurrency/derivatives/market-pairs/list/latest",
+    "params": {
+      "crypto_id": "32196"
+    },
+    "captured_at": "2026-12-04T17:53:09.422653+00:00",
+    "credit_count": 1,
+    "sha256": "a27c7af9ceefe01484660c4ed748aacd89c6fb3fc96cffde6bdb753068ebba74",
+    "source_file": "data/snapshots/20261204T175309Z.json",
+    "curl": "curl -sS -H \"X-CMC_PRO_API_KEY: $CMC_API_KEY\" \"https://pro-api.coinmarketcap.com/v5/cryptocurrency/derivatives/market-pairs/list/latest?crypto_id=32196\""
+  },
+  "20261204T175309Z:ohlcv_1h_HYPE": {
+    "receipt_id": "20261204T175309Z:ohlcv_1h_HYPE",
+    "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+    "params": {
+      "id": "32196",
+      "interval": "1h",
+      "count": "24"
+    },
+    "captured_at": "2026-12-04T17:53:09.422653+00:00",
+    "credit_count": 1,
+    "sha256": "b6c54407c0b1b0049732f53a3124e08136b1e3c7e6b71de75ce990b2ae3a4010",
+    "source_file": "data/snapshots/20261204T175309Z.json",
+    "curl": "curl -sS -H \"X-CMC_PRO_API_KEY: $CMC_API_KEY\" \"https://pro-api.coinmarketcap.com/v5/cryptocurrency/ohlcv/historical?id=32196&interval=1h&count=24\""
+  },
+  "20261204T175309Z:derivs_pairs_ZEC": {
+    "receipt_id": "20261204T175309Z:derivs_pairs_ZEC",
+    "endpoint": "/v5/cryptocurrency/derivatives/market-pairs/list/latest",
+    "params": {
+      "crypto_id": "1437"
+    },
+    "captured_at": "2026-12-04T17:53:09.422653+00:00",
+    "credit_count": 1,
+    "sha256": "b3d97446ef1d379521e6ce6c8b8bb78b643ed99346e7f3e04e2bacdbd4d72552",
+    "source_file": "data/snapshots/20261204T175309Z.json",
+    "curl": "curl -sS -H \"X-CMC_PRO_API_KEY: $CMC_API_KEY\" \"https://pro-api.coinmarketcap.com/v5/cryptocurrency/derivatives/market-pairs/list/latest?crypto_id=1437\""
+  },
+  "20261204T175309Z:ohlcv_1h_ZEC": {
+    "receipt_id": "20261204T175309Z:ohlcv_1h_ZEC",
+    "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+    "params": {
+      "id": "1437",
+      "interval": "1h",
+      "count": "24"
+    },
+    "captured_at": "2026-12-04T17:53:09.422653+00:00",
+    "credit_count": 1,
+    "sha256": "8f080e8f6cc1fecfbf01608e6553aa089747fe7f60762d1e2d5590a4699a2186",
+    "source_file": "data/snapshots/20261204T175309Z.json",
+    "curl": "curl -sS -H \"X-CMC_PRO_API_KEY: $CMC_API_KEY\" \"https://pro-api.coinmarketcap.com/v5/cryptocurrency/ohlcv/historical?id=1437&interval=1h&count=24\""
+  },
+  "20261204T175309Z:derivs_pairs_DOGE": {
+    "receipt_id": "20261204T175309Z:derivs_pairs_DOGE",
+    "endpoint": "/v5/cryptocurrency/derivatives/market-pairs/list/latest",
+    "params": {
+      "crypto_id": "74"
+    },
+    "captured_at": "2026-12-04T17:53:09.422653+00:00",
+    "credit_count": 1,
+    "sha256": "efd2807cf650cfeff15bca0537019ada514a9b7bc1720cd2f36aa83349bf52d0",
+    "source_file": "data/snapshots/20261204T175309Z.json",
+    "curl": "curl -sS -H \"X-CMC_PRO_API_KEY: $CMC_API_KEY\" \"https://pro-api.coinmarketcap.com/v5/cryptocurrency/derivatives/market-pairs/list/latest?crypto_id=74\""
+  },
+  "20261204T175309Z:ohlcv_1h_DOGE": {
+    "receipt_id": "20261204T175309Z:ohlcv_1h_DOGE",
+    "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+    "params": {
+      "id": "74",
+      "interval": "1h",
+      "count": "24"
+    },
+    "captured_at": "2026-12-04T17:53:09.422653+00:00",
+    "credit_count": 1,
+    "sha256": "7d6aba0b51611bd721fa3aba06eaafbc375963cfa7361063c5c4a55f6c231ffe",
+    "source_file": "data/snapshots/20261204T175309Z.json",
+    "curl": "curl -sS -H \"X-CMC_PRO_API_KEY: $CMC_API_KEY\" \"https://pro-api.coinmarketcap.com/v5/cryptocurrency/ohlcv/historical?id=74&interval=1h&count=24\""
+  },
+  "20261204T175309Z:derivs_pairs_LEO": {
+    "receipt_id": "20261204T175309Z:derivs_pairs_LEO",
+    "endpoint": "/v5/cryptocurrency/derivatives/market-pairs/list/latest",
+    "params": {
+      "crypto_id": "3957"
+    },
+    "captured_at": "2026-12-04T17:53:09.422653+00:00",
+    "credit_count": 1,
+    "sha256": "f7b6bdfbe3c6ddbd526d46d5dbc7688d3e7690d1830cf178a0a606d1a8bf49e7",
+    "source_file": "data/snapshots/20261204T175309Z.json",
+    "curl": "curl -sS -H \"X-CMC_PRO_API_KEY: $CMC_API_KEY\" \"https://pro-api.coinmarketcap.com/v5/cryptocurrency/derivatives/market-pairs/list/latest?crypto_id=3957\""
+  },
+  "20261204T175309Z:ohlcv_1h_LEO": {
+    "receipt_id": "20261204T175309Z:ohlcv_1h_LEO",
+    "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+    "params": {
+      "id": "3957",
+      "interval": "1h",
+      "count": "24"
+    },
+    "captured_at": "2026-12-04T17:53:09.422653+00:00",
+    "credit_count": 1,
+    "sha256": "cd67e8a73b3cd8c07b6febf74e3a8cb70b910e9933723e71931ffbdff250c498",
+    "source_file": "data/snapshots/20261204T175309Z.json",
+    "curl": "curl -sS -H \"X-CMC_PRO_API_KEY: $CMC_API_KEY\" \"https://pro-api.coinmarketcap.com/v5/cryptocurrency/ohlcv/historical?id=3957&interval=1h&count=24\""
   }
 }

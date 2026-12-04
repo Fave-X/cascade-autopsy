@@ -1,47 +1,47 @@
 {
-  "headline": "0.0% of >=5% hourly dumps fully retraced within 6h (median 48.8% recovered, n=1; 1 total detected).",
+  "headline": "50.0% of >=5% hourly dumps fully retraced within 6h (median 74.4% recovered, n=2; 2 total detected).",
   "scope_note": "Computed across all loaded CMC hourly OHLCV candles. Expandable automatically once Startup historical backfill lands.",
   "grid": [
     {
       "threshold_pct": 3.0,
       "recovery_hours": 6,
-      "total_events": 15,
-      "evaluated_events": 14,
-      "full_retrace_count": 6,
-      "full_retrace_pct": 42.9,
-      "median_recovery_pct": 73.0
+      "total_events": 18,
+      "evaluated_events": 17,
+      "full_retrace_count": 8,
+      "full_retrace_pct": 47.1,
+      "median_recovery_pct": 97.2
     },
     {
       "threshold_pct": 3.0,
       "recovery_hours": 12,
-      "total_events": 15,
-      "evaluated_events": 14,
+      "total_events": 18,
+      "evaluated_events": 15,
       "full_retrace_count": 9,
-      "full_retrace_pct": 64.3,
+      "full_retrace_pct": 60.0,
       "median_recovery_pct": 100.0
     },
     {
       "threshold_pct": 3.0,
       "recovery_hours": 24,
-      "total_events": 15,
-      "evaluated_events": 5,
-      "full_retrace_count": 4,
-      "full_retrace_pct": 80.0,
+      "total_events": 18,
+      "evaluated_events": 12,
+      "full_retrace_count": 9,
+      "full_retrace_pct": 75.0,
       "median_recovery_pct": 100.0
     },
     {
       "threshold_pct": 5.0,
       "recovery_hours": 6,
-      "total_events": 1,
-      "evaluated_events": 1,
-      "full_retrace_count": 0,
-      "full_retrace_pct": 0.0,
-      "median_recovery_pct": 48.8
+      "total_events": 2,
+      "evaluated_events": 2,
+      "full_retrace_count": 1,
+      "full_retrace_pct": 50.0,
+      "median_recovery_pct": 74.4
     },
     {
       "threshold_pct": 5.0,
       "recovery_hours": 12,
-      "total_events": 1,
+      "total_events": 2,
       "evaluated_events": 1,
       "full_retrace_count": 0,
       "full_retrace_pct": 0.0,
@@ -50,11 +50,11 @@
     {
       "threshold_pct": 5.0,
       "recovery_hours": 24,
-      "total_events": 1,
-      "evaluated_events": 0,
+      "total_events": 2,
+      "evaluated_events": 1,
       "full_retrace_count": 0,
-      "full_retrace_pct": null,
-      "median_recovery_pct": null
+      "full_retrace_pct": 0.0,
+      "median_recovery_pct": 76.4
     },
     {
       "threshold_pct": 8.0,
@@ -89,6 +89,11 @@
       "count": 1,
       "evaluated_6h": 1,
       "median_recovery_6h_pct": 48.8
+    },
+    "SPOT-LED SELLING": {
+      "count": 1,
+      "evaluated_6h": 1,
+      "median_recovery_6h_pct": 100.0
     }
   }
 }
