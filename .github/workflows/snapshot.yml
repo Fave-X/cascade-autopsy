@@ -28,7 +28,7 @@ jobs:
       - name: Capture snapshot
         env:
           CMC_API_KEY: ${{ secrets.CMC_API_KEY }}
-        run: python snapshot.py --top 10
+        run: python snapshot.py --top 20
 
       - name: Rebuild static site data
         run: python build_site_data.py

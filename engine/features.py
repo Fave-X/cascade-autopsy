@@ -1,4 +1,4 @@
-"""Feature extraction aligning dump events with nearest CMC derivatives snapshots."""
+"""Feature extraction with strict temporal alignment (no look-ahead contamination)."""
 
 from __future__ import annotations
 
@@ -7,47 +7,50 @@ from .detector import parse_iso
 from .models import DumpEvent, EventFeatures, SnapshotRecord
 
 
-def _pick_snapshot(
+def _pick_aligned_snapshot(
     event: DumpEvent,
     snapshots: list[SnapshotRecord],
-    max_staleness_hours: float,
-) -> tuple[SnapshotRecord | None, float | None, SnapshotRecord | None]:
-    """Select the best snapshot covering the trough (preferring post-trough within 24h) and optional pre-event snapshot."""
+    max_aligned_lag_hours: float,
+) -> tuple[SnapshotRecord | None, float | None, SnapshotRecord | None, float | None]:
+    """Select the earliest post-trough snapshot within max_aligned_lag_hours.
+
+    Returns (aligned_snap, lag_hours, pre_snap, nearest_unaligned_lag_hours).
+    Snapshots captured > max_aligned_lag_hours after trough are rejected to prevent
+    24h rolling-window look-ahead bias from subsequent crashes.
+    """
     t_trough = parse_iso(event.t_trough).timestamp()
     t_start = parse_iso(event.t_start).timestamp()
 
-    post_candidates: list[tuple[float, SnapshotRecord]] = []
-    any_candidates: list[tuple[float, SnapshotRecord]] = []
+    aligned: list[tuple[float, SnapshotRecord]] = []
+    late_post: list[float] = []
     pre_candidates: list[tuple[float, SnapshotRecord]] = []
 
     for snap in snapshots:
         ts = parse_iso(snap.captured_at).timestamp()
         lag_h = (ts - t_trough) / 3600.0
-        if abs(lag_h) <= max_staleness_hours:
-            any_candidates.append((abs(lag_h), snap))
-            if lag_h >= -0.25:
-                post_candidates.append((lag_h, snap))
+        if 0.0 <= lag_h <= max_aligned_lag_hours:
+            aligned.append((lag_h, snap))
+        elif lag_h > max_aligned_lag_hours:
+            late_post.append(lag_h)
         if ts <= t_start:
-            pre_candidates.append(((t_start - ts) / 3600.0, snap))
+            pre_gap = (t_start - ts) / 3600.0
+            if pre_gap <= 6.0:
+                pre_candidates.append((pre_gap, snap))
 
     chosen: SnapshotRecord | None = None
     lag_hours: float | None = None
-    if post_candidates:
-        post_candidates.sort(key=lambda x: x[0])
-        chosen = post_candidates[0][1]
-        lag_hours = (parse_iso(chosen.captured_at).timestamp() - t_trough) / 3600.0
-    elif any_candidates:
-        any_candidates.sort(key=lambda x: x[0])
-        chosen = any_candidates[0][1]
+    if aligned:
+        aligned.sort(key=lambda x: x[0])
+        chosen = aligned[0][1]
         lag_hours = (parse_iso(chosen.captured_at).timestamp() - t_trough) / 3600.0
 
     pre_snap: SnapshotRecord | None = None
     if pre_candidates:
         pre_candidates.sort(key=lambda x: x[0])
-        if pre_candidates[0][0] <= max_staleness_hours:
-            pre_snap = pre_candidates[0][1]
+        pre_snap = pre_candidates[0][1]
 
-    return chosen, lag_hours, pre_snap
+    nearest_late = min(late_post) if late_post else None
+    return chosen, lag_hours, pre_snap, nearest_late
 
 
 def extract_features(
@@ -55,20 +58,28 @@ def extract_features(
     snapshots: list[SnapshotRecord],
     config: AdjudicationConfig,
 ) -> EventFeatures:
-    """Join a DumpEvent with liquidations, OI, funding, and basis from bracketing snapshots."""
+    """Join a DumpEvent with strictly time-aligned liquidations, OI, funding, and basis."""
     missing: list[str] = []
     receipt_ids: list[str] = []
 
-    snap, lag_hours, pre_snap = _pick_snapshot(
+    snap, lag_hours, pre_snap, nearest_late = _pick_aligned_snapshot(
         event, snapshots, config.max_snapshot_staleness_hours
     )
     if snap is None:
-        missing.append(
-            f"No snapshot within {config.max_snapshot_staleness_hours:.0f}h of trough {event.t_trough}"
-        )
+        if nearest_late is not None and nearest_late <= 24.0:
+            conf = "LOOKAHEAD_BLOCKED"
+            missing.append(
+                f"Look-ahead guard: earliest snapshot was +{nearest_late:.1f}h after trough "
+                f"(exceeds {config.max_snapshot_staleness_hours:.2g}h alignment cap; 24h window would include later moves)"
+            )
+        else:
+            conf = "UNATTRIBUTED"
+            missing.append(
+                f"Historical price-only window: no live derivatives snapshot near {event.t_trough[:10]}"
+            )
         return EventFeatures(
             snapshot_captured_at=None,
-            snapshot_lag_hours=None,
+            snapshot_lag_hours=round(nearest_late, 2) if nearest_late is not None else None,
             liq_window_used=None,
             long_liq_usd=None,
             short_liq_usd=None,
@@ -79,10 +90,13 @@ def extract_features(
             oi_change_pct=None,
             funding_rate=None,
             index_basis=None,
-            wick_ratio=event.wick_ratio,
+            wick_ratio=round(event.wick_ratio, 4) if event.wick_ratio is not None else None,
             recovery_1h=event.recovery_by_window.get(1),
             receipt_ids=receipt_ids,
             missing_reasons=missing,
+            attribution_confidence=conf,
+            liq_share_3x_surge=None,
+            oi_corroboration="NO_PRE_SNAPSHOT",
         )
 
     liq = snap.liquidations.get(event.symbol)
@@ -93,34 +107,37 @@ def extract_features(
     total_liq: float | None = None
     long_share: float | None = None
     liq_share_of_vol: float | None = None
+    liq_share_3x: float | None = None
     liq_window: str | None = None
+    conf = "UNATTRIBUTED"
 
     if liq is None:
         missing.append(f"CMC liquidations feed returned no row for {event.symbol}")
     else:
         receipt_ids.append(liq.receipt_id)
-        # Pick tightest liquidation window (1h / 4h / 24h) covering the trough
         lag_abs = max(0.0, lag_hours or 0.0)
         if lag_abs <= 1.25 and event.window_hours <= 1:
             liq_window = "1h"
+            conf = "ALIGNED_1H"
             long_liq, short_liq, total_liq, win_h = liq.long_1h, liq.short_1h, liq.total_1h, 1.0
-        elif lag_abs <= 4.25:
-            liq_window = "4h"
-            long_liq, short_liq, total_liq, win_h = liq.long_4h, liq.short_4h, liq.total_4h, 4.0
         else:
-            liq_window = "24h"
-            long_liq, short_liq, total_liq, win_h = liq.long_24h, liq.short_24h, liq.total_24h, 24.0
+            liq_window = "4h"
+            conf = "ALIGNED_4H"
+            long_liq, short_liq, total_liq, win_h = liq.long_4h, liq.short_4h, liq.total_4h, 4.0
 
         if total_liq > 0:
             long_share = long_liq / total_liq
         if event.volume_24h_at_trough > 0:
             window_vol = (event.volume_24h_at_trough / 24.0) * win_h
-            liq_share_of_vol = long_liq / window_vol if window_vol > 0 else None
+            if window_vol > 0:
+                liq_share_of_vol = long_liq / window_vol
+                liq_share_3x = liq_share_of_vol / config.surge_multiplier_stress
 
     total_oi: float | None = None
     oi_change_pct: float | None = None
     funding_rate: float | None = None
     index_basis: float | None = None
+    oi_corr = "NO_PRE_SNAPSHOT"
 
     if deriv is not None:
         receipt_ids.append(deriv.receipt_id)
@@ -131,6 +148,12 @@ def extract_features(
             pre_oi = pre_snap.derivs[event.symbol].total_open_interest
             if pre_oi > 0:
                 oi_change_pct = (total_oi - pre_oi) / pre_oi * 100.0
+                if oi_change_pct <= config.oi_drop_confirm_pct:
+                    oi_corr = "CONFIRMED_DELEVERAGING"
+                elif oi_change_pct >= 0.5:
+                    oi_corr = "OI_EXPANDED"
+                else:
+                    oi_corr = "FLAT_OI"
     else:
         missing.append(f"No derivatives market-pair data for {event.symbol}")
 
@@ -151,4 +174,7 @@ def extract_features(
         recovery_1h=event.recovery_by_window.get(1),
         receipt_ids=list(dict.fromkeys(receipt_ids)),
         missing_reasons=missing,
+        attribution_confidence=conf,
+        liq_share_3x_surge=round(liq_share_3x, 4) if liq_share_3x is not None else None,
+        oi_corroboration=oi_corr,
     )

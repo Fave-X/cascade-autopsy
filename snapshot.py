@@ -57,6 +57,7 @@ def main() -> None:
     snap["calls"]["global_metrics"] = get(key, "/v1/global-metrics/quotes/latest", {})
     snap["calls"]["liquidations_crypto"] = get(key, "/v5/derivatives/liquidations/cryptocurrency/list/latest", {})
     snap["calls"]["liquidations_exchange"] = get(key, "/v5/derivatives/liquidations/exchange/list/latest", {})
+    snap["calls"]["derivs_exchanges"] = get(key, "/v5/exchange/derivatives/list", {})
 
     for a in assets:
         cid = str(a["id"])

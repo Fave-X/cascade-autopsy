@@ -103,41 +103,43 @@ flowchart LR
 **Features per event**
 | Feature | Source | Meaning |
 |---|---|---|
-| `long_liq_1h`, `long_liq_4h` | liquidations | forced long selling, USD |
-| `liq_share` | long liq ÷ hourly traded volume | how much of the selling was forced |
-| `long_short_ratio` | long ÷ short liq | which side got flushed |
-| `oi_change` | ΔOI between snapshots around the event | leverage removed from the system |
-| `funding_before` / `funding_after` | derivatives pairs | crowding before, reset after |
-| `basis_change` | index basis | perp vs spot dislocation |
-| `wick_ratio` | (close − low) ÷ (open − low) | how much of the drop reversed inside the candle |
-| `recovery_Nh` | candles after trough | share of the drop retraced within N hours |
+| `long_liq_usd` (`1h`/`4h`/`24h`) | liquidations | forced long selling, USD (strictly time-aligned `0 <= lag <= 4.25h`) |
+| `liq_share_of_vol` | long liq ÷ normalized window volume | how much of average volume was forced |
+| `liq_share_3x_surge` | `liq_share_of_vol ÷ 3.0` | conservative 3x crash-volume surge lower bound (`SURGE-ROBUST` vs `VOLUME-SENSITIVE`) |
+| `long_share` | long liq ÷ total liq | directional dominance (`>= 0.65`) |
+| `oi_change_pct` / `oi_corroboration` | ΔOI between pre/post snapshots | secondary context (`CONFIRMED_DELEVERAGING` if `<= -0.5%`, `OI_EXPANDED`, `FLAT_OI`, or `NO_PRE_SNAPSHOT`) |
+| `funding_rate` / `basis_pct` | derivatives pairs | OI-weighted funding & perp vs spot basis |
+| `wick_ratio` | `(close − low) ÷ (high − low)` | bounded intrabar lower-wick snapback (`[0, 1]`) |
+| `recovery_Nh` | candles after trough (`6, 12, 24, 48h`) | share of the drop retraced within N hours |
 
-**Adjudicator (deterministic decision rules, not scores)**
+**Adjudicator (deterministic decision rules, not scores — synced with `engine/adjudicator.py` & `engine/config.py`)**
 ```
-if required inputs missing or stale            -> INCOMPLETE
-elif liq_share >= T1 and oi_change <= -T2       -> LEVERAGE FLUSH
-elif wick_ratio >= T3 and recovery_1h >= T4     -> THIN-BOOK WICK
-else                                            -> SPOT-LED SELLING
+if missing inputs or snapshot lag > 4.25h      -> INCOMPLETE (LOOKAHEAD_BLOCKED / UNATTRIBUTED)
+elif long_share >= 0.65 and liq_share_of_vol >= 0.015
+                                               -> LEVERAGE FLUSH  (+ oi_corroboration & 3x surge note)
+elif wick_ratio >= 0.60 and (recovery_1h is None or recovery_1h >= 0.50)
+                                               -> THIN-BOOK WICK
+else                                           -> SPOT-LED SELLING
 ```
-- The thresholds are listed in one config file, shown in the UI, and covered by a sensitivity table.
-- Output: verdict + the 2–3 evidence rows that decided it + the receipts behind them.
+- The thresholds are listed in `engine/config.py`, surfaced in `/method`, and adjustable live in the sensitivity lab.
+- Output: verdict + alignment confidence (`ALIGNED_1H`, `ALIGNED_4H`, `ALIGNED_24H`, `LOOKAHEAD_BLOCKED`) + `oi_corroboration` + `surge_bound_note` + evidence rows + SHA-256 receipts.
 
-**Base-rate study**
-- Replays detector + recovery over all available history.
-- Headline: *"X% of ≥5% hourly dumps on the top 20 retraced fully within Y hours (n = …)."*
-- Split by verdict where live attribution exists: *"LEVERAGE FLUSH events retraced Z% faster than SPOT-LED."* This is the novel finding.
-- Shows sensitivity across X ∈ {3, 5, 8}% and N ∈ {6, 12, 24}h.
+**Base-rate study (`engine/base_rate.py`)**
+- Replays detector + recovery over all Startup historical hourly OHLCV + snapshot candles (`75,888` candles across `110` assets, `266` detected dumps).
+- Headline finding: *"47.9% of >=5% hourly dumps fully retraced within 24h (median 97.5% recovered, n=238 across 110 assets)."*
+- Candle-structure split: *"Rebound-wick dumps (`>=35%` lower wick, n=42) fully retraced `81.0%` within 24h vs `40.8%` for sustained-body dumps (n=196)."*
+- Exports sensitivity across `X ∈ {3, 5, 8}%` and `N ∈ {6, 12, 24, 48}h`, plus `points_3d` and `dip_profiles` for the Dip-Buyer Stress Check simulator.
 
 ### 3.4 Output builder (`build_site_data.py`)
-Writes `site/public/data/events.json`, `base_rate.json`, `receipts.json`, `meta.json`. The site is static, so the demo keeps working after 9 Dec with no API key.
+Writes `site/public/data/events.json`, `base_rate.json`, `venues.json` (including cross-checked exchange anomalies such as Bitfinex `FEED ANOMALY`), `receipts.json`, `meta.json`. The site is static, so the demo keeps working after 9 Dec with no API key.
 
-### 3.5 Frontend (`site/`, React + Vite + Chart.js)
+### 3.5 Frontend (`site/`, React + Vite + Chart.js + Interactive 3D Canvas)
 | Route | Content |
 |---|---|
-| `/` | Headline base-rate number, latest verdicts feed |
-| `/event/:id` | Price candles + long/short liquidation bars + funding line; verdict card; evidence rows; receipt drawer |
+| `/` | 3D Archival Quant Dossier: Headline base-rate finding, structure split, `Cascade3DStage`, `DipStressSimulator`, latest verdicts feed, venue liquidation panel |
+| `/event/:id` | Price candles + long/short liquidation bars + funding line; verdict card with alignment confidence & 3x surge bound; evidence rows; 3D-flipping audit voucher & receipt drawer |
 | `/judge` | Zero-auth, 60-second tour: one flagship event end-to-end, plus the curl repro |
-| `/method` | Rules, thresholds, sensitivity table, limitations |
+| `/method` | Rules, thresholds, interactive sensitivity lab, base-rate grid, limitations |
 | `/feedback` | API findings with curl repros (also `FEEDBACK.md`) |
 
 The site never calls CMC directly, so no key is ever in the browser.

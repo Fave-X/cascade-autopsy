@@ -28,6 +28,7 @@ class LoadedDataset:
     receipts: dict[str, Receipt]
     candle_receipt_by_symbol: dict[str, str]
     total_credits: int
+    history_candle_count: int = 0
 
 
 def parse_v5_candles(raw_rows: list[list[Any]]) -> list[Candle]:
@@ -54,7 +55,9 @@ def parse_v5_candles(raw_rows: list[list[Any]]) -> list[Candle]:
     return candles
 
 
-def _parse_liquidations(call_obj: dict[str, Any], captured_at: str, receipt_id: str) -> dict[str, AssetLiquidation]:
+def _parse_liquidations(
+    call_obj: dict[str, Any], captured_at: str, receipt_id: str
+) -> dict[str, AssetLiquidation]:
     out: dict[str, AssetLiquidation] = {}
     items = ((call_obj.get("response") or {}).get("data") or {}).get("cryptocurrencies") or []
     for item in items:
@@ -152,8 +155,29 @@ def _parse_derivs_pairs(
     )
 
 
+def _extract_derivs_exchange_oi(response_obj: dict[str, Any] | None) -> dict[str, float]:
+    exchanges = ((response_obj or {}).get("data") or {}).get("exchanges") or []
+    oi_map: dict[str, float] = {}
+    for ex in exchanges:
+        q = (ex.get("quotes") or [{}])[0]
+        oi = q.get("open_interest_usd") or q.get("open_interest")
+        if oi is None:
+            continue
+        oi_val = float(oi)
+        slug = str(ex.get("exchange_slug") or "").strip().lower()
+        name = str(ex.get("exchange_name") or "").strip().lower()
+        if slug:
+            oi_map[slug] = oi_val
+        if name:
+            oi_map[name] = oi_val
+    return oi_map
+
+
 def _parse_exchange_liquidations(
-    call_obj: dict[str, Any], captured_at: str, receipt_id: str
+    call_obj: dict[str, Any],
+    captured_at: str,
+    receipt_id: str,
+    derivs_oi_map: dict[str, float],
 ) -> list[ExchangeLiquidation]:
     items = ((call_obj.get("response") or {}).get("data") or {}).get("exchanges") or []
     out: list[ExchangeLiquidation] = []
@@ -162,11 +186,36 @@ def _parse_exchange_liquidations(
         if not quotes:
             continue
         q = quotes[0]
+        name = str(item.get("name") or "Unknown")
+        slug = str(item.get("slug") or "")
+        tot_24h = float(q.get("total_liquidations_24h") or 0.0)
+        long_24h = float(q.get("long_liquidations_24h") or 0.0)
+        short_24h = float(q.get("short_liquidations_24h") or 0.0)
+
+        rep_oi = None
+        if derivs_oi_map:
+            rep_oi = derivs_oi_map.get(slug.lower())
+            if rep_oi is None:
+                rep_oi = derivs_oi_map.get(name.lower())
+
+        anomaly = None
+        if derivs_oi_map and tot_24h >= 50_000_000.0:
+            if rep_oi is None:
+                anomaly = (
+                    f"FEED ANOMALY: Reports ${tot_24h / 1e6:,.0f}M 24h liquidations "
+                    "while absent from CMC top-100 derivatives exchanges by OI"
+                )
+            elif rep_oi > 0 and (tot_24h / rep_oi) > 0.50:
+                anomaly = (
+                    f"FEED ANOMALY: 24h liquidations ({tot_24h / rep_oi * 100:.0f}%) "
+                    "exceed 50% of venue reported OI"
+                )
+
         out.append(
             ExchangeLiquidation(
                 exchange_id=int(item.get("exchange_id") or 0),
-                name=str(item.get("name") or "Unknown"),
-                slug=str(item.get("slug") or ""),
+                name=name,
+                slug=slug,
                 captured_at=captured_at,
                 total_1h=float(q.get("total_liquidations_1h") or 0.0),
                 long_1h=float(q.get("long_liquidations_1h") or 0.0),
@@ -174,17 +223,38 @@ def _parse_exchange_liquidations(
                 total_4h=float(q.get("total_liquidations_4h") or 0.0),
                 long_4h=float(q.get("long_liquidations_4h") or 0.0),
                 short_4h=float(q.get("short_liquidations_4h") or 0.0),
-                total_24h=float(q.get("total_liquidations_24h") or 0.0),
-                long_24h=float(q.get("long_liquidations_24h") or 0.0),
-                short_24h=float(q.get("short_liquidations_24h") or 0.0),
+                total_24h=tot_24h,
+                long_24h=long_24h,
+                short_24h=short_24h,
                 receipt_id=receipt_id,
+                reported_oi_usd=round(rep_oi, 2) if rep_oi is not None else None,
+                anomaly_flag=anomaly,
             )
         )
     out.sort(key=lambda e: e.total_24h, reverse=True)
     return out
 
 
-def load_snapshot_file(path: Path, root: Path | None = None) -> SnapshotRecord:
+def _load_fallback_probe_oi(root: Path | None) -> dict[str, float]:
+    if not root:
+        return {}
+    probe_dir = root / "evidence" / "probe"
+    if not probe_dir.exists():
+        return {}
+    for p in sorted(probe_dir.glob("*/derivs_exchanges.json"), reverse=True):
+        try:
+            raw = json.loads(p.read_text(encoding="utf-8"))
+            oi_map = _extract_derivs_exchange_oi(raw.get("response"))
+            if oi_map:
+                return oi_map
+        except Exception:
+            continue
+    return {}
+
+
+def load_snapshot_file(
+    path: Path, root: Path | None = None, fallback_oi: dict[str, float] | None = None
+) -> SnapshotRecord:
     raw = json.loads(path.read_text(encoding="utf-8"))
     captured_at = str(raw["captured_at"])
     rel = str(path.relative_to(root)) if root and path.is_relative_to(root) else path.name
@@ -207,6 +277,12 @@ def load_snapshot_file(path: Path, root: Path | None = None) -> SnapshotRecord:
             source_file=rel.replace("\\", "/"),
         )
 
+    derivs_oi_map = (
+        _extract_derivs_exchange_oi(calls["derivs_exchanges"].get("response"))
+        if "derivs_exchanges" in calls and isinstance(calls["derivs_exchanges"], dict)
+        else {}
+    ) or dict(fallback_oi or {})
+
     liq_rid = f"{stamp}:liquidations_crypto"
     liquidations = (
         _parse_liquidations(calls["liquidations_crypto"], captured_at, liq_rid)
@@ -215,7 +291,9 @@ def load_snapshot_file(path: Path, root: Path | None = None) -> SnapshotRecord:
     )
     ex_rid = f"{stamp}:liquidations_exchange"
     exchange_liquidations = (
-        _parse_exchange_liquidations(calls["liquidations_exchange"], captured_at, ex_rid)
+        _parse_exchange_liquidations(
+            calls["liquidations_exchange"], captured_at, ex_rid, derivs_oi_map
+        )
         if ex_rid in receipts
         else []
     )
@@ -249,16 +327,18 @@ def load_snapshot_file(path: Path, root: Path | None = None) -> SnapshotRecord:
         candles_by_symbol=candles_by_symbol,
         receipts=receipts,
         exchange_liquidations=exchange_liquidations,
+        derivs_exchange_oi=derivs_oi_map,
     )
 
 
 def load_dataset(data_dir: Path, root: Path | None = None) -> LoadedDataset:
-    """Load all snapshots (and optional history/) into merged OHLCV + snapshot list."""
+    """Load all snapshots and Startup historical OHLCV files into merged domain series."""
+    fallback_oi = _load_fallback_probe_oi(root)
     snap_dir = data_dir / "snapshots"
     snapshots: list[SnapshotRecord] = []
     if snap_dir.exists():
         for p in sorted(snap_dir.glob("*.json")):
-            snapshots.append(load_snapshot_file(p, root=root))
+            snapshots.append(load_snapshot_file(p, root=root, fallback_oi=fallback_oi))
     snapshots.sort(key=lambda s: s.captured_at)
 
     merged_candles: dict[str, dict[str, Candle]] = {}
@@ -266,6 +346,38 @@ def load_dataset(data_dir: Path, root: Path | None = None) -> LoadedDataset:
     asset_ids: dict[str, int] = {}
     all_receipts: dict[str, Receipt] = {}
     total_credits = 0
+    history_candle_count = 0
+
+    # Load 30-day Startup backfill history first (live snapshots overwrite latest overlap)
+    hist_dir = data_dir / "history"
+    if hist_dir.exists():
+        for p in sorted(hist_dir.glob("*.json")):
+            raw = json.loads(p.read_text(encoding="utf-8"))
+            sym = str(raw.get("symbol") or p.stem).upper()
+            if raw.get("crypto_id"):
+                asset_ids[sym] = int(raw["crypto_id"])
+            rows = raw.get("candles") or (raw.get("response") or {}).get("data") or []
+            parsed = parse_v5_candles(rows)
+            history_candle_count += len(parsed)
+            bucket = merged_candles.setdefault(sym, {})
+            for c in parsed:
+                bucket[c.t_open] = c
+
+            req_meta = raw.get("request") or {}
+            cr = int(raw.get("credit_count") or 0)
+            total_credits += cr
+            rel = str(p.relative_to(root)) if root and p.is_relative_to(root) else p.name
+            rid = f"history:{sym}"
+            all_receipts[rid] = make_receipt(
+                receipt_id=rid,
+                endpoint=str(req_meta.get("endpoint") or "/v5/cryptocurrency/ohlcv/historical"),
+                params=dict(req_meta.get("params") or {"id": str(raw.get("crypto_id", "")), "interval": "1h"}),
+                captured_at=str(raw.get("fetched_at") or ""),
+                credit_count=cr,
+                raw_response={"symbol": sym, "candle_count": len(rows), "first": rows[0] if rows else None, "last": rows[-1] if rows else None},
+                source_file=rel.replace("\\", "/"),
+            )
+            candle_receipt[sym] = rid
 
     for snap in snapshots:
         total_credits += snap.credits_used
@@ -281,19 +393,7 @@ def load_dataset(data_dir: Path, root: Path | None = None) -> LoadedDataset:
             bucket = merged_candles.setdefault(sym, {})
             for c in clist:
                 bucket[c.t_open] = c
-            candle_receipt[sym] = f"{stamp}:ohlcv_1h_{sym}"
-
-    hist_dir = data_dir / "history"
-    if hist_dir.exists():
-        for p in sorted(hist_dir.glob("*.json")):
-            raw = json.loads(p.read_text(encoding="utf-8"))
-            sym = str(raw.get("symbol") or p.stem).upper()
-            if raw.get("crypto_id"):
-                asset_ids[sym] = int(raw["crypto_id"])
-            rows = raw.get("candles") or (raw.get("response") or {}).get("data") or []
-            bucket = merged_candles.setdefault(sym, {})
-            for c in parse_v5_candles(rows):
-                bucket.setdefault(c.t_open, c)
+            candle_receipt.setdefault(sym, f"{stamp}:ohlcv_1h_{sym}")
 
     final_candles = {
         sym: sorted(by_time.values(), key=lambda c: c.t_open)
@@ -306,4 +406,5 @@ def load_dataset(data_dir: Path, root: Path | None = None) -> LoadedDataset:
         receipts=all_receipts,
         candle_receipt_by_symbol=candle_receipt,
         total_credits=total_credits,
+        history_candle_count=history_candle_count,
     )

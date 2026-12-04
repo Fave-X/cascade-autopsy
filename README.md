@@ -13,15 +13,21 @@ Built for **Build with CMC: API Hackathon, Round 2** · Track: **Markets & Tradi
 
 ---
 
-## Live Dec 3 Finding (Captured On-Chain / API Window)
+## Empirical Base-Rate Study + Live Snapshot Findings
 
-During the Dec 3, 2026 selloff, **Cascade Autopsy** adjudicated **12 crash events across 10 top assets** from live CoinMarketCap snapshots (`data/snapshots/`):
+Using **CoinMarketCap Startup-tier historical hourly OHLCV** (`110` top non-stablecoin assets, `75,888` total hourly candles across `30` days) merged with **5 live derivatives & liquidation snapshots** (`data/snapshots/`), **Cascade Autopsy** evaluates **`266` hourly dump events** (`54` temporally aligned within `<= 4.25h` post-trough):
 
-* **`BTC -6.75%` (`2026-12-03T09:54Z`):** Classified **`LEVERAGE FLUSH`** — **`$2.46B`** 24h long liquidations (`93.8%` of total liquidations, `4.52%` of volume).
-* **`BTC -3.18%` (`2026-12-03T12:55Z`):** Classified **`LEVERAGE FLUSH`** — **`$936.03M`** 4h long liquidations (`91.4%` of 4h liquidations, `6.99%` of 4h volume).
-* **`BNB -3.80%` (`2026-12-03T09:58Z`):** Classified **`SPOT-LED SELLING`** — 24h long liquidations were only `0.62%` of volume with no snapback wick.
+* **Headline Finding (n = 238 evaluated `>= 5%` hourly dumps across 110 assets):** **`47.9%` fully retraced within 24h** (median **`97.5%`** recovered).
+* **Candle-Structure Split:** Rebound-wick dumps (`lower_wick >= 35%`, `n = 42`) fully retraced **`81.0%`** within 24h (median **`100.0%`**) — nearly **2x** sustained-body selloffs (`lower_wick < 35%`, `n = 196`), which fully retraced **`40.8%`** (median **`84.0%`**).
+* **Strict Anti-Look-Ahead Live Attribution (`0.0h <= lag <= 4.25h`):**
+  * **`STABLE -34.83%` (`2026-12-04T07:59Z`, `ALIGNED_1H`, `+0.75h` lag):** **`LEVERAGE FLUSH`** (`99.7%` long liquidations, `2.47%` avg-volume share).
+  * **`ALGO -10.02%` (`2026-12-03T13:57Z`, `ALIGNED_1H`, `+0.84h` lag):** **`LEVERAGE FLUSH`** (`$224.6K` long liquidations, `83.0%` longs, `1.85%` avg-volume share).
+  * **`STRK -23.21%` (`2026-12-03T17:18Z`, `ALIGNED_4H`, `+3.05h` lag):** **`THIN-BOOK WICK`** (`97%` intrabar wick rebound).
+  * **`STRK -10.97%` (`2026-12-03T18:59Z`, `ALIGNED_4H`, `+1.37h` lag):** **`SPOT-LED SELLING`**.
+  * **`BTC -6.75%` (`2026-12-03T09:54Z`):** Explicitly gated to **`INCOMPLETE` (`LOOKAHEAD_BLOCKED`)** because the first snapshot landed at `14:47Z` (`+4.88h > 4.25h` limit) — preventing look-ahead contamination from later crashes.
+* **Venue Cross-Check Anomaly:** Cross-checking `/v5/derivatives/liquidations/exchange/list/latest` against `/v5/exchange/derivatives/list` automatically flagged **`Bitfinex`** (`$496.03M` 24h liquidations = `106%` of `$470.13M` reported OI -> `FEED ANOMALY`).
 
-Every figure in the UI opens a **Receipt Drawer** containing the exact endpoint, query parameters, credit cost, SHA-256 response digest, committed snapshot path, and copyable `curl` command (`$CMC_API_KEY`).
+The static **3D Archival Quant Dossier** UI includes an interactive **3D Price/Wick/Recovery Terrain (`Cascade3DStage`)**, a live **Dip-Buyer Stress Check** simulator (`DipStressSimulator`), and a **Receipt Drawer** on every figure showing the exact endpoint, query parameters, credit cost, SHA-256 response digest, committed snapshot path, and copyable `curl` command (`$CMC_API_KEY`).
 
 ---
 

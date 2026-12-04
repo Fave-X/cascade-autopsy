@@ -13,13 +13,15 @@ export default function JudgePage({ events, baseRate, meta, onOpenReceipt }) {
   const [copied, setCopied] = useState(false)
 
   const flagship =
-    events.find((e) => e.symbol === 'BTC' && e.drawdown_pct >= 5) ||
+    events.find((e) => e.symbol === 'BTC' && e.verdict.verdict === 'LEVERAGE FLUSH') ||
     events.find((e) => e.verdict.verdict === 'LEVERAGE FLUSH') ||
     events[0]
 
   const contrast =
     events.find((e) => e.verdict.verdict === 'SPOT-LED SELLING') ||
     events.find((e) => e.event_id !== flagship?.event_id)
+
+  const guardedExample = events.find((e) => e.verdict.confidence === 'LOOKAHEAD_BLOCKED')
 
   function copyVerify() {
     navigator.clipboard.writeText(LOCAL_VERIFY_CMD)
@@ -32,32 +34,38 @@ export default function JudgePage({ events, baseRate, meta, onOpenReceipt }) {
       <section className="hero-banner">
         <div className="hero-top">
           <div>
-            <p className="eyebrow">ZERO-AUTH JUDGE ROUTE · 60-SECOND VERIFICATION</p>
-            <h1>Live BTC Leverage Flush vs. Spot-Led Selling</h1>
+            <p className="eyebrow">ZERO-AUTH JUDGE DOSSIER · 60-SECOND TOUR</p>
+            <h1>
+              Empirical Base Rate + <em className="serif-em">Aligned</em> Crash Proof
+            </h1>
             <p className="muted">
-              No login, no API key needed. Backed by {meta?.snapshot_count || 0} committed CMC JSON snapshots
-              and verified by deterministic Python unit tests.
+              No login or API key needed. Auditing {(meta?.total_hourly_candles || 0).toLocaleString()} CMC v5 hourly
+              candles across {meta?.assets_tracked?.length || 0} assets plus {meta?.snapshot_count || 0} live
+              derivatives snapshots.
             </p>
           </div>
-          <a href="#/method" className="btn">See Rules &amp; Limitations</a>
+          <a href="#/method" className="btn">Rules &amp; Sensitivity Lab</a>
         </div>
 
         <div className="headline-callout">
-          <span className="callout-label">MEASURED HEADLINE</span>
+          <span className="callout-label">HEADLINE EMPIRICAL BASE RATE</span>
           <p className="callout-text">{baseRate?.headline}</p>
         </div>
       </section>
 
       {flagship && (
-        <SpotlightCard>
+        <SpotlightCard tiltMax={2.2}>
           <div className="panel-header">
             <div>
               <div className="verdict-title-row">
                 <Zap size={18} className="text-flush" />
-                <h2 className="mono">Flagship Case: {flagship.symbol} -{fmtPct(flagship.drawdown_pct)}</h2>
+                <h2 className="mono" style={{ margin: 0 }}>
+                  Flagship Aligned Flush: {flagship.symbol} -{fmtPct(flagship.drawdown_pct)}
+                </h2>
                 <span className={`badge ${verdictMeta(flagship.verdict.verdict).cls}`}>
                   {flagship.verdict.verdict}
                 </span>
+                <span className="conf-tag">{flagship.verdict.confidence}</span>
               </div>
               <p className="lead">{flagship.verdict.headline}</p>
               <p className="muted small mono">
@@ -67,7 +75,7 @@ export default function JudgePage({ events, baseRate, meta, onOpenReceipt }) {
             </div>
             <div className="row-actions">
               <a href={`#/event/${encodeURIComponent(flagship.event_id)}`} className="btn btn-sm">
-                Full Event Autopsy
+                Full Dossier
               </a>
               {flagship.verdict.receipt_ids?.[0] && (
                 <button
@@ -76,7 +84,7 @@ export default function JudgePage({ events, baseRate, meta, onOpenReceipt }) {
                   onClick={() => onOpenReceipt(flagship.verdict.receipt_ids[0])}
                 >
                   <FileCheck2 size={14} />
-                  <span>Open CMC Receipt + curl</span>
+                  <span>Open 3D Receipt Voucher</span>
                 </button>
               )}
             </div>
@@ -86,8 +94,14 @@ export default function JudgePage({ events, baseRate, meta, onOpenReceipt }) {
             longShare={flagship.features.long_share}
             longUsd={fmtUsd(flagship.features.long_liq_usd)}
             shortUsd={fmtUsd(flagship.features.short_liq_usd)}
-            windowLabel={`${flagship.features.liq_window_used || '24h'} window`}
+            windowLabel={`${flagship.features.liq_window_used || '4h'} window · +${(flagship.features.snapshot_lag_hours || 0).toFixed(2)}h lag`}
           />
+
+          {flagship.verdict.surge_bound_note && (
+            <div className="surge-banner mono">
+              <strong>3x Crash-Volume Surge Check:</strong> {flagship.verdict.surge_bound_note}
+            </div>
+          )}
 
           <div style={{ marginTop: '1rem' }}>
             <EventChart event={flagship} />
@@ -106,14 +120,17 @@ export default function JudgePage({ events, baseRate, meta, onOpenReceipt }) {
       )}
 
       {contrast && (
-        <SpotlightCard>
+        <SpotlightCard tiltMax={2.0}>
           <div className="panel-header">
             <div>
               <div className="verdict-title-row">
-                <h2 className="mono">Contrast Case: {contrast.symbol} -{fmtPct(contrast.drawdown_pct)}</h2>
+                <h2 className="mono" style={{ margin: 0 }}>
+                  Contrast Case: {contrast.symbol} -{fmtPct(contrast.drawdown_pct)}
+                </h2>
                 <span className={`badge ${verdictMeta(contrast.verdict.verdict).cls}`}>
                   {contrast.verdict.verdict}
                 </span>
+                <span className="conf-tag">{contrast.verdict.confidence}</span>
               </div>
               <p className="muted">{contrast.verdict.headline}</p>
             </div>
@@ -124,11 +141,32 @@ export default function JudgePage({ events, baseRate, meta, onOpenReceipt }) {
         </SpotlightCard>
       )}
 
+      {guardedExample && (
+        <section className="panel">
+          <div className="panel-header" style={{ marginBottom: 0 }}>
+            <div>
+              <p className="eyebrow">TEMPORAL INTEGRITY PROOF · ZERO LOOK-AHEAD BIAS</p>
+              <h3>
+                Why {guardedExample.symbol} -{fmtPct(guardedExample.drawdown_pct)} ({guardedExample.t_trough.slice(0, 16)}Z) Is Held in INCOMPLETE
+              </h3>
+              <p className="muted small">
+                That crash occurred +{guardedExample.features.snapshot_lag_hours}h before our earliest live snapshot.
+                Applying a later 24h liquidation window would leak subsequent crashes into the numerator — so the
+                engine blocks attribution rather than fabricating certainty.
+              </p>
+            </div>
+            <a href={`#/event/${encodeURIComponent(guardedExample.event_id)}`} className="btn btn-sm">
+              Verify Guard
+            </a>
+          </div>
+        </section>
+      )}
+
       <section className="panel">
         <div className="panel-header">
           <div>
             <h2>1-Command Local Verification (Zero pip installs)</h2>
-            <p className="muted small">Python 3.10+ standard library only. Runs all 10 unit/integration tests and rebuilds site JSONs.</p>
+            <p className="muted small">Python 3.10+ standard library only. Runs all unit/integration tests and rebuilds site JSONs.</p>
           </div>
           <button type="button" className="btn btn-sm" onClick={copyVerify}>
             {copied ? <Check size={14} /> : <Copy size={14} />}

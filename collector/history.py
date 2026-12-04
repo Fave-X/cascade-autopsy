@@ -1,12 +1,12 @@
 """
 Startup-tier historical hourly OHLCV backfill for Cascade Autopsy.
 
-Probes /v1/key/info first; if the key is upgraded to Startup (>=400k monthly credits),
-backfills hourly OHLCV for top N non-stablecoin assets into data/history/<SYMBOL>.json
-so engine/loader.py and build_site_data.py automatically compute the multi-month
-historical retracement base rate.
+Startup tier unlocks 1 rolling month (~720 hourly candles) on
+/v5/cryptocurrency/ohlcv/historical (including intrabar t_high & t_low).
+Across the top 40 non-stablecoin assets (~28,800 asset-hours), this produces
+hundreds of real hourly dumps with SHA-256 receipts for the base-rate study.
 
-Usage:  python -m collector.history --top 20 --days 90
+Usage:  python -m collector.history --top 40 --days 30
 """
 
 from __future__ import annotations
@@ -15,11 +15,13 @@ import argparse
 import json
 import time
 from datetime import datetime, timedelta, timezone
-from pathlib import Path
 
 from probe import ROOT, call, load_key
 
-STABLE_SYMBOLS = {"USDT", "USDC", "DAI", "FDUSD", "USDE", "TUSD", "PYUSD", "USDS", "USD1"}
+STABLE_SYMBOLS = {
+    "USDT", "USDC", "DAI", "FDUSD", "USDE", "TUSD", "PYUSD", "USDS", "USD1",
+    "EURC", "FRAX", "CRVUSD", "GHO", "USDD", "RLUSD", "USDG", "U", "USD0", "USDF", "BFUSD",
+}
 
 
 def is_startup_tier(plan: dict) -> bool:
@@ -45,36 +47,16 @@ def _iso(dt: datetime) -> str:
     return dt.strftime("%Y-%m-%dT%H:%M:%SZ")
 
 
-def _extract_v2_rows(payload: dict) -> list[list]:
-    quotes = ((payload.get("data") or {}).get("quotes")) or []
-    rows = []
-    for q in quotes:
-        u = (q.get("quote") or {}).get("USD") or {}
-        if not u:
-            continue
-        rows.append(
-            [
-                u.get("open"),
-                u.get("high"),
-                u.get("low"),
-                u.get("close"),
-                u.get("volume", 0.0),
-                u.get("market_cap", 0.0),
-                q.get("time_open"),
-                q.get("time_open"),
-                q.get("time_open"),
-                q.get("time_close"),
-            ]
-        )
-    return rows
-
-
 def fetch_asset_history(
-    key: str, crypto_id: int, symbol: str, days: int, sleep_sec: float = 0.2
-) -> tuple[list[list], str | None]:
+    key: str, crypto_id: int, symbol: str, days: int, sleep_sec: float = 0.15
+) -> tuple[list[list], dict | None, int, str | None]:
+    # Leave a 2-hour buffer inside CMC Startup's 1-month rolling boundary
     now = datetime.now(timezone.utc)
-    windows = chunk_time_windows(now, days=days, chunk_days=30)
+    safe_days = min(days, 29) if days <= 30 else days
+    windows = chunk_time_windows(now, days=safe_days, chunk_days=29)
     by_t_open: dict[str, list] = {}
+    last_req: dict | None = None
+    credits = 0
 
     for t0, t1 in windows:
         params = {
@@ -83,8 +65,10 @@ def fetch_asset_history(
             "time_start": _iso(t0),
             "time_end": _iso(t1),
         }
+        last_req = {"endpoint": "/v5/cryptocurrency/ohlcv/historical", "params": params}
         code, payload, err, _ = call(key, "/v5/cryptocurrency/ohlcv/historical", params)
         st = (payload or {}).get("status", {}) if isinstance(payload, dict) else {}
+        credits += int(st.get("credit_count") or 0)
         if code == 200 and st.get("error_code") in (0, "0", None):
             for row in (payload or {}).get("data") or []:
                 if isinstance(row, list) and len(row) >= 7:
@@ -92,34 +76,18 @@ def fetch_asset_history(
             time.sleep(sleep_sec)
             continue
 
-        # Fallback to v2 historical endpoint if v5 rejects time_start
-        v2_params = {
-            "id": str(crypto_id),
-            "time_period": "hourly",
-            "interval": "1h",
-            "time_start": _iso(t0),
-            "time_end": _iso(t1),
-        }
-        code2, payload2, err2, _ = call(key, "/v2/cryptocurrency/ohlcv/historical", v2_params)
-        st2 = (payload2 or {}).get("status", {}) if isinstance(payload2, dict) else {}
-        if code2 == 200 and st2.get("error_code") in (0, "0", None):
-            for row in _extract_v2_rows(payload2 or {}):
-                by_t_open[str(row[6])] = row
-            time.sleep(sleep_sec)
-            continue
-
-        msg = st2.get("error_message") or st.get("error_message") or err2 or err or f"HTTP {code2}"
-        return list(by_t_open.values()), msg
+        msg = st.get("error_message") or err or f"HTTP {code}"
+        return list(by_t_open.values()), last_req, credits, msg
 
     rows = [by_t_open[k] for k in sorted(by_t_open.keys())]
-    return rows, None
+    return rows, last_req, credits, None
 
 
 def main() -> None:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--top", type=int, default=20)
-    ap.add_argument("--days", type=int, default=90)
-    ap.add_argument("--force", action="store_true", help="Attempt backfill even if key_info reports Basic tier")
+    ap.add_argument("--top", type=int, default=40)
+    ap.add_argument("--days", type=int, default=30)
+    ap.add_argument("--force", action="store_true")
     args = ap.parse_args()
 
     key = load_key()
@@ -130,48 +98,67 @@ def main() -> None:
     plan = (ki.get("data") or {}).get("plan") or {}
     if not is_startup_tier(plan) and not args.force:
         print(
-            f"Key is currently Basic ({plan.get('credit_limit_monthly')} credits/mo, "
-            f"{plan.get('rate_limit_minute')} rpm). Historical OHLCV requires Startup tier (450,000 credits/mo)."
+            f"Key is currently Basic ({plan.get('credit_limit_monthly')} credits/mo). "
+            "Historical OHLCV requires Startup tier (450,000 credits/mo)."
         )
-        print("Re-run once Startup is active (or pass --force to test): python -m collector.history")
         return
 
     code_l, listings, err_l, _ = call(
-        key, "/v1/cryptocurrency/listings/latest", {"limit": str(args.top + 10)}
+        key, "/v1/cryptocurrency/listings/latest", {"limit": str(args.top + 20)}
     )
     if code_l != 200 or not isinstance(listings, dict):
         raise SystemExit(f"Failed to fetch listings: HTTP {code_l} {err_l}")
 
     assets = [
-        a for a in (listings.get("data") or []) if str(a.get("symbol")).upper() not in STABLE_SYMBOLS
+        a
+        for a in (listings.get("data") or [])
+        if str(a.get("symbol")).upper() not in STABLE_SYMBOLS
     ][: args.top]
 
     out_dir = ROOT / "data" / "history"
     out_dir.mkdir(parents=True, exist_ok=True)
+    total_candles = 0
+    total_credits = 1
 
     for a in assets:
         sym = str(a["symbol"]).upper()
         cid = int(a["id"])
-        rows, ferr = fetch_asset_history(key, cid, sym, days=args.days)
+        dest = out_dir / f"{sym}.json"
+        if dest.exists() and not args.force:
+            existing = json.loads(dest.read_text(encoding="utf-8"))
+            total_candles += len(existing.get("candles") or [])
+            continue
+        rows, req_meta, cr, ferr = fetch_asset_history(key, cid, sym, days=args.days)
+        # Skip tight $1-pegged stablecoins automatically
+        if rows and all(0.97 <= float(r[3]) <= 1.03 for r in rows[:48]):
+            print(f"[SKIP] {sym:6} appears to be a $1 stablecoin; skipping")
+            continue
+        total_credits += cr
+        total_candles += len(rows)
         if ferr:
-            print(f"[WARN] {sym}: stopped early ({fer}); saved {len(rows)} candles")
+            print(f"[WARN] {sym:6} id={cid:<6} stopped ({ferr}); saved {len(rows)} candles")
         else:
-            print(f"[OK  ] {sym}: saved {len(rows)} hourly candles")
+            print(f"[OK  ] {sym:6} id={cid:<6} saved {len(rows)} hourly candles (credits={cr})")
         if rows:
-            (out_dir / f"{sym}.json").write_text(
+            dest.write_text(
                 json.dumps(
                     {
                         "symbol": sym,
                         "crypto_id": cid,
                         "fetched_at": datetime.now(timezone.utc).isoformat(),
                         "days": args.days,
+                        "credit_count": cr,
+                        "request": req_meta,
                         "candles": rows,
                     }
                 ),
                 encoding="utf-8",
             )
 
-    print("\nNext step: python build_site_data.py")
+    print(
+        f"\nBackfill complete: assets={len(assets)} total_candles={total_candles} "
+        f"total_credits={total_credits}"
+    )
 
 
 if __name__ == "__main__":

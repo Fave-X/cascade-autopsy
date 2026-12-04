@@ -49,3 +49,11 @@ Observed directly during Day-1 probing (`probe.py`, `probe_depth.py`) and live s
    ```bash
    curl -sS -H "X-CMC_PRO_API_KEY: $CMC_API_KEY" "https://pro-api.coinmarketcap.com/v5/real-world-assets/quotes/historical"
    ```
+
+5. **Venue Liquidation Outlier vs. Reported Open Interest (`Bitfinex = 106% of OI`)**
+   * **Observed:** `/v5/derivatives/liquidations/exchange/list/latest` consistently prints Bitfinex 24h liquidations above its reported venue open interest (`$496.03M` 24h liquidations at `99.99%` longs vs `$470.13M` OI in `/v5/exchange/derivatives/list` on Dec 4; `$1.28B` on Dec 3), while Binance/OKX/Bybit remain single-digit percentages of OI.
+   * **Suggestion:** Expose a venue liquidation normalization note or data-quality warning on `/v5/derivatives/liquidations/exchange/list/latest`. Meanwhile, Cascade Autopsy automatically flags any venue where `24h_liquidations > 50%` of reported OI as `FEED ANOMALY`.
+
+6. **Startup-Tier Historical OHLCV Depth Asymmetry Across `/v2` and `/v5`**
+   * **Observed:** After upgrading to Startup (`450,000` credits/mo, `600` rpm), `/v5/cryptocurrency/ohlcv/historical?interval=1h` and `/v2` (`time_period=hourly`) both cap cleanly at 1 rolling month (`719` hourly candles), while `/v2` daily returns `363` days (`1` year) — yet `/v5` daily `count=365` still returns HTTP `403` (`1006`) instead of matching `/v2`.
+   * **Suggestion:** Document exact Startup tier rolling window caps (`1` month hourly, `1` year daily) and align `/v5` daily limits with `/v2`.

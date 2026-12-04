@@ -71,6 +71,8 @@ class ExchangeLiquidation:
     long_24h: float
     short_24h: float
     receipt_id: str
+    reported_oi_usd: float | None = None
+    anomaly_flag: str | None = None
 
     def to_dict(self) -> dict[str, Any]:
         return asdict(self)
@@ -113,6 +115,7 @@ class SnapshotRecord:
     candles_by_symbol: dict[str, list[Candle]]
     receipts: dict[str, Receipt]
     exchange_liquidations: list[ExchangeLiquidation] = field(default_factory=list)
+    derivs_exchange_oi: dict[str, float] = field(default_factory=dict)
 
 
 @dataclass(frozen=True)
@@ -139,7 +142,7 @@ class DumpEvent:
 class EventFeatures:
     snapshot_captured_at: str | None
     snapshot_lag_hours: float | None
-    liq_window_used: str | None  # "1h", "4h", "24h"
+    liq_window_used: str | None  # "1h", "4h"
     long_liq_usd: float | None
     short_liq_usd: float | None
     total_liq_usd: float | None
@@ -153,6 +156,9 @@ class EventFeatures:
     recovery_1h: float | None
     receipt_ids: list[str] = field(default_factory=list)
     missing_reasons: list[str] = field(default_factory=list)
+    attribution_confidence: str = "UNATTRIBUTED"
+    liq_share_3x_surge: float | None = None
+    oi_corroboration: str = "NO_PRE_SNAPSHOT"
 
     def to_dict(self) -> dict[str, Any]:
         return asdict(self)
@@ -177,6 +183,9 @@ class VerdictResult:
     headline: str
     evidence_rows: list[EvidenceRow]
     receipt_ids: list[str]
+    confidence: str = "UNATTRIBUTED"
+    oi_corroboration: str = "NO_PRE_SNAPSHOT"
+    surge_bound_note: str = ""
 
     def to_dict(self) -> dict[str, Any]:
         return {
@@ -184,6 +193,9 @@ class VerdictResult:
             "verdict": self.verdict,
             "rule_triggered": self.rule_triggered,
             "headline": self.headline,
+            "confidence": self.confidence,
+            "oi_corroboration": self.oi_corroboration,
+            "surge_bound_note": self.surge_bound_note,
             "evidence_rows": [r.to_dict() for r in self.evidence_rows],
             "receipt_ids": list(self.receipt_ids),
         }

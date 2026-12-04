@@ -11,7 +11,9 @@ export function fmtPrice(val) {
   if (val === null || val === undefined || Number.isNaN(val)) return 'n/a'
   if (val >= 1000) return `$${val.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`
   if (val >= 1) return `$${val.toFixed(2)}`
-  return `$${val.toFixed(4)}`
+  if (val >= 0.01) return `$${val.toFixed(4)}`
+  if (val > 0) return `$${val.toPrecision(4)}`
+  return '$0.00'
 }
 
 export function fmtPct(val, digits = 2) {

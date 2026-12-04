@@ -36,9 +36,9 @@ export default function EventChart({ event }) {
   const troughHour = event.t_trough.slice(0, 13)
   const labels = candles.map((c) => fmtHourLabel(c.t_open))
 
-  const pointRadii = candles.map((c) => (c.t_open.slice(0, 13) === troughHour ? 6 : 2.5))
+  const pointRadii = candles.map((c) => (c.t_open.slice(0, 13) === troughHour ? 6.5 : 2.5))
   const pointColors = candles.map((c) =>
-    c.t_open.slice(0, 13) === troughHour ? '#f43f5e' : '#38bdf8'
+    c.t_open.slice(0, 13) === troughHour ? '#c81e32' : '#111317'
   )
 
   const data = {
@@ -48,9 +48,9 @@ export default function EventChart({ event }) {
         type: 'line',
         label: 'Hourly Close',
         data: candles.map((c) => c.close),
-        borderColor: '#38bdf8',
-        backgroundColor: 'rgba(56, 189, 248, 0.08)',
-        borderWidth: 2,
+        borderColor: '#111317',
+        backgroundColor: 'rgba(17, 19, 23, 0.05)',
+        borderWidth: 2.2,
         tension: 0.2,
         pointRadius: pointRadii,
         pointBackgroundColor: pointColors,
@@ -58,16 +58,14 @@ export default function EventChart({ event }) {
       },
       {
         type: 'line',
-        label: 'Intrabar Low (Trough)',
+        label: 'Intrabar Low (t_low Trough)',
         data: candles.map((c) => c.low),
-        borderColor: '#fb7185',
-        borderDash: [4, 4],
-        borderWidth: 1.5,
+        borderColor: '#c81e32',
+        borderDash: [5, 4],
+        borderWidth: 1.8,
         tension: 0.15,
         pointRadius: pointRadii,
-        pointBackgroundColor: candles.map((c) =>
-          c.t_open.slice(0, 13) === troughHour ? '#f43f5e' : '#fb7185'
-        ),
+        pointBackgroundColor: '#c81e32',
         yAxisID: 'y',
       },
       {
@@ -76,8 +74,8 @@ export default function EventChart({ event }) {
         data: candles.map((c) => Number((c.volume_24h / 1e9).toFixed(2))),
         backgroundColor: candles.map((c) =>
           c.t_open.slice(0, 13) === troughHour
-            ? 'rgba(244, 63, 94, 0.35)'
-            : 'rgba(148, 163, 184, 0.18)'
+            ? 'rgba(200, 30, 50, 0.28)'
+            : 'rgba(17, 19, 23, 0.11)'
         ),
         borderRadius: 3,
         yAxisID: 'y1',
@@ -91,14 +89,14 @@ export default function EventChart({ event }) {
     interaction: { mode: 'index', intersect: false },
     plugins: {
       legend: {
-        labels: { color: '#cbd5e1', boxWidth: 12, font: { family: 'Inter, sans-serif', size: 12 } },
+        labels: { color: '#2b303b', boxWidth: 12, font: { family: 'Plus Jakarta Sans, sans-serif', size: 12, weight: '600' } },
       },
       tooltip: {
-        backgroundColor: '#0f172a',
-        borderColor: '#334155',
+        backgroundColor: '#111317',
+        borderColor: '#111317',
         borderWidth: 1,
-        titleColor: '#f8fafc',
-        bodyColor: '#cbd5e1',
+        titleColor: '#fcfaf6',
+        bodyColor: '#e2e8f0',
         callbacks: {
           label(ctx) {
             if (ctx.dataset.yAxisID === 'y1') {
@@ -110,21 +108,21 @@ export default function EventChart({ event }) {
             const idx = items?.[0]?.dataIndex
             if (idx === undefined) return ''
             const c = candles[idx]
-            return `\nOpen: ${fmtPrice(c.open)} | High: ${fmtPrice(c.high)}\n24h Vol: ${fmtUsd(c.volume_24h)}`
+            return `\nOpen: ${fmtPrice(c.open)} | High: ${fmtPrice(c.high)}\nt_high: ${c.t_high?.slice(11,16) || 'n/a'}Z | t_low: ${c.t_low?.slice(11,16) || 'n/a'}Z\nRolling 24h Vol: ${fmtUsd(c.volume_24h)}`
           },
         },
       },
     },
     scales: {
       x: {
-        grid: { color: 'rgba(148, 163, 184, 0.08)' },
-        ticks: { color: '#94a3b8', font: { family: 'JetBrains Mono, monospace', size: 11 } },
+        grid: { color: 'rgba(17, 19, 23, 0.07)' },
+        ticks: { color: '#5d6472', font: { family: 'JetBrains Mono, monospace', size: 11 } },
       },
       y: {
         position: 'left',
-        grid: { color: 'rgba(148, 163, 184, 0.08)' },
+        grid: { color: 'rgba(17, 19, 23, 0.07)' },
         ticks: {
-          color: '#cbd5e1',
+          color: '#111317',
           font: { family: 'JetBrains Mono, monospace', size: 11 },
           callback: (v) => fmtPrice(Number(v)),
         },
@@ -133,7 +131,7 @@ export default function EventChart({ event }) {
         position: 'right',
         grid: { drawOnChartArea: false },
         ticks: {
-          color: '#94a3b8',
+          color: '#5d6472',
           font: { family: 'JetBrains Mono, monospace', size: 11 },
           callback: (v) => `$${v}B`,
         },
