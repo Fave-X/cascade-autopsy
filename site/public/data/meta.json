@@ -1,10 +1,11 @@
 {
-  "generated_at": "2026-12-03T20:21:32.279355+00:00",
-  "snapshot_count": 3,
+  "generated_at": "2026-12-04T08:44:24.616871+00:00",
+  "snapshot_count": 4,
   "snapshots": [
     "2026-12-03T14:47:22.956804+00:00",
     "2026-12-03T15:14:13.996410+00:00",
-    "2026-12-03T20:20:56.643677+00:00"
+    "2026-12-03T20:20:56.643677+00:00",
+    "2026-12-04T08:43:47.433057+00:00"
   ],
   "assets_tracked": [
     "BNB",
@@ -18,8 +19,8 @@
     "XRP",
     "ZEC"
   ],
-  "total_credits_used": 72,
-  "event_count": 14,
+  "total_credits_used": 96,
+  "event_count": 15,
   "config": {
     "drawdown_pct": 5.0,
     "preset_drawdowns": [

@@ -5,29 +5,29 @@
     {
       "threshold_pct": 3.0,
       "recovery_hours": 6,
-      "total_events": 14,
-      "evaluated_events": 12,
-      "full_retrace_count": 4,
-      "full_retrace_pct": 33.3,
-      "median_recovery_pct": 44.9
+      "total_events": 15,
+      "evaluated_events": 14,
+      "full_retrace_count": 6,
+      "full_retrace_pct": 42.9,
+      "median_recovery_pct": 73.0
     },
     {
       "threshold_pct": 3.0,
       "recovery_hours": 12,
-      "total_events": 14,
-      "evaluated_events": 5,
-      "full_retrace_count": 2,
-      "full_retrace_pct": 40.0,
-      "median_recovery_pct": 63.7
+      "total_events": 15,
+      "evaluated_events": 14,
+      "full_retrace_count": 9,
+      "full_retrace_pct": 64.3,
+      "median_recovery_pct": 100.0
     },
     {
       "threshold_pct": 3.0,
       "recovery_hours": 24,
-      "total_events": 14,
-      "evaluated_events": 0,
-      "full_retrace_count": 0,
-      "full_retrace_pct": null,
-      "median_recovery_pct": null
+      "total_events": 15,
+      "evaluated_events": 5,
+      "full_retrace_count": 4,
+      "full_retrace_pct": 80.0,
+      "median_recovery_pct": 100.0
     },
     {
       "threshold_pct": 5.0,
@@ -42,10 +42,10 @@
       "threshold_pct": 5.0,
       "recovery_hours": 12,
       "total_events": 1,
-      "evaluated_events": 0,
+      "evaluated_events": 1,
       "full_retrace_count": 0,
-      "full_retrace_pct": null,
-      "median_recovery_pct": null
+      "full_retrace_pct": 0.0,
+      "median_recovery_pct": 76.4
     },
     {
       "threshold_pct": 5.0,

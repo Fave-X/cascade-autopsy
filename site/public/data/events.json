@@ -15,14 +15,14 @@
     "wick_ratio": 0.20844075363906914,
     "recovery_by_window": {
       "6": 0.4876,
-      "12": null,
+      "12": 0.7645,
       "24": null,
       "1": 0.1989
     },
     "recovery_fraction_detail": {
       "6": "$1,840.03 / $3,774.00 = 48.8% (peak rebound $53,943.57 from $52,103.53)",
-      "12": "pending (10.1h elapsed; need 12h)",
-      "24": "pending (10.1h elapsed; need 24h)"
+      "12": "$2,885.25 / $3,774.00 = 76.5% (peak rebound $54,988.78 from $52,103.53)",
+      "24": "pending (22.1h elapsed; need 24h)"
     },
     "candles": [
       {
@@ -195,11 +195,11 @@
           "metric": "6h Recovery / Wick",
           "value": "$1,840.03 / $3,774.00 = 48.8% (peak rebound $53,943.57 from $52,103.53) | wick 21%",
           "interpretation": "Post-trough retracement division and intrabar rebound ratio",
-          "receipt_id": "20261203T202056Z:ohlcv_1h_BTC"
+          "receipt_id": "20261204T084347Z:ohlcv_1h_BTC"
         }
       ],
       "receipt_ids": [
-        "20261203T202056Z:ohlcv_1h_BTC",
+        "20261204T084347Z:ohlcv_1h_BTC",
         "20261203T144722Z:liquidations_crypto",
         "20261203T144722Z:derivs_pairs_BTC"
       ]
@@ -208,53 +208,53 @@
       {
         "exchange_name": "DigiFinex",
         "market_pair_symbol": "BTC/USDT",
-        "open_interest": 9457375505.81,
-        "volume_24h": 31975855173.13,
-        "funding_rate": 0.00021,
-        "index_basis": 0.00071578727041
-      },
-      {
-        "exchange_name": "BTCC",
-        "market_pair_symbol": "BTC/USDT",
-        "open_interest": 6411064683.83,
-        "volume_24h": 15184920875.13,
-        "funding_rate": 6e-05,
-        "index_basis": 7.299371101e-05
-      },
-      {
-        "exchange_name": "Binance",
-        "market_pair_symbol": "BTC/USDT",
-        "open_interest": 6329603439.42,
-        "volume_24h": 48001732247.07,
-        "funding_rate": 6.158e-05,
-        "index_basis": 0.00011474368285
+        "open_interest": 9324453906.58,
+        "volume_24h": 34756105026.29,
+        "funding_rate": 0.00014,
+        "index_basis": 0.00023405043251
       },
       {
         "exchange_name": "BKG",
         "market_pair_symbol": "BTC/USDT",
-        "open_interest": 6208632065.85,
-        "volume_24h": 13392493485.5,
-        "funding_rate": 6.5e-05,
-        "index_basis": -0.00091408443613
+        "open_interest": 6885078967.0,
+        "volume_24h": 14221508975.33,
+        "funding_rate": -1e-05,
+        "index_basis": -0.00013034900664
+      },
+      {
+        "exchange_name": "BTCC",
+        "market_pair_symbol": "BTC/USDT",
+        "open_interest": 6199491538.24,
+        "volume_24h": 15225317249.44,
+        "funding_rate": 3e-05,
+        "index_basis": -0.0001283791525
+      },
+      {
+        "exchange_name": "Binance",
+        "market_pair_symbol": "BTC/USDT",
+        "open_interest": 6186625159.59,
+        "volume_24h": 51288097815.83,
+        "funding_rate": 1.01e-05,
+        "index_basis": -0.00038441932844
       },
       {
         "exchange_name": "FameEX",
         "market_pair_symbol": "BTC/USDT",
-        "open_interest": 5152888216.05,
-        "volume_24h": 8190565931.89,
-        "funding_rate": 5.43e-06,
-        "index_basis": 0.00421773634265
+        "open_interest": 5152896197.23,
+        "volume_24h": 8393761080.61,
+        "funding_rate": 1.198e-05,
+        "index_basis": -0.00237219767815
       },
       {
         "exchange_name": "Deepcoin",
         "market_pair_symbol": "BTC/USDT",
-        "open_interest": 4684795482.6,
-        "volume_24h": 1608892304.52,
-        "funding_rate": 0.0001678,
-        "index_basis": 0.00243073101113
+        "open_interest": 4454426594.22,
+        "volume_24h": 5311284032.07,
+        "funding_rate": 0.00013466,
+        "index_basis": 0.00163537212076
       }
     ],
-    "venue_receipt_id": "20261203T202056Z:derivs_pairs_BTC"
+    "venue_receipt_id": "20261204T084347Z:derivs_pairs_BTC"
   },
   {
     "event_id": "ZEC_20261203T193600",
@@ -271,14 +271,15 @@
     "volume_24h_at_trough": 2338058910.93,
     "wick_ratio": 0.2559241726479923,
     "recovery_by_window": {
-      "6": null,
-      "12": null,
-      "24": null
+      "6": 1.0,
+      "12": 1.0,
+      "24": null,
+      "1": 0.839
     },
     "recovery_fraction_detail": {
-      "6": "pending (0h elapsed after trough; need 6h)",
-      "12": "pending (0h elapsed after trough; need 12h)",
-      "24": "pending (0h elapsed after trough; need 24h)"
+      "6": "$77.89 / $39.70 = 100.0% (peak rebound $974.80 from $896.91)",
+      "12": "$77.89 / $39.70 = 100.0% (peak rebound $974.80 from $896.91)",
+      "24": "pending (12.4h elapsed; need 24h)"
     },
     "candles": [
       {
@@ -328,6 +329,78 @@
         "market_cap": 15430697980.53,
         "t_high": "2026-12-03T19:08:00.000Z",
         "t_low": "2026-12-03T19:36:00.000Z"
+      },
+      {
+        "t_open": "2026-12-03T20:00:00.000Z",
+        "t_close": "2026-12-03T20:59:59.999Z",
+        "open": 907.0709602630792,
+        "high": 933.5509785136287,
+        "low": 898.5687282913992,
+        "close": 930.2206249266837,
+        "volume_24h": 2449117635.91,
+        "market_cap": 15854973974.67,
+        "t_high": "2026-12-03T20:58:00.000Z",
+        "t_low": "2026-12-03T20:07:00.000Z"
+      },
+      {
+        "t_open": "2026-12-03T21:00:00.000Z",
+        "t_close": "2026-12-03T21:59:59.999Z",
+        "open": 930.2206249266837,
+        "high": 956.1979067239218,
+        "low": 924.8136604584557,
+        "close": 934.5612035200821,
+        "volume_24h": 2548834135.52,
+        "market_cap": 15886291857.96,
+        "t_high": "2026-12-03T21:23:00.000Z",
+        "t_low": "2026-12-03T21:09:00.000Z"
+      },
+      {
+        "t_open": "2026-12-03T22:00:00.000Z",
+        "t_close": "2026-12-03T22:59:59.999Z",
+        "open": 934.5612035200821,
+        "high": 974.8033915456004,
+        "low": 934.2972051521324,
+        "close": 957.4877507502821,
+        "volume_24h": 2648192939.29,
+        "market_cap": 16261557523.78,
+        "t_high": "2026-12-03T22:42:00.000Z",
+        "t_low": "2026-12-03T22:00:00.000Z"
+      },
+      {
+        "t_open": "2026-12-03T23:00:00.000Z",
+        "t_close": "2026-12-03T23:59:59.999Z",
+        "open": 957.4877507502821,
+        "high": 958.6166034265967,
+        "low": 936.9101971703974,
+        "close": 943.501060004845,
+        "volume_24h": 2668506216.67,
+        "market_cap": 16032728514.27,
+        "t_high": "2026-12-03T23:01:00.000Z",
+        "t_low": "2026-12-03T23:24:00.000Z"
+      },
+      {
+        "t_open": "2026-12-04T00:00:00.000Z",
+        "t_close": "2026-12-04T00:59:59.999Z",
+        "open": 943.501060004845,
+        "high": 957.8538329266792,
+        "low": 934.9056502294893,
+        "close": 947.1355585400541,
+        "volume_24h": 2705455973.26,
+        "market_cap": 16104673454.78,
+        "t_high": "2026-12-04T00:45:00.000Z",
+        "t_low": "2026-12-04T00:21:00.000Z"
+      },
+      {
+        "t_open": "2026-12-04T01:00:00.000Z",
+        "t_close": "2026-12-04T01:59:59.999Z",
+        "open": 947.1355585400541,
+        "high": 963.5985097226784,
+        "low": 944.6973587141133,
+        "close": 955.7115253316239,
+        "volume_24h": 2756520089.52,
+        "market_cap": 16291428326.09,
+        "t_high": "2026-12-04T01:12:00.000Z",
+        "t_low": "2026-12-04T01:06:00.000Z"
       }
     ],
     "features": {
@@ -344,7 +417,7 @@
       "funding_rate": 2.5092934200556814e-05,
       "index_basis": 0.00032215215169,
       "wick_ratio": 0.2559,
-      "recovery_1h": null,
+      "recovery_1h": 0.839,
       "receipt_ids": [
         "20261203T202056Z:liquidations_crypto",
         "20261203T202056Z:derivs_pairs_ZEC"
@@ -377,13 +450,13 @@
         },
         {
           "metric": "6h Recovery / Wick",
-          "value": "pending (0h elapsed after trough; need 6h) | wick 26%",
+          "value": "$77.89 / $39.70 = 100.0% (peak rebound $974.80 from $896.91) | wick 26%",
           "interpretation": "Post-trough retracement division and intrabar rebound ratio",
-          "receipt_id": "20261203T202056Z:ohlcv_1h_ZEC"
+          "receipt_id": "20261204T084347Z:ohlcv_1h_ZEC"
         }
       ],
       "receipt_ids": [
-        "20261203T202056Z:ohlcv_1h_ZEC",
+        "20261204T084347Z:ohlcv_1h_ZEC",
         "20261203T202056Z:liquidations_crypto",
         "20261203T202056Z:derivs_pairs_ZEC"
       ]
@@ -392,53 +465,53 @@
       {
         "exchange_name": "Cofinex",
         "market_pair_symbol": "ZEC/USDT",
-        "open_interest": 4321119903.85,
-        "volume_24h": 143017689.7,
-        "funding_rate": -1.3e-05,
-        "index_basis": 0.00013119911657
+        "open_interest": 4575836544.21,
+        "volume_24h": 168334721.97,
+        "funding_rate": 9.9e-05,
+        "index_basis": 0.00146294135145
       },
       {
         "exchange_name": "BKG",
         "market_pair_symbol": "ZEC/USDT",
-        "open_interest": 881915407.03,
-        "volume_24h": 1374396136.44,
-        "funding_rate": -8.5e-05,
-        "index_basis": -0.0004755307926
+        "open_interest": 979072791.86,
+        "volume_24h": 1458830694.21,
+        "funding_rate": -0.0001,
+        "index_basis": 1.896022251e-05
       },
       {
         "exchange_name": "OrangeX",
         "market_pair_symbol": "ZEC/USDT",
-        "open_interest": 525816129.66,
-        "volume_24h": 1285969104.47,
-        "funding_rate": 0.000102,
-        "index_basis": 0.00027643621612
+        "open_interest": 526794423.59,
+        "volume_24h": 1468656242.62,
+        "funding_rate": 0.000101,
+        "index_basis": -0.00049071577242
       },
       {
         "exchange_name": "Binance",
         "market_pair_symbol": "ZEC/USDT",
-        "open_interest": 471605640.56,
-        "volume_24h": 4054172663.76,
-        "funding_rate": 8.378e-05,
-        "index_basis": 0.00103538736826
+        "open_interest": 458207317.5,
+        "volume_24h": 4828502032.05,
+        "funding_rate": 0.0001,
+        "index_basis": -0.00017492103313
       },
       {
         "exchange_name": "AEGET",
         "market_pair_symbol": "ZEC/USDT",
-        "open_interest": 382329570.91,
-        "volume_24h": 327231002.8,
+        "open_interest": 432211939.52,
+        "volume_24h": 426423118.0,
         "funding_rate": 0.0,
-        "index_basis": 0.00035313517132
+        "index_basis": -0.00032660289386
       },
       {
         "exchange_name": "ASTX",
         "market_pair_symbol": "ZEC/USDT",
-        "open_interest": 276415277.15,
-        "volume_24h": 334682590.98,
+        "open_interest": 305143272.93,
+        "volume_24h": 429362905.52,
         "funding_rate": 0.0,
-        "index_basis": -0.00170074578686
+        "index_basis": -0.0002698379684
       }
     ],
-    "venue_receipt_id": "20261203T202056Z:derivs_pairs_ZEC"
+    "venue_receipt_id": "20261204T084347Z:derivs_pairs_ZEC"
   },
   {
     "event_id": "HYPE_20261203T194200",
@@ -455,14 +528,15 @@
     "volume_24h_at_trough": 2583184238.63,
     "wick_ratio": 0.1903011244460933,
     "recovery_by_window": {
-      "6": null,
-      "12": null,
-      "24": null
+      "6": 1.0,
+      "12": 1.0,
+      "24": null,
+      "1": 0.7641
     },
     "recovery_fraction_detail": {
-      "6": "pending (0h elapsed after trough; need 6h)",
-      "12": "pending (0h elapsed after trough; need 12h)",
-      "24": "pending (0h elapsed after trough; need 24h)"
+      "6": "$4.37 / $2.75 = 100.0% (peak rebound $66.64 from $62.27)",
+      "12": "$4.37 / $2.75 = 100.0% (peak rebound $66.64 from $62.27)",
+      "24": "pending (12.3h elapsed; need 24h)"
     },
     "candles": [
       {
@@ -512,6 +586,78 @@
         "market_cap": 15782572097.37,
         "t_high": "2026-12-03T19:04:00.000Z",
         "t_low": "2026-12-03T19:42:00.000Z"
+      },
+      {
+        "t_open": "2026-12-03T20:00:00.000Z",
+        "t_close": "2026-12-03T20:59:59.999Z",
+        "open": 62.78826615082069,
+        "high": 64.59947678818124,
+        "low": 62.34642284461414,
+        "close": 64.36481584194158,
+        "volume_24h": 2688297588.05,
+        "market_cap": 16156345147.98,
+        "t_high": "2026-12-03T20:18:00.000Z",
+        "t_low": "2026-12-03T20:07:00.000Z"
+      },
+      {
+        "t_open": "2026-12-03T21:00:00.000Z",
+        "t_close": "2026-12-03T21:59:59.999Z",
+        "open": 64.36481584194158,
+        "high": 66.00616866338423,
+        "low": 63.69563407216361,
+        "close": 65.24179563625135,
+        "volume_24h": 2816439416.07,
+        "market_cap": 16373054439.64,
+        "t_high": "2026-12-03T21:25:00.000Z",
+        "t_low": "2026-12-03T21:10:00.000Z"
+      },
+      {
+        "t_open": "2026-12-03T22:00:00.000Z",
+        "t_close": "2026-12-03T22:59:59.999Z",
+        "open": 65.24179563625135,
+        "high": 66.63593191821408,
+        "low": 65.24179227536611,
+        "close": 65.7173643923074,
+        "volume_24h": 2878517404.65,
+        "market_cap": 16490443485.91,
+        "t_high": "2026-12-03T22:33:00.000Z",
+        "t_low": "2026-12-03T22:00:00.000Z"
+      },
+      {
+        "t_open": "2026-12-03T23:00:00.000Z",
+        "t_close": "2026-12-03T23:59:59.999Z",
+        "open": 65.7173643923074,
+        "high": 65.82266938506632,
+        "low": 65.01704490180582,
+        "close": 65.29970354799411,
+        "volume_24h": 2859669142.8,
+        "market_cap": 16390670067.78,
+        "t_high": "2026-12-03T23:01:00.000Z",
+        "t_low": "2026-12-03T23:31:00.000Z"
+      },
+      {
+        "t_open": "2026-12-04T00:00:00.000Z",
+        "t_close": "2026-12-04T00:59:59.999Z",
+        "open": 65.29970354799411,
+        "high": 65.79578739996843,
+        "low": 64.88865840149263,
+        "close": 65.16273820429848,
+        "volume_24h": 2855180760.17,
+        "market_cap": 16354378394.09,
+        "t_high": "2026-12-04T00:36:00.000Z",
+        "t_low": "2026-12-04T00:18:00.000Z"
+      },
+      {
+        "t_open": "2026-12-04T01:00:00.000Z",
+        "t_close": "2026-12-04T01:59:59.999Z",
+        "open": 65.16273820429848,
+        "high": 65.81102184273286,
+        "low": 64.97097754358704,
+        "close": 64.97097754358704,
+        "volume_24h": 2837811691.39,
+        "market_cap": 16336455971.29,
+        "t_high": "2026-12-04T01:12:00.000Z",
+        "t_low": "2026-12-04T01:59:00.000Z"
       }
     ],
     "features": {
@@ -528,7 +674,7 @@
       "funding_rate": 3.76122843023496e-05,
       "index_basis": 0.00016050958739,
       "wick_ratio": 0.1903,
-      "recovery_1h": null,
+      "recovery_1h": 0.7641,
       "receipt_ids": [
         "20261203T202056Z:liquidations_crypto",
         "20261203T202056Z:derivs_pairs_HYPE"
@@ -561,13 +707,13 @@
         },
         {
           "metric": "6h Recovery / Wick",
-          "value": "pending (0h elapsed after trough; need 6h) | wick 19%",
+          "value": "$4.37 / $2.75 = 100.0% (peak rebound $66.64 from $62.27) | wick 19%",
           "interpretation": "Post-trough retracement division and intrabar rebound ratio",
-          "receipt_id": "20261203T202056Z:ohlcv_1h_HYPE"
+          "receipt_id": "20261204T084347Z:ohlcv_1h_HYPE"
         }
       ],
       "receipt_ids": [
-        "20261203T202056Z:ohlcv_1h_HYPE",
+        "20261204T084347Z:ohlcv_1h_HYPE",
         "20261203T202056Z:liquidations_crypto",
         "20261203T202056Z:derivs_pairs_HYPE"
       ]
@@ -576,53 +722,53 @@
       {
         "exchange_name": "Hyperliquid",
         "market_pair_symbol": "HYPE/USDC",
-        "open_interest": 582786792.31,
-        "volume_24h": 1294922378.43,
+        "open_interest": 575857350.6,
+        "volume_24h": 1240034049.92,
         "funding_rate": 1.25e-05,
-        "index_basis": 0.00290451323261
+        "index_basis": -0.00626051355155
       },
       {
         "exchange_name": "Cofinex",
         "market_pair_symbol": "HYPE/USDT",
-        "open_interest": 424598519.29,
-        "volume_24h": 56344495.16,
+        "open_interest": 387600292.59,
+        "volume_24h": 50261681.46,
         "funding_rate": 5e-05,
-        "index_basis": 0.00045415820826
+        "index_basis": 0.00094816393654
       },
       {
         "exchange_name": "Gate",
         "market_pair_symbol": "HYPE/USDT",
-        "open_interest": 372115018.06,
-        "volume_24h": 100498912.33,
+        "open_interest": 369255919.67,
+        "volume_24h": 141535524.79,
         "funding_rate": 5e-05,
-        "index_basis": 2.663921289e-05
+        "index_basis": 0.0006893217303
       },
       {
         "exchange_name": "Binance",
         "market_pair_symbol": "HYPE/USDT",
-        "open_interest": 311498108.47,
-        "volume_24h": 1533925237.45,
+        "open_interest": 307880891.95,
+        "volume_24h": 1545723618.98,
         "funding_rate": 5e-05,
-        "index_basis": -0.00038436492982
+        "index_basis": 0.00024032290433
       },
       {
         "exchange_name": "BKG",
         "market_pair_symbol": "HYPE/USDT",
-        "open_interest": 295380850.82,
-        "volume_24h": 460754203.36,
+        "open_interest": 302088234.89,
+        "volume_24h": 448516207.73,
         "funding_rate": -5e-05,
-        "index_basis": -0.0008418669574
+        "index_basis": -9.628305026e-05
       },
       {
         "exchange_name": "OrangeX",
         "market_pair_symbol": "HYPE/USDT",
-        "open_interest": 229259424.71,
-        "volume_24h": 704807852.04,
+        "open_interest": 262946534.03,
+        "volume_24h": 756396069.2,
         "funding_rate": 0.0001,
-        "index_basis": -0.00039200562261
+        "index_basis": -0.0006040791994
       }
     ],
-    "venue_receipt_id": "20261203T202056Z:derivs_pairs_HYPE"
+    "venue_receipt_id": "20261204T084347Z:derivs_pairs_HYPE"
   },
   {
     "event_id": "ETH_20261203T095400",
@@ -640,14 +786,14 @@
     "wick_ratio": 0.3467731879823876,
     "recovery_by_window": {
       "6": 1.0,
-      "12": null,
+      "12": 1.0,
       "24": null,
       "1": 0.2193
     },
     "recovery_fraction_detail": {
       "6": "$78.95 / $64.60 = 100.0% (peak rebound $1,584.13 from $1,505.18)",
-      "12": "pending (10.1h elapsed; need 12h)",
-      "24": "pending (10.1h elapsed; need 24h)"
+      "12": "$117.97 / $64.60 = 100.0% (peak rebound $1,623.14 from $1,505.18)",
+      "24": "pending (22.1h elapsed; need 24h)"
     },
     "candles": [
       {
@@ -820,11 +966,11 @@
           "metric": "6h Recovery / Wick",
           "value": "$78.95 / $64.60 = 100.0% (peak rebound $1,584.13 from $1,505.18) | wick 35%",
           "interpretation": "Post-trough retracement division and intrabar rebound ratio",
-          "receipt_id": "20261203T202056Z:ohlcv_1h_ETH"
+          "receipt_id": "20261204T084347Z:ohlcv_1h_ETH"
         }
       ],
       "receipt_ids": [
-        "20261203T202056Z:ohlcv_1h_ETH",
+        "20261204T084347Z:ohlcv_1h_ETH",
         "20261203T144722Z:liquidations_crypto",
         "20261203T144722Z:derivs_pairs_ETH"
       ]
@@ -833,53 +979,53 @@
       {
         "exchange_name": "Cofinex",
         "market_pair_symbol": "ETH/USDT",
-        "open_interest": 26607692387.09,
-        "volume_24h": 489771913.23,
-        "funding_rate": 0.0001,
-        "index_basis": 0.00080000072803
+        "open_interest": 27147858013.08,
+        "volume_24h": 709467045.36,
+        "funding_rate": 9e-06,
+        "index_basis": 0.00051068902661
       },
       {
         "exchange_name": "BTCC",
         "market_pair_symbol": "ETH/USDT",
-        "open_interest": 4315091296.1,
-        "volume_24h": 5085152085.55,
-        "funding_rate": 7.1e-05,
-        "index_basis": 7.299370897e-05
+        "open_interest": 4171052940.28,
+        "volume_24h": 5099738362.27,
+        "funding_rate": 1.1e-05,
+        "index_basis": -0.00012837915122
       },
       {
         "exchange_name": "Binance",
         "market_pair_symbol": "ETH/USDT",
-        "open_interest": 4279079893.8,
-        "volume_24h": 19553822801.44,
-        "funding_rate": 0.0001,
-        "index_basis": 0.00037732121349
+        "open_interest": 4168532027.31,
+        "volume_24h": 19136882592.88,
+        "funding_rate": 1.234e-05,
+        "index_basis": -0.00034164267588
       },
       {
         "exchange_name": "DigiFinex",
         "market_pair_symbol": "ETH/USDT",
-        "open_interest": 3437122943.3,
-        "volume_24h": 11711776705.62,
-        "funding_rate": 0.00016,
-        "index_basis": 0.00043930600205
+        "open_interest": 3844150464.36,
+        "volume_24h": 11538901130.86,
+        "funding_rate": 0.00015,
+        "index_basis": 0.00038204866014
       },
       {
         "exchange_name": "BKG",
         "market_pair_symbol": "ETH/USDT",
-        "open_interest": 2777446501.6,
-        "volume_24h": 5282960515.13,
-        "funding_rate": 0.0001,
-        "index_basis": -0.00120251560655
+        "open_interest": 2909764504.72,
+        "volume_24h": 4968846027.0,
+        "funding_rate": 1.2e-05,
+        "index_basis": -0.00014777263537
       },
       {
         "exchange_name": "WEEX",
         "market_pair_symbol": "ETH/USDT",
-        "open_interest": 2520052919.57,
-        "volume_24h": 6323575921.5,
-        "funding_rate": 6.95e-06,
-        "index_basis": -5.037778466e-05
+        "open_interest": 2489305407.12,
+        "volume_24h": 6171775012.32,
+        "funding_rate": 0.0001,
+        "index_basis": 0.00029107369614
       }
     ],
-    "venue_receipt_id": "20261203T202056Z:derivs_pairs_ETH"
+    "venue_receipt_id": "20261204T084347Z:derivs_pairs_ETH"
   },
   {
     "event_id": "ETH_20261203T055900",
@@ -898,13 +1044,13 @@
     "recovery_by_window": {
       "6": 0.3806,
       "12": 0.6372,
-      "24": null,
+      "24": 1.0,
       "1": 0.1941
     },
     "recovery_fraction_detail": {
       "6": "$25.28 / $66.42 = 38.1% (peak rebound $1,606.10 from $1,580.82)",
       "12": "$42.32 / $66.42 = 63.7% (peak rebound $1,623.14 from $1,580.82)",
-      "24": "pending (14.0h elapsed; need 24h)"
+      "24": "$79.26 / $66.42 = 100.0% (peak rebound $1,660.09 from $1,580.82)"
     },
     "candles": [
       {
@@ -1077,11 +1223,11 @@
           "metric": "6h Recovery / Wick",
           "value": "$25.28 / $66.42 = 38.1% (peak rebound $1,606.10 from $1,580.82) | wick 1%",
           "interpretation": "Post-trough retracement division and intrabar rebound ratio",
-          "receipt_id": "20261203T202056Z:ohlcv_1h_ETH"
+          "receipt_id": "20261204T084347Z:ohlcv_1h_ETH"
         }
       ],
       "receipt_ids": [
-        "20261203T202056Z:ohlcv_1h_ETH",
+        "20261204T084347Z:ohlcv_1h_ETH",
         "20261203T144722Z:liquidations_crypto",
         "20261203T144722Z:derivs_pairs_ETH"
       ]
@@ -1090,53 +1236,53 @@
       {
         "exchange_name": "Cofinex",
         "market_pair_symbol": "ETH/USDT",
-        "open_interest": 26607692387.09,
-        "volume_24h": 489771913.23,
-        "funding_rate": 0.0001,
-        "index_basis": 0.00080000072803
+        "open_interest": 27147858013.08,
+        "volume_24h": 709467045.36,
+        "funding_rate": 9e-06,
+        "index_basis": 0.00051068902661
       },
       {
         "exchange_name": "BTCC",
         "market_pair_symbol": "ETH/USDT",
-        "open_interest": 4315091296.1,
-        "volume_24h": 5085152085.55,
-        "funding_rate": 7.1e-05,
-        "index_basis": 7.299370897e-05
+        "open_interest": 4171052940.28,
+        "volume_24h": 5099738362.27,
+        "funding_rate": 1.1e-05,
+        "index_basis": -0.00012837915122
       },
       {
         "exchange_name": "Binance",
         "market_pair_symbol": "ETH/USDT",
-        "open_interest": 4279079893.8,
-        "volume_24h": 19553822801.44,
-        "funding_rate": 0.0001,
-        "index_basis": 0.00037732121349
+        "open_interest": 4168532027.31,
+        "volume_24h": 19136882592.88,
+        "funding_rate": 1.234e-05,
+        "index_basis": -0.00034164267588
       },
       {
         "exchange_name": "DigiFinex",
         "market_pair_symbol": "ETH/USDT",
-        "open_interest": 3437122943.3,
-        "volume_24h": 11711776705.62,
-        "funding_rate": 0.00016,
-        "index_basis": 0.00043930600205
+        "open_interest": 3844150464.36,
+        "volume_24h": 11538901130.86,
+        "funding_rate": 0.00015,
+        "index_basis": 0.00038204866014
       },
       {
         "exchange_name": "BKG",
         "market_pair_symbol": "ETH/USDT",
-        "open_interest": 2777446501.6,
-        "volume_24h": 5282960515.13,
-        "funding_rate": 0.0001,
-        "index_basis": -0.00120251560655
+        "open_interest": 2909764504.72,
+        "volume_24h": 4968846027.0,
+        "funding_rate": 1.2e-05,
+        "index_basis": -0.00014777263537
       },
       {
         "exchange_name": "WEEX",
         "market_pair_symbol": "ETH/USDT",
-        "open_interest": 2520052919.57,
-        "volume_24h": 6323575921.5,
-        "funding_rate": 6.95e-06,
-        "index_basis": -5.037778466e-05
+        "open_interest": 2489305407.12,
+        "volume_24h": 6171775012.32,
+        "funding_rate": 0.0001,
+        "index_basis": 0.00029107369614
       }
     ],
-    "venue_receipt_id": "20261203T202056Z:derivs_pairs_ETH"
+    "venue_receipt_id": "20261204T084347Z:derivs_pairs_ETH"
   },
   {
     "event_id": "HYPE_20261203T055900",
@@ -1155,13 +1301,13 @@
     "recovery_by_window": {
       "6": 0.4102,
       "12": 1.0,
-      "24": null,
+      "24": 1.0,
       "1": 0.2656
     },
     "recovery_fraction_detail": {
       "6": "$1.03 / $2.50 = 41.0% (peak rebound $62.41 from $61.39)",
       "12": "$4.84 / $2.50 = 100.0% (peak rebound $66.23 from $61.39)",
-      "24": "pending (14.0h elapsed; need 24h)"
+      "24": "$5.25 / $2.50 = 100.0% (peak rebound $66.64 from $61.39)"
     },
     "candles": [
       {
@@ -1334,11 +1480,11 @@
           "metric": "6h Recovery / Wick",
           "value": "$1.03 / $2.50 = 41.0% (peak rebound $62.41 from $61.39) | wick 1%",
           "interpretation": "Post-trough retracement division and intrabar rebound ratio",
-          "receipt_id": "20261203T202056Z:ohlcv_1h_HYPE"
+          "receipt_id": "20261204T084347Z:ohlcv_1h_HYPE"
         }
       ],
       "receipt_ids": [
-        "20261203T202056Z:ohlcv_1h_HYPE",
+        "20261204T084347Z:ohlcv_1h_HYPE",
         "20261203T144722Z:liquidations_crypto",
         "20261203T144722Z:derivs_pairs_HYPE"
       ]
@@ -1347,53 +1493,53 @@
       {
         "exchange_name": "Hyperliquid",
         "market_pair_symbol": "HYPE/USDC",
-        "open_interest": 582786792.31,
-        "volume_24h": 1294922378.43,
+        "open_interest": 575857350.6,
+        "volume_24h": 1240034049.92,
         "funding_rate": 1.25e-05,
-        "index_basis": 0.00290451323261
+        "index_basis": -0.00626051355155
       },
       {
         "exchange_name": "Cofinex",
         "market_pair_symbol": "HYPE/USDT",
-        "open_interest": 424598519.29,
-        "volume_24h": 56344495.16,
+        "open_interest": 387600292.59,
+        "volume_24h": 50261681.46,
         "funding_rate": 5e-05,
-        "index_basis": 0.00045415820826
+        "index_basis": 0.00094816393654
       },
       {
         "exchange_name": "Gate",
         "market_pair_symbol": "HYPE/USDT",
-        "open_interest": 372115018.06,
-        "volume_24h": 100498912.33,
+        "open_interest": 369255919.67,
+        "volume_24h": 141535524.79,
         "funding_rate": 5e-05,
-        "index_basis": 2.663921289e-05
+        "index_basis": 0.0006893217303
       },
       {
         "exchange_name": "Binance",
         "market_pair_symbol": "HYPE/USDT",
-        "open_interest": 311498108.47,
-        "volume_24h": 1533925237.45,
+        "open_interest": 307880891.95,
+        "volume_24h": 1545723618.98,
         "funding_rate": 5e-05,
-        "index_basis": -0.00038436492982
+        "index_basis": 0.00024032290433
       },
       {
         "exchange_name": "BKG",
         "market_pair_symbol": "HYPE/USDT",
-        "open_interest": 295380850.82,
-        "volume_24h": 460754203.36,
+        "open_interest": 302088234.89,
+        "volume_24h": 448516207.73,
         "funding_rate": -5e-05,
-        "index_basis": -0.0008418669574
+        "index_basis": -9.628305026e-05
       },
       {
         "exchange_name": "OrangeX",
         "market_pair_symbol": "HYPE/USDT",
-        "open_interest": 229259424.71,
-        "volume_24h": 704807852.04,
+        "open_interest": 262946534.03,
+        "volume_24h": 756396069.2,
         "funding_rate": 0.0001,
-        "index_basis": -0.00039200562261
+        "index_basis": -0.0006040791994
       }
     ],
-    "venue_receipt_id": "20261203T202056Z:derivs_pairs_HYPE"
+    "venue_receipt_id": "20261204T084347Z:derivs_pairs_HYPE"
   },
   {
     "event_id": "SOL_20261203T055900",
@@ -1412,13 +1558,13 @@
     "recovery_by_window": {
       "6": 0.1902,
       "12": 0.3702,
-      "24": null,
+      "24": 1.0,
       "1": 0.0
     },
     "recovery_fraction_detail": {
       "6": "$0.52 / $2.73 = 19.0% (peak rebound $68.38 from $67.86)",
       "12": "$1.01 / $2.73 = 37.0% (peak rebound $68.87 from $67.86)",
-      "24": "pending (14.0h elapsed; need 24h)"
+      "24": "$2.75 / $2.73 = 100.0% (peak rebound $70.61 from $67.86)"
     },
     "candles": [
       {
@@ -1591,11 +1737,11 @@
           "metric": "6h Recovery / Wick",
           "value": "$0.52 / $2.73 = 19.0% (peak rebound $68.38 from $67.86) | wick 0%",
           "interpretation": "Post-trough retracement division and intrabar rebound ratio",
-          "receipt_id": "20261203T202056Z:ohlcv_1h_SOL"
+          "receipt_id": "20261204T084347Z:ohlcv_1h_SOL"
         }
       ],
       "receipt_ids": [
-        "20261203T202056Z:ohlcv_1h_SOL",
+        "20261204T084347Z:ohlcv_1h_SOL",
         "20261203T144722Z:liquidations_crypto",
         "20261203T144722Z:derivs_pairs_SOL"
       ]
@@ -1604,53 +1750,53 @@
       {
         "exchange_name": "OneEx",
         "market_pair_symbol": "SOL/USDT",
-        "open_interest": 3500286400.0,
-        "volume_24h": 120693680.8,
-        "funding_rate": -5.6373840182131e-05,
-        "index_basis": 0.00017368580906
+        "open_interest": 3428343664.85,
+        "volume_24h": 144015883.7,
+        "funding_rate": -5.1073296637853e-05,
+        "index_basis": -8.513327202e-05
       },
       {
         "exchange_name": "OrangeX",
         "market_pair_symbol": "SOL/USDT",
-        "open_interest": 1013897251.12,
-        "volume_24h": 2833790337.8,
-        "funding_rate": 0.000101,
-        "index_basis": -0.00030733972486
+        "open_interest": 946321182.17,
+        "volume_24h": 2901853265.07,
+        "funding_rate": 0.000104,
+        "index_basis": 0.00085465692776
       },
       {
         "exchange_name": "Cofinex",
         "market_pair_symbol": "SOL/USDT",
-        "open_interest": 923160399.68,
-        "volume_24h": 131989125.7,
-        "funding_rate": 3.3e-05,
-        "index_basis": 0.00108347429087
+        "open_interest": 915096780.8,
+        "volume_24h": 179761633.42,
+        "funding_rate": 0.0001,
+        "index_basis": 5.773494764e-05
       },
       {
         "exchange_name": "DigiFinex",
         "market_pair_symbol": "SOL/USDT",
-        "open_interest": 742186159.71,
-        "volume_24h": 2431623204.36,
-        "funding_rate": 0.0002,
-        "index_basis": 0.00036691694946
+        "open_interest": 797213229.87,
+        "volume_24h": 2528746300.19,
+        "funding_rate": 0.00031,
+        "index_basis": 0.00017043425121
       },
       {
         "exchange_name": "BKG",
         "market_pair_symbol": "SOL/USDT",
-        "open_interest": 740535187.14,
-        "volume_24h": 1089043326.17,
+        "open_interest": 689140724.64,
+        "volume_24h": 1072354335.09,
         "funding_rate": 0.0001,
-        "index_basis": -0.00089443915091
+        "index_basis": -0.00042741586668
       },
       {
         "exchange_name": "Binance",
         "market_pair_symbol": "SOL/USDT",
-        "open_interest": 690193565.06,
-        "volume_24h": 4080232429.0,
+        "open_interest": 674543413.74,
+        "volume_24h": 4118645696.68,
         "funding_rate": 0.0001,
-        "index_basis": 0.0002199769108
+        "index_basis": -0.00033186166384
       }
     ],
-    "venue_receipt_id": "20261203T202056Z:derivs_pairs_SOL"
+    "venue_receipt_id": "20261204T084347Z:derivs_pairs_SOL"
   },
   {
     "event_id": "BNB_20261203T095800",
@@ -1668,14 +1814,14 @@
     "wick_ratio": 0.015858360657711935,
     "recovery_by_window": {
       "6": 0.3433,
-      "12": null,
+      "12": 0.6828,
       "24": null,
       "1": 0.0
     },
     "recovery_fraction_detail": {
       "6": "$6.96 / $20.28 = 34.3% (peak rebound $520.95 from $513.99)",
-      "12": "pending (10.0h elapsed; need 12h)",
-      "24": "pending (10.0h elapsed; need 24h)"
+      "12": "$13.85 / $20.28 = 68.3% (peak rebound $527.83 from $513.99)",
+      "24": "pending (22.0h elapsed; need 24h)"
     },
     "candles": [
       {
@@ -1848,11 +1994,11 @@
           "metric": "6h Recovery / Wick",
           "value": "$6.96 / $20.28 = 34.3% (peak rebound $520.95 from $513.99) | wick 2%",
           "interpretation": "Post-trough retracement division and intrabar rebound ratio",
-          "receipt_id": "20261203T202056Z:ohlcv_1h_BNB"
+          "receipt_id": "20261204T084347Z:ohlcv_1h_BNB"
         }
       ],
       "receipt_ids": [
-        "20261203T202056Z:ohlcv_1h_BNB",
+        "20261204T084347Z:ohlcv_1h_BNB",
         "20261203T144722Z:liquidations_crypto",
         "20261203T144722Z:derivs_pairs_BNB"
       ]
@@ -1861,53 +2007,53 @@
       {
         "exchange_name": "Cofinex",
         "market_pair_symbol": "BNB/USDT",
-        "open_interest": 2864112545.05,
-        "volume_24h": 20337696.17,
-        "funding_rate": -0.000104,
-        "index_basis": 0.00074060946251
-      },
-      {
-        "exchange_name": "Coincall",
-        "market_pair_symbol": "BNB/USD",
-        "open_interest": 450736951.3,
-        "volume_24h": 1515233.68,
-        "funding_rate": 0.0,
-        "index_basis": 0.00068844488768
+        "open_interest": 3070014868.42,
+        "volume_24h": 21655310.18,
+        "funding_rate": -0.000114,
+        "index_basis": 0.00098181779912
       },
       {
         "exchange_name": "BASEKX",
         "market_pair_symbol": "BNB/USDT",
-        "open_interest": 400124806.12,
-        "volume_24h": 1020622181.94,
+        "open_interest": 486393485.47,
+        "volume_24h": 1251573640.18,
         "funding_rate": 0.0,
-        "index_basis": -8.242227834e-05
+        "index_basis": -0.00048232752134
       },
       {
-        "exchange_name": "BTCC",
-        "market_pair_symbol": "BNB/USDT",
-        "open_interest": 287458205.9,
-        "volume_24h": 153043732.2,
-        "funding_rate": 1e-05,
-        "index_basis": 7.299370275e-05
+        "exchange_name": "Coincall",
+        "market_pair_symbol": "BNB/USD",
+        "open_interest": 438708424.36,
+        "volume_24h": 1772566.93,
+        "funding_rate": 5.1e-07,
+        "index_basis": 0.00062272683275
       },
       {
         "exchange_name": "Binance",
         "market_pair_symbol": "BNB/USDT",
-        "open_interest": 286118217.9,
-        "volume_24h": 725019657.43,
+        "open_interest": 282901424.63,
+        "volume_24h": 845239346.51,
         "funding_rate": 0.0,
-        "index_basis": 9.358117982e-05
+        "index_basis": -0.00043205554648
       },
       {
-        "exchange_name": "Gate",
+        "exchange_name": "BTCC",
         "market_pair_symbol": "BNB/USDT",
-        "open_interest": 166261480.5,
-        "volume_24h": 34255617.51,
+        "open_interest": 282374533.92,
+        "volume_24h": 153902082.6,
+        "funding_rate": 1e-05,
+        "index_basis": -0.00012837914909
+      },
+      {
+        "exchange_name": "OrangeX",
+        "market_pair_symbol": "BNB/USDT",
+        "open_interest": 201252574.03,
+        "volume_24h": 571137978.14,
         "funding_rate": 0.0001,
-        "index_basis": 0.00038403719264
+        "index_basis": -0.00020987789212
       }
     ],
-    "venue_receipt_id": "20261203T202056Z:derivs_pairs_BNB"
+    "venue_receipt_id": "20261204T084347Z:derivs_pairs_BNB"
   },
   {
     "event_id": "ZEC_20261203T055800",
@@ -1926,13 +2072,13 @@
     "recovery_by_window": {
       "6": 0.2005,
       "12": 1.0,
-      "24": null,
+      "24": 1.0,
       "1": 0.0
     },
     "recovery_fraction_detail": {
       "6": "$5.75 / $28.66 = 20.1% (peak rebound $740.70 from $734.96)",
       "12": "$176.60 / $28.66 = 100.0% (peak rebound $911.55 from $734.96)",
-      "24": "pending (14.0h elapsed; need 24h)"
+      "24": "$239.85 / $28.66 = 100.0% (peak rebound $974.80 from $734.96)"
     },
     "candles": [
       {
@@ -2105,11 +2251,11 @@
           "metric": "6h Recovery / Wick",
           "value": "$5.75 / $28.66 = 20.1% (peak rebound $740.70 from $734.96) | wick 2%",
           "interpretation": "Post-trough retracement division and intrabar rebound ratio",
-          "receipt_id": "20261203T202056Z:ohlcv_1h_ZEC"
+          "receipt_id": "20261204T084347Z:ohlcv_1h_ZEC"
         }
       ],
       "receipt_ids": [
-        "20261203T202056Z:ohlcv_1h_ZEC",
+        "20261204T084347Z:ohlcv_1h_ZEC",
         "20261203T144722Z:liquidations_crypto",
         "20261203T144722Z:derivs_pairs_ZEC"
       ]
@@ -2118,53 +2264,53 @@
       {
         "exchange_name": "Cofinex",
         "market_pair_symbol": "ZEC/USDT",
-        "open_interest": 4321119903.85,
-        "volume_24h": 143017689.7,
-        "funding_rate": -1.3e-05,
-        "index_basis": 0.00013119911657
+        "open_interest": 4575836544.21,
+        "volume_24h": 168334721.97,
+        "funding_rate": 9.9e-05,
+        "index_basis": 0.00146294135145
       },
       {
         "exchange_name": "BKG",
         "market_pair_symbol": "ZEC/USDT",
-        "open_interest": 881915407.03,
-        "volume_24h": 1374396136.44,
-        "funding_rate": -8.5e-05,
-        "index_basis": -0.0004755307926
+        "open_interest": 979072791.86,
+        "volume_24h": 1458830694.21,
+        "funding_rate": -0.0001,
+        "index_basis": 1.896022251e-05
       },
       {
         "exchange_name": "OrangeX",
         "market_pair_symbol": "ZEC/USDT",
-        "open_interest": 525816129.66,
-        "volume_24h": 1285969104.47,
-        "funding_rate": 0.000102,
-        "index_basis": 0.00027643621612
+        "open_interest": 526794423.59,
+        "volume_24h": 1468656242.62,
+        "funding_rate": 0.000101,
+        "index_basis": -0.00049071577242
       },
       {
         "exchange_name": "Binance",
         "market_pair_symbol": "ZEC/USDT",
-        "open_interest": 471605640.56,
-        "volume_24h": 4054172663.76,
-        "funding_rate": 8.378e-05,
-        "index_basis": 0.00103538736826
+        "open_interest": 458207317.5,
+        "volume_24h": 4828502032.05,
+        "funding_rate": 0.0001,
+        "index_basis": -0.00017492103313
       },
       {
         "exchange_name": "AEGET",
         "market_pair_symbol": "ZEC/USDT",
-        "open_interest": 382329570.91,
-        "volume_24h": 327231002.8,
+        "open_interest": 432211939.52,
+        "volume_24h": 426423118.0,
         "funding_rate": 0.0,
-        "index_basis": 0.00035313517132
+        "index_basis": -0.00032660289386
       },
       {
         "exchange_name": "ASTX",
         "market_pair_symbol": "ZEC/USDT",
-        "open_interest": 276415277.15,
-        "volume_24h": 334682590.98,
+        "open_interest": 305143272.93,
+        "volume_24h": 429362905.52,
         "funding_rate": 0.0,
-        "index_basis": -0.00170074578686
+        "index_basis": -0.0002698379684
       }
     ],
-    "venue_receipt_id": "20261203T202056Z:derivs_pairs_ZEC"
+    "venue_receipt_id": "20261204T084347Z:derivs_pairs_ZEC"
   },
   {
     "event_id": "DOGE_20261203T095400",
@@ -2182,14 +2328,14 @@
     "wick_ratio": 0.08285334440794896,
     "recovery_by_window": {
       "6": 1.0,
-      "12": null,
+      "12": 1.0,
       "24": null,
       "1": 0.1272
     },
     "recovery_fraction_detail": {
       "6": "$0.00 / $0.00 = 100.0% (peak rebound $0.06 from $0.05)",
-      "12": "pending (10.1h elapsed; need 12h)",
-      "24": "pending (10.1h elapsed; need 24h)"
+      "12": "$0.00 / $0.00 = 100.0% (peak rebound $0.06 from $0.05)",
+      "24": "pending (22.1h elapsed; need 24h)"
     },
     "candles": [
       {
@@ -2362,11 +2508,11 @@
           "metric": "6h Recovery / Wick",
           "value": "$0.00 / $0.00 = 100.0% (peak rebound $0.06 from $0.05) | wick 8%",
           "interpretation": "Post-trough retracement division and intrabar rebound ratio",
-          "receipt_id": "20261203T202056Z:ohlcv_1h_DOGE"
+          "receipt_id": "20261204T084347Z:ohlcv_1h_DOGE"
         }
       ],
       "receipt_ids": [
-        "20261203T202056Z:ohlcv_1h_DOGE",
+        "20261204T084347Z:ohlcv_1h_DOGE",
         "20261203T144722Z:liquidations_crypto",
         "20261203T144722Z:derivs_pairs_DOGE"
       ]
@@ -2375,53 +2521,53 @@
       {
         "exchange_name": "BVOX",
         "market_pair_symbol": "DOGE/USDT",
-        "open_interest": 1183663299.38,
-        "volume_24h": 16105341.29,
-        "funding_rate": 4.7e-05,
-        "index_basis": -0.0019695769943
+        "open_interest": 1151419196.95,
+        "volume_24h": 49146588.81,
+        "funding_rate": 0.0001,
+        "index_basis": 0.00147896910313
       },
       {
         "exchange_name": "Coincall",
         "market_pair_symbol": "DOGE/USD",
-        "open_interest": 364320096.45,
-        "volume_24h": 1283728.84,
-        "funding_rate": 9.449e-05,
-        "index_basis": 0.00124582634691
+        "open_interest": 362238886.73,
+        "volume_24h": 1306581.44,
+        "funding_rate": 0.0001,
+        "index_basis": 0.0013706679944
       },
       {
         "exchange_name": "DigiFinex",
         "market_pair_symbol": "DOGE/USDT",
-        "open_interest": 191870586.51,
-        "volume_24h": 542407071.42,
-        "funding_rate": -0.0002,
-        "index_basis": 0.00061212802055
+        "open_interest": 155517924.31,
+        "volume_24h": 563539405.74,
+        "funding_rate": -0.0001,
+        "index_basis": 0.00023346184092
       },
       {
         "exchange_name": "OrangeX",
         "market_pair_symbol": "DOGE/USDT",
-        "open_interest": 149309180.43,
-        "volume_24h": 427345942.49,
+        "open_interest": 144508909.77,
+        "volume_24h": 428832610.99,
         "funding_rate": 0.0001,
-        "index_basis": 0.00044084273916
+        "index_basis": 0.00046967580042
       },
       {
         "exchange_name": "Binance",
         "market_pair_symbol": "DOGE/USDT",
-        "open_interest": 134280463.68,
-        "volume_24h": 609984973.73,
-        "funding_rate": 9.336e-05,
-        "index_basis": 0.00025276524745
+        "open_interest": 126948341.91,
+        "volume_24h": 616938019.2,
+        "funding_rate": 0.0001,
+        "index_basis": -0.00048785205574
       },
       {
         "exchange_name": "BKG",
         "market_pair_symbol": "DOGE/USDT",
-        "open_interest": 108735631.28,
-        "volume_24h": 157547960.86,
-        "funding_rate": 9.5e-05,
-        "index_basis": -0.00063313950148
+        "open_interest": 108364435.82,
+        "volume_24h": 159581151.06,
+        "funding_rate": 0.0001,
+        "index_basis": 5.264749559e-05
       }
     ],
-    "venue_receipt_id": "20261203T202056Z:derivs_pairs_DOGE"
+    "venue_receipt_id": "20261204T084347Z:derivs_pairs_DOGE"
   },
   {
     "event_id": "SOL_20261203T095400",
@@ -2439,14 +2585,14 @@
     "wick_ratio": 0.20338077020709075,
     "recovery_by_window": {
       "6": 0.972,
-      "12": null,
+      "12": 1.0,
       "24": null,
       "1": 0.0
     },
     "recovery_fraction_detail": {
       "6": "$2.24 / $2.31 = 97.2% (peak rebound $66.85 from $64.61)",
-      "12": "pending (10.1h elapsed; need 12h)",
-      "24": "pending (10.1h elapsed; need 24h)"
+      "12": "$4.26 / $2.31 = 100.0% (peak rebound $68.87 from $64.61)",
+      "24": "pending (22.1h elapsed; need 24h)"
     },
     "candles": [
       {
@@ -2619,11 +2765,11 @@
           "metric": "6h Recovery / Wick",
           "value": "$2.24 / $2.31 = 97.2% (peak rebound $66.85 from $64.61) | wick 20%",
           "interpretation": "Post-trough retracement division and intrabar rebound ratio",
-          "receipt_id": "20261203T202056Z:ohlcv_1h_SOL"
+          "receipt_id": "20261204T084347Z:ohlcv_1h_SOL"
         }
       ],
       "receipt_ids": [
-        "20261203T202056Z:ohlcv_1h_SOL",
+        "20261204T084347Z:ohlcv_1h_SOL",
         "20261203T144722Z:liquidations_crypto",
         "20261203T144722Z:derivs_pairs_SOL"
       ]
@@ -2632,53 +2778,53 @@
       {
         "exchange_name": "OneEx",
         "market_pair_symbol": "SOL/USDT",
-        "open_interest": 3500286400.0,
-        "volume_24h": 120693680.8,
-        "funding_rate": -5.6373840182131e-05,
-        "index_basis": 0.00017368580906
+        "open_interest": 3428343664.85,
+        "volume_24h": 144015883.7,
+        "funding_rate": -5.1073296637853e-05,
+        "index_basis": -8.513327202e-05
       },
       {
         "exchange_name": "OrangeX",
         "market_pair_symbol": "SOL/USDT",
-        "open_interest": 1013897251.12,
-        "volume_24h": 2833790337.8,
-        "funding_rate": 0.000101,
-        "index_basis": -0.00030733972486
+        "open_interest": 946321182.17,
+        "volume_24h": 2901853265.07,
+        "funding_rate": 0.000104,
+        "index_basis": 0.00085465692776
       },
       {
         "exchange_name": "Cofinex",
         "market_pair_symbol": "SOL/USDT",
-        "open_interest": 923160399.68,
-        "volume_24h": 131989125.7,
-        "funding_rate": 3.3e-05,
-        "index_basis": 0.00108347429087
+        "open_interest": 915096780.8,
+        "volume_24h": 179761633.42,
+        "funding_rate": 0.0001,
+        "index_basis": 5.773494764e-05
       },
       {
         "exchange_name": "DigiFinex",
         "market_pair_symbol": "SOL/USDT",
-        "open_interest": 742186159.71,
-        "volume_24h": 2431623204.36,
-        "funding_rate": 0.0002,
-        "index_basis": 0.00036691694946
+        "open_interest": 797213229.87,
+        "volume_24h": 2528746300.19,
+        "funding_rate": 0.00031,
+        "index_basis": 0.00017043425121
       },
       {
         "exchange_name": "BKG",
         "market_pair_symbol": "SOL/USDT",
-        "open_interest": 740535187.14,
-        "volume_24h": 1089043326.17,
+        "open_interest": 689140724.64,
+        "volume_24h": 1072354335.09,
         "funding_rate": 0.0001,
-        "index_basis": -0.00089443915091
+        "index_basis": -0.00042741586668
       },
       {
         "exchange_name": "Binance",
         "market_pair_symbol": "SOL/USDT",
-        "open_interest": 690193565.06,
-        "volume_24h": 4080232429.0,
+        "open_interest": 674543413.74,
+        "volume_24h": 4118645696.68,
         "funding_rate": 0.0001,
-        "index_basis": 0.0002199769108
+        "index_basis": -0.00033186166384
       }
     ],
-    "venue_receipt_id": "20261203T202056Z:derivs_pairs_SOL"
+    "venue_receipt_id": "20261204T084347Z:derivs_pairs_SOL"
   },
   {
     "event_id": "BTC_20261203T055900",
@@ -2697,13 +2843,13 @@
     "recovery_by_window": {
       "6": 0.3861,
       "12": 0.3861,
-      "24": null,
+      "24": 0.3861,
       "1": 0.0899
     },
     "recovery_fraction_detail": {
       "6": "$751.44 / $1,946.26 = 38.6% (peak rebound $57,502.61 from $56,751.17)",
       "12": "$751.44 / $1,946.26 = 38.6% (peak rebound $57,502.61 from $56,751.17)",
-      "24": "pending (14.0h elapsed; need 24h)"
+      "24": "$751.44 / $1,946.26 = 38.6% (peak rebound $57,502.61 from $56,751.17)"
     },
     "candles": [
       {
@@ -2876,11 +3022,11 @@
           "metric": "6h Recovery / Wick",
           "value": "$751.44 / $1,946.26 = 38.6% (peak rebound $57,502.61 from $56,751.17) | wick 1%",
           "interpretation": "Post-trough retracement division and intrabar rebound ratio",
-          "receipt_id": "20261203T202056Z:ohlcv_1h_BTC"
+          "receipt_id": "20261204T084347Z:ohlcv_1h_BTC"
         }
       ],
       "receipt_ids": [
-        "20261203T202056Z:ohlcv_1h_BTC",
+        "20261204T084347Z:ohlcv_1h_BTC",
         "20261203T144722Z:liquidations_crypto",
         "20261203T144722Z:derivs_pairs_BTC"
       ]
@@ -2889,53 +3035,53 @@
       {
         "exchange_name": "DigiFinex",
         "market_pair_symbol": "BTC/USDT",
-        "open_interest": 9457375505.81,
-        "volume_24h": 31975855173.13,
-        "funding_rate": 0.00021,
-        "index_basis": 0.00071578727041
-      },
-      {
-        "exchange_name": "BTCC",
-        "market_pair_symbol": "BTC/USDT",
-        "open_interest": 6411064683.83,
-        "volume_24h": 15184920875.13,
-        "funding_rate": 6e-05,
-        "index_basis": 7.299371101e-05
-      },
-      {
-        "exchange_name": "Binance",
-        "market_pair_symbol": "BTC/USDT",
-        "open_interest": 6329603439.42,
-        "volume_24h": 48001732247.07,
-        "funding_rate": 6.158e-05,
-        "index_basis": 0.00011474368285
+        "open_interest": 9324453906.58,
+        "volume_24h": 34756105026.29,
+        "funding_rate": 0.00014,
+        "index_basis": 0.00023405043251
       },
       {
         "exchange_name": "BKG",
         "market_pair_symbol": "BTC/USDT",
-        "open_interest": 6208632065.85,
-        "volume_24h": 13392493485.5,
-        "funding_rate": 6.5e-05,
-        "index_basis": -0.00091408443613
+        "open_interest": 6885078967.0,
+        "volume_24h": 14221508975.33,
+        "funding_rate": -1e-05,
+        "index_basis": -0.00013034900664
+      },
+      {
+        "exchange_name": "BTCC",
+        "market_pair_symbol": "BTC/USDT",
+        "open_interest": 6199491538.24,
+        "volume_24h": 15225317249.44,
+        "funding_rate": 3e-05,
+        "index_basis": -0.0001283791525
+      },
+      {
+        "exchange_name": "Binance",
+        "market_pair_symbol": "BTC/USDT",
+        "open_interest": 6186625159.59,
+        "volume_24h": 51288097815.83,
+        "funding_rate": 1.01e-05,
+        "index_basis": -0.00038441932844
       },
       {
         "exchange_name": "FameEX",
         "market_pair_symbol": "BTC/USDT",
-        "open_interest": 5152888216.05,
-        "volume_24h": 8190565931.89,
-        "funding_rate": 5.43e-06,
-        "index_basis": 0.00421773634265
+        "open_interest": 5152896197.23,
+        "volume_24h": 8393761080.61,
+        "funding_rate": 1.198e-05,
+        "index_basis": -0.00237219767815
       },
       {
         "exchange_name": "Deepcoin",
         "market_pair_symbol": "BTC/USDT",
-        "open_interest": 4684795482.6,
-        "volume_24h": 1608892304.52,
-        "funding_rate": 0.0001678,
-        "index_basis": 0.00243073101113
+        "open_interest": 4454426594.22,
+        "volume_24h": 5311284032.07,
+        "funding_rate": 0.00013466,
+        "index_basis": 0.00163537212076
       }
     ],
-    "venue_receipt_id": "20261203T202056Z:derivs_pairs_BTC"
+    "venue_receipt_id": "20261204T084347Z:derivs_pairs_BTC"
   },
   {
     "event_id": "BTC_20261203T125500",
@@ -2953,14 +3099,14 @@
     "wick_ratio": 0.31927431951500534,
     "recovery_by_window": {
       "6": 1.0,
-      "12": null,
+      "12": 1.0,
       "24": null,
       "1": 0.9969
     },
     "recovery_fraction_detail": {
       "6": "$4,203.36 / $1,668.22 = 100.0% (peak rebound $54,988.78 from $50,785.41)",
-      "12": "pending (7.1h elapsed; need 12h)",
-      "24": "pending (7.1h elapsed; need 24h)"
+      "12": "$4,203.36 / $1,668.22 = 100.0% (peak rebound $54,988.78 from $50,785.41)",
+      "24": "pending (19.1h elapsed; need 24h)"
     },
     "candles": [
       {
@@ -3133,11 +3279,11 @@
           "metric": "6h Recovery / Wick",
           "value": "$4,203.36 / $1,668.22 = 100.0% (peak rebound $54,988.78 from $50,785.41) | wick 32%",
           "interpretation": "Post-trough retracement division and intrabar rebound ratio",
-          "receipt_id": "20261203T202056Z:ohlcv_1h_BTC"
+          "receipt_id": "20261204T084347Z:ohlcv_1h_BTC"
         }
       ],
       "receipt_ids": [
-        "20261203T202056Z:ohlcv_1h_BTC",
+        "20261204T084347Z:ohlcv_1h_BTC",
         "20261203T144722Z:liquidations_crypto",
         "20261203T144722Z:derivs_pairs_BTC"
       ]
@@ -3146,53 +3292,53 @@
       {
         "exchange_name": "DigiFinex",
         "market_pair_symbol": "BTC/USDT",
-        "open_interest": 9457375505.81,
-        "volume_24h": 31975855173.13,
-        "funding_rate": 0.00021,
-        "index_basis": 0.00071578727041
-      },
-      {
-        "exchange_name": "BTCC",
-        "market_pair_symbol": "BTC/USDT",
-        "open_interest": 6411064683.83,
-        "volume_24h": 15184920875.13,
-        "funding_rate": 6e-05,
-        "index_basis": 7.299371101e-05
-      },
-      {
-        "exchange_name": "Binance",
-        "market_pair_symbol": "BTC/USDT",
-        "open_interest": 6329603439.42,
-        "volume_24h": 48001732247.07,
-        "funding_rate": 6.158e-05,
-        "index_basis": 0.00011474368285
+        "open_interest": 9324453906.58,
+        "volume_24h": 34756105026.29,
+        "funding_rate": 0.00014,
+        "index_basis": 0.00023405043251
       },
       {
         "exchange_name": "BKG",
         "market_pair_symbol": "BTC/USDT",
-        "open_interest": 6208632065.85,
-        "volume_24h": 13392493485.5,
-        "funding_rate": 6.5e-05,
-        "index_basis": -0.00091408443613
+        "open_interest": 6885078967.0,
+        "volume_24h": 14221508975.33,
+        "funding_rate": -1e-05,
+        "index_basis": -0.00013034900664
+      },
+      {
+        "exchange_name": "BTCC",
+        "market_pair_symbol": "BTC/USDT",
+        "open_interest": 6199491538.24,
+        "volume_24h": 15225317249.44,
+        "funding_rate": 3e-05,
+        "index_basis": -0.0001283791525
+      },
+      {
+        "exchange_name": "Binance",
+        "market_pair_symbol": "BTC/USDT",
+        "open_interest": 6186625159.59,
+        "volume_24h": 51288097815.83,
+        "funding_rate": 1.01e-05,
+        "index_basis": -0.00038441932844
       },
       {
         "exchange_name": "FameEX",
         "market_pair_symbol": "BTC/USDT",
-        "open_interest": 5152888216.05,
-        "volume_24h": 8190565931.89,
-        "funding_rate": 5.43e-06,
-        "index_basis": 0.00421773634265
+        "open_interest": 5152896197.23,
+        "volume_24h": 8393761080.61,
+        "funding_rate": 1.198e-05,
+        "index_basis": -0.00237219767815
       },
       {
         "exchange_name": "Deepcoin",
         "market_pair_symbol": "BTC/USDT",
-        "open_interest": 4684795482.6,
-        "volume_24h": 1608892304.52,
-        "funding_rate": 0.0001678,
-        "index_basis": 0.00243073101113
+        "open_interest": 4454426594.22,
+        "volume_24h": 5311284032.07,
+        "funding_rate": 0.00013466,
+        "index_basis": 0.00163537212076
       }
     ],
-    "venue_receipt_id": "20261203T202056Z:derivs_pairs_BTC"
+    "venue_receipt_id": "20261204T084347Z:derivs_pairs_BTC"
   },
   {
     "event_id": "HYPE_20261203T125500",
@@ -3210,14 +3356,14 @@
     "wick_ratio": 0.06413255060951065,
     "recovery_by_window": {
       "6": 1.0,
-      "12": null,
+      "12": 1.0,
       "24": null,
       "1": 1.0
     },
     "recovery_fraction_detail": {
       "6": "$9.02 / $1.86 = 100.0% (peak rebound $66.23 from $57.21)",
-      "12": "pending (7.1h elapsed; need 12h)",
-      "24": "pending (7.1h elapsed; need 24h)"
+      "12": "$9.42 / $1.86 = 100.0% (peak rebound $66.64 from $57.21)",
+      "24": "pending (19.1h elapsed; need 24h)"
     },
     "candles": [
       {
@@ -3390,11 +3536,11 @@
           "metric": "6h Recovery / Wick",
           "value": "$9.02 / $1.86 = 100.0% (peak rebound $66.23 from $57.21) | wick 6%",
           "interpretation": "Post-trough retracement division and intrabar rebound ratio",
-          "receipt_id": "20261203T202056Z:ohlcv_1h_HYPE"
+          "receipt_id": "20261204T084347Z:ohlcv_1h_HYPE"
         }
       ],
       "receipt_ids": [
-        "20261203T202056Z:ohlcv_1h_HYPE",
+        "20261204T084347Z:ohlcv_1h_HYPE",
         "20261203T144722Z:liquidations_crypto",
         "20261203T144722Z:derivs_pairs_HYPE"
       ]
@@ -3403,52 +3549,297 @@
       {
         "exchange_name": "Hyperliquid",
         "market_pair_symbol": "HYPE/USDC",
-        "open_interest": 582786792.31,
-        "volume_24h": 1294922378.43,
+        "open_interest": 575857350.6,
+        "volume_24h": 1240034049.92,
         "funding_rate": 1.25e-05,
-        "index_basis": 0.00290451323261
+        "index_basis": -0.00626051355155
       },
       {
         "exchange_name": "Cofinex",
         "market_pair_symbol": "HYPE/USDT",
-        "open_interest": 424598519.29,
-        "volume_24h": 56344495.16,
+        "open_interest": 387600292.59,
+        "volume_24h": 50261681.46,
         "funding_rate": 5e-05,
-        "index_basis": 0.00045415820826
+        "index_basis": 0.00094816393654
       },
       {
         "exchange_name": "Gate",
         "market_pair_symbol": "HYPE/USDT",
-        "open_interest": 372115018.06,
-        "volume_24h": 100498912.33,
+        "open_interest": 369255919.67,
+        "volume_24h": 141535524.79,
         "funding_rate": 5e-05,
-        "index_basis": 2.663921289e-05
+        "index_basis": 0.0006893217303
       },
       {
         "exchange_name": "Binance",
         "market_pair_symbol": "HYPE/USDT",
-        "open_interest": 311498108.47,
-        "volume_24h": 1533925237.45,
+        "open_interest": 307880891.95,
+        "volume_24h": 1545723618.98,
         "funding_rate": 5e-05,
-        "index_basis": -0.00038436492982
+        "index_basis": 0.00024032290433
       },
       {
         "exchange_name": "BKG",
         "market_pair_symbol": "HYPE/USDT",
-        "open_interest": 295380850.82,
-        "volume_24h": 460754203.36,
+        "open_interest": 302088234.89,
+        "volume_24h": 448516207.73,
         "funding_rate": -5e-05,
-        "index_basis": -0.0008418669574
+        "index_basis": -9.628305026e-05
       },
       {
         "exchange_name": "OrangeX",
         "market_pair_symbol": "HYPE/USDT",
-        "open_interest": 229259424.71,
-        "volume_24h": 704807852.04,
+        "open_interest": 262946534.03,
+        "volume_24h": 756396069.2,
         "funding_rate": 0.0001,
-        "index_basis": -0.00039200562261
+        "index_basis": -0.0006040791994
       }
     ],
-    "venue_receipt_id": "20261203T202056Z:derivs_pairs_HYPE"
+    "venue_receipt_id": "20261204T084347Z:derivs_pairs_HYPE"
+  },
+  {
+    "event_id": "ZEC_20261204T025400",
+    "crypto_id": 1437,
+    "symbol": "ZEC",
+    "threshold_pct": 3.0,
+    "t_start": "2026-12-04T02:00:00.000Z",
+    "t_trough": "2026-12-04T02:54:00.000Z",
+    "t_end": "2026-12-04T02:59:59.999Z",
+    "peak_price": 955.711525,
+    "trough_price": 926.440481,
+    "close_price": 931.356686,
+    "drawdown_pct": 3.06,
+    "volume_24h_at_trough": 2801343117.96,
+    "wick_ratio": 0.16795452503512645,
+    "recovery_by_window": {
+      "6": null,
+      "12": null,
+      "24": null,
+      "1": 0.0
+    },
+    "recovery_fraction_detail": {
+      "6": "pending (5.1h elapsed; need 6h)",
+      "12": "pending (5.1h elapsed; need 12h)",
+      "24": "pending (5.1h elapsed; need 24h)"
+    },
+    "candles": [
+      {
+        "t_open": "2026-12-03T23:00:00.000Z",
+        "t_close": "2026-12-03T23:59:59.999Z",
+        "open": 957.4877507502821,
+        "high": 958.6166034265967,
+        "low": 936.9101971703974,
+        "close": 943.501060004845,
+        "volume_24h": 2668506216.67,
+        "market_cap": 16032728514.27,
+        "t_high": "2026-12-03T23:01:00.000Z",
+        "t_low": "2026-12-03T23:24:00.000Z"
+      },
+      {
+        "t_open": "2026-12-04T00:00:00.000Z",
+        "t_close": "2026-12-04T00:59:59.999Z",
+        "open": 943.501060004845,
+        "high": 957.8538329266792,
+        "low": 934.9056502294893,
+        "close": 947.1355585400541,
+        "volume_24h": 2705455973.26,
+        "market_cap": 16104673454.78,
+        "t_high": "2026-12-04T00:45:00.000Z",
+        "t_low": "2026-12-04T00:21:00.000Z"
+      },
+      {
+        "t_open": "2026-12-04T01:00:00.000Z",
+        "t_close": "2026-12-04T01:59:59.999Z",
+        "open": 947.1355585400541,
+        "high": 963.5985097226784,
+        "low": 944.6973587141133,
+        "close": 955.7115253316239,
+        "volume_24h": 2756520089.52,
+        "market_cap": 16291428326.09,
+        "t_high": "2026-12-04T01:12:00.000Z",
+        "t_low": "2026-12-04T01:06:00.000Z"
+      },
+      {
+        "t_open": "2026-12-04T02:00:00.000Z",
+        "t_close": "2026-12-04T02:59:59.999Z",
+        "open": 955.7115253316239,
+        "high": 955.7115253316239,
+        "low": 926.4404812239964,
+        "close": 931.3566855343752,
+        "volume_24h": 2801343117.96,
+        "market_cap": 15822600596.14,
+        "t_high": "2026-12-04T02:00:00.000Z",
+        "t_low": "2026-12-04T02:54:00.000Z"
+      },
+      {
+        "t_open": "2026-12-04T03:00:00.000Z",
+        "t_close": "2026-12-04T03:59:59.999Z",
+        "open": 931.3566855343752,
+        "high": 933.5798619165529,
+        "low": 911.4430923734844,
+        "close": 913.2194873373646,
+        "volume_24h": 2830550999.21,
+        "market_cap": 15531693239.38,
+        "t_high": "2026-12-04T03:06:00.000Z",
+        "t_low": "2026-12-04T03:51:00.000Z"
+      },
+      {
+        "t_open": "2026-12-04T04:00:00.000Z",
+        "t_close": "2026-12-04T04:59:59.999Z",
+        "open": 913.2194873373646,
+        "high": 917.0816902869764,
+        "low": 906.2068742335518,
+        "close": 911.6647262246938,
+        "volume_24h": 2838250933.36,
+        "market_cap": 15508371035.02,
+        "t_high": "2026-12-04T04:06:00.000Z",
+        "t_low": "2026-12-04T04:23:00.000Z"
+      },
+      {
+        "t_open": "2026-12-04T05:00:00.000Z",
+        "t_close": "2026-12-04T05:59:59.999Z",
+        "open": 911.6647262246938,
+        "high": 911.664947788838,
+        "low": 889.2217129412905,
+        "close": 890.9101666780795,
+        "volume_24h": 2790416181.93,
+        "market_cap": 15128506474.38,
+        "t_high": "2026-12-04T05:00:00.000Z",
+        "t_low": "2026-12-04T05:57:00.000Z"
+      },
+      {
+        "t_open": "2026-12-04T06:00:00.000Z",
+        "t_close": "2026-12-04T06:59:59.999Z",
+        "open": 890.9101666780795,
+        "high": 920.6863736814871,
+        "low": 890.9101666780795,
+        "close": 904.3283152132333,
+        "volume_24h": 2778810587.34,
+        "market_cap": 15356391510.07,
+        "t_high": "2026-12-04T06:47:00.000Z",
+        "t_low": "2026-12-04T06:00:00.000Z"
+      },
+      {
+        "t_open": "2026-12-04T07:00:00.000Z",
+        "t_close": "2026-12-04T07:59:59.999Z",
+        "open": 904.3283152132333,
+        "high": 908.759886700289,
+        "low": 899.3002958210376,
+        "close": 906.2725105384632,
+        "volume_24h": 2723078064.02,
+        "market_cap": 15410678050.11,
+        "t_high": "2026-12-04T07:58:00.000Z",
+        "t_low": "2026-12-04T07:03:00.000Z"
+      }
+    ],
+    "features": {
+      "snapshot_captured_at": "2026-12-04T08:43:47.433057+00:00",
+      "snapshot_lag_hours": 5.83,
+      "liq_window_used": "24h",
+      "long_liq_usd": 19828846.3,
+      "short_liq_usd": 34283024.38,
+      "total_liq_usd": 54111870.68,
+      "long_share": 0.3664,
+      "liq_share_of_vol": 0.0071,
+      "total_open_interest": 9038784171.22,
+      "oi_change_pct": 4.8,
+      "funding_rate": 7.241883804986211e-05,
+      "index_basis": 8.234995006e-05,
+      "wick_ratio": 0.168,
+      "recovery_1h": 0.0,
+      "receipt_ids": [
+        "20261204T084347Z:liquidations_crypto",
+        "20261204T084347Z:derivs_pairs_ZEC"
+      ],
+      "missing_reasons": []
+    },
+    "verdict": {
+      "event_id": "ZEC_20261204T025400",
+      "verdict": "SPOT-LED SELLING",
+      "rule_triggered": "liq_vol_share (0.71% < 1.50%) or balanced/low long dominance (36.6%)",
+      "headline": "Voluntary/spot-driven selloff: 24h long liquidations were 0.71% of volume and price did not snap back as a thin-book wick.",
+      "evidence_rows": [
+        {
+          "metric": "Long Liquidations (24h)",
+          "value": "$19.83M / $54.11M (36.6% longs)",
+          "interpretation": "Liquidations were not heavily one-sided toward longs",
+          "receipt_id": "20261204T084347Z:liquidations_crypto"
+        },
+        {
+          "metric": "Liquidation / Volume (24h)",
+          "value": "0.71% (24h vol $2.80B)",
+          "interpretation": "Modest forced-selling share; spot/discretionary flow dominated",
+          "receipt_id": "20261204T084347Z:liquidations_crypto"
+        },
+        {
+          "metric": "Perps OI & Funding",
+          "value": "$9.04B (+4.80% \u0394OI), funding +0.0072%",
+          "interpretation": "Volume-weighted perpetual positioning across CMC-tracked venues",
+          "receipt_id": "20261204T084347Z:derivs_pairs_ZEC"
+        },
+        {
+          "metric": "6h Recovery / Wick",
+          "value": "pending (5.1h elapsed; need 6h) | wick 17%",
+          "interpretation": "Post-trough retracement division and intrabar rebound ratio",
+          "receipt_id": "20261204T084347Z:ohlcv_1h_ZEC"
+        }
+      ],
+      "receipt_ids": [
+        "20261204T084347Z:ohlcv_1h_ZEC",
+        "20261204T084347Z:liquidations_crypto",
+        "20261204T084347Z:derivs_pairs_ZEC"
+      ]
+    },
+    "top_venues": [
+      {
+        "exchange_name": "Cofinex",
+        "market_pair_symbol": "ZEC/USDT",
+        "open_interest": 4575836544.21,
+        "volume_24h": 168334721.97,
+        "funding_rate": 9.9e-05,
+        "index_basis": 0.00146294135145
+      },
+      {
+        "exchange_name": "BKG",
+        "market_pair_symbol": "ZEC/USDT",
+        "open_interest": 979072791.86,
+        "volume_24h": 1458830694.21,
+        "funding_rate": -0.0001,
+        "index_basis": 1.896022251e-05
+      },
+      {
+        "exchange_name": "OrangeX",
+        "market_pair_symbol": "ZEC/USDT",
+        "open_interest": 526794423.59,
+        "volume_24h": 1468656242.62,
+        "funding_rate": 0.000101,
+        "index_basis": -0.00049071577242
+      },
+      {
+        "exchange_name": "Binance",
+        "market_pair_symbol": "ZEC/USDT",
+        "open_interest": 458207317.5,
+        "volume_24h": 4828502032.05,
+        "funding_rate": 0.0001,
+        "index_basis": -0.00017492103313
+      },
+      {
+        "exchange_name": "AEGET",
+        "market_pair_symbol": "ZEC/USDT",
+        "open_interest": 432211939.52,
+        "volume_24h": 426423118.0,
+        "funding_rate": 0.0,
+        "index_basis": -0.00032660289386
+      },
+      {
+        "exchange_name": "ASTX",
+        "market_pair_symbol": "ZEC/USDT",
+        "open_interest": 305143272.93,
+        "volume_24h": 429362905.52,
+        "funding_rate": 0.0,
+        "index_basis": -0.0002698379684
+      }
+    ],
+    "venue_receipt_id": "20261204T084347Z:derivs_pairs_ZEC"
   }
 ]
