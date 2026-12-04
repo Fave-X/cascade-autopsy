@@ -15,7 +15,7 @@ Built for **Build with CMC: API Hackathon, Round 2** · Track: **Markets & Tradi
 
 ## Empirical Base-Rate Study + Live Snapshot Findings
 
-Using **CoinMarketCap Startup-tier historical hourly OHLCV** (`110` top non-stablecoin assets, `75,888` total hourly candles across `30` days) merged with **5 live derivatives & liquidation snapshots** (`data/snapshots/`), **Cascade Autopsy** evaluates **`266` hourly dump events** (`54` temporally aligned within `<= 4.25h` post-trough):
+Using **CoinMarketCap Startup-tier historical hourly OHLCV** (`110` top non-stablecoin assets, `75,938` total hourly candles across `30` days) merged with **6 live derivatives & liquidation snapshots** (`data/snapshots/`), **Cascade Autopsy** evaluates **`267` hourly dump events** (`55` temporally aligned within `<= 4.25h` post-trough):
 
 * **Headline Finding (n = 238 evaluated `>= 5%` hourly dumps across 110 assets):** **`47.9%` fully retraced within 24h** (median **`97.5%`** recovered).
 * **Candle-Structure Split:** Rebound-wick dumps (`lower_wick >= 35%`, `n = 42`) fully retraced **`81.0%`** within 24h (median **`100.0%`**) — nearly **2x** sustained-body selloffs (`lower_wick < 35%`, `n = 196`), which fully retraced **`40.8%`** (median **`84.0%`**).

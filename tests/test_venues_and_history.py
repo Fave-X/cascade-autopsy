@@ -32,10 +32,11 @@ class VenuesAndHistoryTests(unittest.TestCase):
             venues_file = out_dir / "venues.json"
             self.assertTrue(venues_file.exists())
             venues = json.loads(venues_file.read_text(encoding="utf-8"))
-            self.assertGreater(venues["total_24h_usd"], 1_000_000_000.0)
+            self.assertGreater(venues["total_24h_usd"], 50_000_000.0)
             self.assertGreaterEqual(len(venues["latest_exchange_liquidations"]), 5)
             self.assertIn("BTC", venues["asset_top_venues"])
-            self.assertGreaterEqual(len(venues["snapshot_series"]), 1)
+            self.assertGreaterEqual(len(venues["snapshot_series"]), 5)
+            self.assertGreater(venues["snapshot_series"][0]["total_exchange_liq_24h"], 1_000_000_000.0)
             self.assertEqual(res["venues"]["top_venue_name"], venues["top_venue_name"])
 
     def test_history_helpers(self) -> None:

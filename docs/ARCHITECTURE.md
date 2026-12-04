@@ -125,7 +125,7 @@ else                                           -> SPOT-LED SELLING
 - Output: verdict + alignment confidence (`ALIGNED_1H`, `ALIGNED_4H`, `ALIGNED_24H`, `LOOKAHEAD_BLOCKED`) + `oi_corroboration` + `surge_bound_note` + evidence rows + SHA-256 receipts.
 
 **Base-rate study (`engine/base_rate.py`)**
-- Replays detector + recovery over all Startup historical hourly OHLCV + snapshot candles (`75,888` candles across `110` assets, `266` detected dumps).
+- Replays detector + recovery over all Startup historical hourly OHLCV + snapshot candles (`75,938` candles across `110` assets, `267` detected dumps).
 - Headline finding: *"47.9% of >=5% hourly dumps fully retraced within 24h (median 97.5% recovered, n=238 across 110 assets)."*
 - Candle-structure split: *"Rebound-wick dumps (`>=35%` lower wick, n=42) fully retraced `81.0%` within 24h vs `40.8%` for sustained-body dumps (n=196)."*
 - Exports sensitivity across `X ∈ {3, 5, 8}%` and `N ∈ {6, 12, 24, 48}h`, plus `points_3d` and `dip_profiles` for the Dip-Buyer Stress Check simulator.
