@@ -12,6 +12,7 @@ export default function MethodPage({ baseRate, meta, events = [] }) {
 
   const [domPct, setDomPct] = useState(defaultDom)
   const [liqSharePct, setLiqSharePct] = useState(defaultLiqShare)
+  const [showAllChips, setShowAllChips] = useState(false)
 
   const simulated = useMemo(() => {
     const counts = { 'LEVERAGE FLUSH': 0, 'SPOT-LED SELLING': 0, 'THIN-BOOK WICK': 0, INCOMPLETE: 0 }
@@ -142,10 +143,19 @@ export default function MethodPage({ baseRate, meta, events = [] }) {
           <span className="badge badge-spot">SPOT-LED: {simulated.counts['SPOT-LED SELLING']}</span>
           <span className="badge badge-wick">WICK: {simulated.counts['THIN-BOOK WICK']}</span>
           <span className="badge badge-incomplete">INCOMPLETE: {simulated.counts.INCOMPLETE}</span>
+          <button
+            type="button"
+            className="btn btn-sm"
+            onClick={() => setShowAllChips((v) => !v)}
+          >
+            {showAllChips
+              ? 'Time-Aligned Only'
+              : `Show All (+${simulated.counts.INCOMPLETE} Incomplete)`}
+          </button>
         </div>
 
         <div className="lab-chips">
-          {simulated.rows.map((r) => (
+          {(showAllChips ? simulated.rows : simulated.rows.filter((r) => r.orig !== 'INCOMPLETE')).map((r) => (
             <a
               key={r.event_id}
               href={`#/event/${encodeURIComponent(r.event_id)}`}
@@ -202,8 +212,11 @@ export default function MethodPage({ baseRate, meta, events = [] }) {
             backfilled historically. We run an hourly GitHub Actions snapshotter so live attribution accrues forward.
           </li>
           <li>
-            <strong>Hourly candle volume normalization:</strong> CMC v5 1h OHLCV rows return rolling 24h volume in index 4;
-            window volume is normalized as <code>(volume_24h / 24) * window_hours</code>.
+            <strong>Hourly candle volume normalization &amp; 3x surge bound:</strong> CMC v5 1h OHLCV rows return rolling
+            24h volume in index 4; baseline window volume is normalized as <code>(volume_24h / 24) * window_hours</code>.
+            Because real panic candles trade above average volume, each verdict also checks a conservative{' '}
+            <code>3x</code> crash-volume surge lower bound (<code>liq_share_3x_surge</code>) and tags events{' '}
+            <code>SURGE-ROBUST</code> or <code>VOLUME-SENSITIVE</code>.
           </li>
           <li>
             <strong>Rally-candle exclusion:</strong> Using CMC v5 <code>t_high</code> and <code>t_low</code>, green

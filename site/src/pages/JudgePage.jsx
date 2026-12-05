@@ -9,12 +9,18 @@ cd cascade-autopsy
 python -m unittest discover -s tests -v
 python build_site_data.py`
 
+const MAJOR_PRIORITY = [
+  'BTC', 'ETH', 'SOL', 'BNB', 'XRP', 'ALGO', 'ADA', 'AVAX',
+  'SUI', 'NEAR', 'HYPE', 'DOGE', 'LINK', 'LTC',
+]
+
 export default function JudgePage({ events, baseRate, meta, onOpenReceipt }) {
   const [copied, setCopied] = useState(false)
 
+  const flushEvents = events.filter((e) => e.verdict.verdict === 'LEVERAGE FLUSH')
   const flagship =
-    events.find((e) => e.symbol === 'BTC' && e.verdict.verdict === 'LEVERAGE FLUSH') ||
-    events.find((e) => e.verdict.verdict === 'LEVERAGE FLUSH') ||
+    MAJOR_PRIORITY.map((sym) => flushEvents.find((e) => e.symbol === sym)).find(Boolean) ||
+    flushEvents[0] ||
     events[0]
 
   const contrast =

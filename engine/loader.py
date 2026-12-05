@@ -331,6 +331,12 @@ def load_snapshot_file(
     )
 
 
+STABLE_SYMBOLS = {
+    "USDT", "USDC", "DAI", "FDUSD", "USDE", "TUSD", "PYUSD", "USDS", "USD1",
+    "EURC", "FRAX", "CRVUSD", "GHO", "USDD", "RLUSD", "USDG", "U", "USD0", "USDF", "BFUSD",
+}
+
+
 def load_dataset(data_dir: Path, root: Path | None = None) -> LoadedDataset:
     """Load all snapshots and Startup historical OHLCV files into merged domain series."""
     fallback_oi = _load_fallback_probe_oi(root)
@@ -398,6 +404,7 @@ def load_dataset(data_dir: Path, root: Path | None = None) -> LoadedDataset:
     final_candles = {
         sym: sorted(by_time.values(), key=lambda c: c.t_open)
         for sym, by_time in merged_candles.items()
+        if sym not in STABLE_SYMBOLS
     }
     return LoadedDataset(
         snapshots=snapshots,

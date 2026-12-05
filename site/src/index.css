@@ -1062,6 +1062,18 @@ h3 {
 }
 
 /* Footer */
+.intro-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.85rem;
+}
+
+@media (max-width: 820px) {
+  .intro-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
 .footer {
   border-top: 1.5px solid var(--rule-strong);
   padding-block: 1.15rem;

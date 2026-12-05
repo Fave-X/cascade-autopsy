@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T23:17:08.434936+00:00",
+  "generated_at": "2026-12-05T00:50:24.082881+00:00",
   "snapshot_count": 6,
   "snapshots": [
     "2026-12-03T14:47:22.956804+00:00",
@@ -88,7 +88,6 @@
     "QNT",
     "RAY",
     "RENDER",
-    "RLUSD",
     "SEI",
     "SENT",
     "SHIB",
@@ -214,7 +213,7 @@
     "ZEC",
     "ZRO"
   ],
-  "total_hourly_candles": 75938,
+  "total_hourly_candles": 75914,
   "history_candle_count": 75864,
   "total_credits_used": 928,
   "event_count": 267,

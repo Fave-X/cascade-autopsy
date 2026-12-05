@@ -48,7 +48,7 @@ export default function HomePage({ events, baseRate, meta, venues, onOpenReceipt
       >
         <div className="hero-top">
           <div>
-            <p className="eyebrow">ARCHIVAL QUANT DOSSIER · VOL. II · MARKETS &amp; TRADING TOOLS</p>
+            <p className="eyebrow">CRYPTO CRASH FORENSICS · MARKETS &amp; TRADING TOOLS</p>
             <h1>
               Was that dump forced leverage, or <em className="serif-em">voluntary</em> selling?
             </h1>
@@ -69,6 +69,31 @@ export default function HomePage({ events, baseRate, meta, venues, onOpenReceipt
         </div>
       </motion.section>
 
+      <section className="intro-grid" aria-label="Project overview">
+        <div className="mini-card intro-card">
+          <span className="kpi-label">The Problem</span>
+          <p className="muted small" style={{ margin: '0.35rem 0 0' }}>
+            When crypto dumps 5%+ in an hour, traders can&apos;t tell whether it&apos;s forced perp liquidations
+            (often mean-reverting) or voluntary spot selling (often continues lower).
+          </p>
+        </div>
+        <div className="mini-card intro-card">
+          <span className="kpi-label">How We Solve It</span>
+          <p className="muted small" style={{ margin: '0.35rem 0 0' }}>
+            Every crash is deterministically classified (<strong>Flush</strong>, <strong>Spot-Led</strong>,{' '}
+            <strong>Thin-Book Wick</strong>, or <strong>Incomplete</strong>) from CoinMarketCap OHLCV, liquidations,
+            and OI with SHA-256 receipts.
+          </p>
+        </div>
+        <div className="mini-card intro-card">
+          <span className="kpi-label">How to Use It</span>
+          <p className="muted small" style={{ margin: '0.35rem 0 0' }}>
+            Test your dip strategy in the <strong>Stress Check</strong> below, click <strong>Open</strong> on any crash
+            in the ledger for receipts, or open <strong>Judge 60s Tour</strong>.
+          </p>
+        </div>
+      </section>
+
       <section className="kpi-grid">
         <SpotlightCard className="kpi-card" delay={0.03}>
           <span className="kpi-label">Hourly Candles Audited</span>
@@ -84,7 +109,8 @@ export default function HomePage({ events, baseRate, meta, venues, onOpenReceipt
             <AnimatedCounter value={meta?.aligned_event_count || 0} />
           </strong>
           <span className="kpi-sub">
-            {counts['LEVERAGE FLUSH']} Flush · {counts['SPOT-LED SELLING']} Spot-Led (&le;4.25h lag)
+            {counts['LEVERAGE FLUSH']} Flush · {counts['SPOT-LED SELLING']} Spot-Led · {counts['THIN-BOOK WICK']} Wick
+            (&le;4.25h lag)
           </span>
         </SpotlightCard>
 
@@ -159,7 +185,11 @@ export default function HomePage({ events, baseRate, meta, venues, onOpenReceipt
             <select
               aria-label="Filter verdict"
               value={verdictFilter}
-              onChange={(e) => setVerdictFilter(e.target.value)}
+              onChange={(e) => {
+                const val = e.target.value
+                setVerdictFilter(val)
+                if (val === 'INCOMPLETE') setScopeMode('all')
+              }}
             >
               <option value="all">All Verdicts</option>
               <option value="LEVERAGE FLUSH">LEVERAGE FLUSH</option>
@@ -198,7 +228,8 @@ export default function HomePage({ events, baseRate, meta, venues, onOpenReceipt
               {filtered.map((ev) => {
                 const vm = verdictMeta(ev.verdict.verdict)
                 const f = ev.features
-                const rec24 = ev.recovery_by_window?.['24'] ?? ev.recovery_by_window?.['6']
+                const rec24 = ev.recovery_by_window?.['24']
+                const rec6 = ev.recovery_by_window?.['6']
                 const firstRid = ev.verdict.receipt_ids?.[0]
                 return (
                   <tr key={ev.event_id}>
@@ -239,7 +270,11 @@ export default function HomePage({ events, baseRate, meta, venues, onOpenReceipt
                       )}
                     </td>
                     <td className="mono">
-                      {rec24 != null ? `${(rec24 * 100).toFixed(1)}%` : 'Pending'}
+                      {rec24 != null
+                        ? `${(rec24 * 100).toFixed(1)}%`
+                        : rec6 != null
+                          ? `${(rec6 * 100).toFixed(1)}% (6h)`
+                          : 'Pending'}
                     </td>
                     <td>
                       <div className="row-actions">

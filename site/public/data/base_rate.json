@@ -1,6 +1,6 @@
 {
-  "headline": "47.9% of >=5% hourly dumps fully retraced within 24h (median 97.5% recovered, n=238 across 110 assets).",
-  "scope_note": "Computed across 75,938 CMC v5 hourly OHLCV candles covering 110 top non-stablecoin assets (zero look-ahead).",
+  "headline": "47.9% of >=5% hourly dumps fully retraced within 24h (median 97.5% recovered, n=238 across 109 assets).",
+  "scope_note": "Computed across 75,914 CMC v5 hourly OHLCV candles covering 109 top non-stablecoin assets (zero look-ahead).",
   "grid": [
     {
       "threshold_pct": 3.0,

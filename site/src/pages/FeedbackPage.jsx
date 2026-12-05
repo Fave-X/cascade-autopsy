@@ -5,7 +5,7 @@ const FINDINGS = [
   {
     title: '1. Exchange liquidation feed anomaly: Bitfinex reports 24h liquidations exceeding 100% of its reported Open Interest',
     detail:
-      'Cross-checking /v5/derivatives/liquidations/exchange/list/latest against /v5/exchange/derivatives/list revealed Bitfinex reporting $1.28B in 24h liquidations (99.998% longs, $22k shorts — 61% higher than Binance\'s $793M) despite exceeding 100% of its reported perp Open Interest. Cascade Autopsy automatically flags this venue as FEED ANOMALY.',
+      'On Dec 3, 2026, cross-checking /v5/derivatives/liquidations/exchange/list/latest against /v5/exchange/derivatives/list revealed Bitfinex reporting $1.28B in 24h liquidations (99.998% longs, $22k shorts — 61% higher than Binance\'s $793M), and $119M–$496M across Dec 4 snapshots while exceeding 100% of its reported OI or absent from CMC\'s top-100 derivatives exchanges by OI. Cascade Autopsy automatically flags this venue as FEED ANOMALY.',
     curl: 'curl -sS -H "X-CMC_PRO_API_KEY: $CMC_API_KEY" "https://pro-api.coinmarketcap.com/v5/derivatives/liquidations/exchange/list/latest"',
   },
   {

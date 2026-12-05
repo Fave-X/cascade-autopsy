@@ -50,7 +50,10 @@ def main() -> None:
 
     listings = get(key, "/v1/cryptocurrency/listings/latest", {"limit": str(args.top + 5)})
     snap["calls"]["listings"] = listings
-    stable = {"USDT", "USDC", "DAI", "FDUSD", "USDE", "TUSD", "PYUSD", "USDS", "USD1"}
+    stable = {
+        "USDT", "USDC", "DAI", "FDUSD", "USDE", "TUSD", "PYUSD", "USDS", "USD1",
+        "EURC", "FRAX", "CRVUSD", "GHO", "USDD", "RLUSD", "USDG", "U", "USD0", "USDF", "BFUSD",
+    }
     assets = [a for a in ((listings["response"] or {}).get("data") or []) if a["symbol"] not in stable][: args.top]
     snap["assets"] = [{"id": a["id"], "symbol": a["symbol"]} for a in assets]
 

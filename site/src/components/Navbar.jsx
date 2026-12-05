@@ -15,7 +15,6 @@ export default function Navbar({ hash, meta }) {
         <a href="#/" className="brand">
           <Activity size={18} className="brand-icon" />
           <span>CASCADE AUTOPSY</span>
-          <span className="brand-tag">#BuildwithCMC</span>
         </a>
 
         <nav className="nav-links" aria-label="Main navigation">

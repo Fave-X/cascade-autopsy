@@ -149,8 +149,8 @@ export default function DipStressSimulator({ dipProfiles = {} }) {
 
         <div className="mini-card">
           <span className="kpi-label">Worst 24h Tail Outcome</span>
-          <strong className="kpi-value mono text-flush">
-            -${Math.abs(Math.round(result.worstPnl)).toLocaleString()}
+          <strong className={`kpi-value mono ${result.worstPnl >= 0 ? 'text-emerald' : 'text-flush'}`}>
+            {result.worstPnl >= 0 ? '+' : '-'}${Math.abs(Math.round(result.worstPnl)).toLocaleString()}
           </strong>
           <span className="kpi-sub mono">
             {leverage === 1 ? 'Spot drawdown (unliquidated)' : `Liq trigger at ${result.liqDropPct.toFixed(1)}% adverse move`}
