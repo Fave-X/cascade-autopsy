@@ -1,83 +1,83 @@
 {
-  "headline": "47.9% of >=5% hourly dumps fully retraced within 24h (median 97.5% recovered, n=238 across 109 assets).",
-  "scope_note": "Computed across 76,224 CMC v5 hourly OHLCV candles covering 109 top non-stablecoin assets (zero look-ahead).",
+  "headline": "48.1% of >=5% hourly dumps fully retraced within 24h (median 97.6% recovered, n=239 across 109 assets).",
+  "scope_note": "Computed across 76,386 CMC v5 hourly OHLCV candles covering 109 top non-stablecoin assets (zero look-ahead).",
   "grid": [
     {
       "threshold_pct": 3.0,
       "recovery_hours": 6,
-      "total_events": 1394,
-      "evaluated_events": 1379,
+      "total_events": 1420,
+      "evaluated_events": 1393,
       "full_retrace_count": 354,
-      "full_retrace_pct": 25.7,
-      "median_recovery_pct": 65.2
+      "full_retrace_pct": 25.4,
+      "median_recovery_pct": 64.8
     },
     {
       "threshold_pct": 3.0,
       "recovery_hours": 12,
-      "total_events": 1394,
-      "evaluated_events": 1349,
-      "full_retrace_count": 606,
-      "full_retrace_pct": 44.9,
-      "median_recovery_pct": 89.3
+      "total_events": 1420,
+      "evaluated_events": 1373,
+      "full_retrace_count": 609,
+      "full_retrace_pct": 44.4,
+      "median_recovery_pct": 88.2
     },
     {
       "threshold_pct": 3.0,
       "recovery_hours": 24,
-      "total_events": 1394,
-      "evaluated_events": 1298,
-      "full_retrace_count": 731,
+      "total_events": 1420,
+      "evaluated_events": 1303,
+      "full_retrace_count": 734,
       "full_retrace_pct": 56.3,
       "median_recovery_pct": 100.0
     },
     {
       "threshold_pct": 3.0,
       "recovery_hours": 48,
-      "total_events": 1394,
-      "evaluated_events": 1130,
-      "full_retrace_count": 712,
-      "full_retrace_pct": 63.0,
+      "total_events": 1420,
+      "evaluated_events": 1148,
+      "full_retrace_count": 728,
+      "full_retrace_pct": 63.4,
       "median_recovery_pct": 100.0
     },
     {
       "threshold_pct": 5.0,
       "recovery_hours": 6,
-      "total_events": 264,
-      "evaluated_events": 262,
+      "total_events": 273,
+      "evaluated_events": 264,
       "full_retrace_count": 56,
-      "full_retrace_pct": 21.4,
+      "full_retrace_pct": 21.2,
       "median_recovery_pct": 55.3
     },
     {
       "threshold_pct": 5.0,
       "recovery_hours": 12,
-      "total_events": 264,
-      "evaluated_events": 245,
+      "total_events": 273,
+      "evaluated_events": 262,
       "full_retrace_count": 80,
-      "full_retrace_pct": 32.7,
-      "median_recovery_pct": 73.6
+      "full_retrace_pct": 30.5,
+      "median_recovery_pct": 72.4
     },
     {
       "threshold_pct": 5.0,
       "recovery_hours": 24,
-      "total_events": 264,
-      "evaluated_events": 238,
-      "full_retrace_count": 114,
-      "full_retrace_pct": 47.9,
-      "median_recovery_pct": 97.5
+      "total_events": 273,
+      "evaluated_events": 239,
+      "full_retrace_count": 115,
+      "full_retrace_pct": 48.1,
+      "median_recovery_pct": 97.6
     },
     {
       "threshold_pct": 5.0,
       "recovery_hours": 48,
-      "total_events": 264,
-      "evaluated_events": 221,
+      "total_events": 273,
+      "evaluated_events": 222,
       "full_retrace_count": 125,
-      "full_retrace_pct": 56.6,
+      "full_retrace_pct": 56.3,
       "median_recovery_pct": 100.0
     },
     {
       "threshold_pct": 8.0,
       "recovery_hours": 6,
-      "total_events": 68,
+      "total_events": 69,
       "evaluated_events": 67,
       "full_retrace_count": 18,
       "full_retrace_pct": 26.9,
@@ -86,16 +86,16 @@
     {
       "threshold_pct": 8.0,
       "recovery_hours": 12,
-      "total_events": 68,
-      "evaluated_events": 56,
+      "total_events": 69,
+      "evaluated_events": 67,
       "full_retrace_count": 25,
-      "full_retrace_pct": 44.6,
-      "median_recovery_pct": 80.3
+      "full_retrace_pct": 37.3,
+      "median_recovery_pct": 75.4
     },
     {
       "threshold_pct": 8.0,
       "recovery_hours": 24,
-      "total_events": 68,
+      "total_events": 69,
       "evaluated_events": 51,
       "full_retrace_count": 27,
       "full_retrace_pct": 52.9,
@@ -104,7 +104,7 @@
     {
       "threshold_pct": 8.0,
       "recovery_hours": 48,
-      "total_events": 68,
+      "total_events": 69,
       "evaluated_events": 50,
       "full_retrace_count": 30,
       "full_retrace_pct": 60.0,
@@ -115,15 +115,15 @@
     "wick_rebound_count": 42,
     "wick_full_retrace_24h_pct": 81.0,
     "wick_median_recovery_24h_pct": 100.0,
-    "sustained_body_count": 196,
-    "sustained_full_retrace_24h_pct": 40.8,
-    "sustained_median_recovery_24h_pct": 84.0
+    "sustained_body_count": 197,
+    "sustained_full_retrace_24h_pct": 41.1,
+    "sustained_median_recovery_24h_pct": 84.1
   },
   "by_verdict": {
     "INCOMPLETE": {
-      "count": 245,
-      "evaluated_6h": 244,
-      "median_recovery_6h_pct": 55.9
+      "count": 254,
+      "evaluated_6h": 246,
+      "median_recovery_6h_pct": 56.5
     },
     "LEVERAGE FLUSH": {
       "count": 15,
@@ -381,10 +381,23 @@
         "trough_price": 0.1157084406,
         "close_price": 0.1175312458,
         "wick_ratio": 0.793,
-        "mid_entry_mae_pct": -7.35,
-        "mid_entry_24h_ret_pct": -1.88,
-        "close_entry_mae_pct": -1.95,
-        "close_entry_24h_ret_pct": 3.84,
+        "mid_entry_mae_pct": -8.56,
+        "mid_entry_24h_ret_pct": -3.86,
+        "close_entry_mae_pct": -3.23,
+        "close_entry_24h_ret_pct": 1.74,
+        "retrace_24h_ratio": null
+      },
+      {
+        "t_trough": "2026-12-05T10:35:00.000Z",
+        "drawdown_pct": 3.46,
+        "peak_price": 0.1226738873,
+        "trough_price": 0.1184331733,
+        "close_price": 0.12045462,
+        "wick_ratio": 0.477,
+        "mid_entry_mae_pct": -5.65,
+        "mid_entry_24h_ret_pct": -0.81,
+        "close_entry_mae_pct": -5.58,
+        "close_entry_24h_ret_pct": -0.73,
         "retrace_24h_ratio": null
       }
     ],
@@ -1593,10 +1606,23 @@
         "trough_price": 167.0002038,
         "close_price": 172.2580732,
         "wick_ratio": 0.632,
-        "mid_entry_mae_pct": -7.65,
-        "mid_entry_24h_ret_pct": -5.62,
-        "close_entry_mae_pct": -4.04,
-        "close_entry_24h_ret_pct": -1.93,
+        "mid_entry_mae_pct": -16.3,
+        "mid_entry_24h_ret_pct": -13.95,
+        "close_entry_mae_pct": -13.03,
+        "close_entry_24h_ret_pct": -10.59,
+        "retrace_24h_ratio": null
+      },
+      {
+        "t_trough": "2026-12-05T10:35:00.000Z",
+        "drawdown_pct": 3.4,
+        "peak_price": 166.545561,
+        "trough_price": 160.8765233,
+        "close_price": 161.8809501,
+        "wick_ratio": 0.177,
+        "mid_entry_mae_pct": -8.49,
+        "mid_entry_24h_ret_pct": -5.92,
+        "close_entry_mae_pct": -7.45,
+        "close_entry_24h_ret_pct": -4.86,
         "retrace_24h_ratio": null
       }
     ],
@@ -1779,10 +1805,10 @@
         "trough_price": 416.6255089,
         "close_price": 428.8638254,
         "wick_ratio": 0.723,
-        "mid_entry_mae_pct": -6.57,
-        "mid_entry_24h_ret_pct": -0.8,
-        "close_entry_mae_pct": -2.85,
-        "close_entry_24h_ret_pct": 3.15,
+        "mid_entry_mae_pct": -8.6,
+        "mid_entry_24h_ret_pct": -5.95,
+        "close_entry_mae_pct": -4.96,
+        "close_entry_24h_ret_pct": -2.21,
         "retrace_24h_ratio": null
       }
     ],
@@ -2069,10 +2095,10 @@
         "trough_price": 41949.03623,
         "close_price": 43275.73228,
         "wick_ratio": 0.833,
-        "mid_entry_mae_pct": -7.39,
-        "mid_entry_24h_ret_pct": -1.06,
-        "close_entry_mae_pct": -3.07,
-        "close_entry_24h_ret_pct": 3.56,
+        "mid_entry_mae_pct": -9.78,
+        "mid_entry_24h_ret_pct": -4.34,
+        "close_entry_mae_pct": -5.57,
+        "close_entry_24h_ret_pct": 0.12,
         "retrace_24h_ratio": null
       }
     ],
@@ -2268,10 +2294,10 @@
         "trough_price": 0.06379275498,
         "close_price": 0.0646342342,
         "wick_ratio": 0.329,
-        "mid_entry_mae_pct": -8.22,
-        "mid_entry_24h_ret_pct": 3.19,
-        "close_entry_mae_pct": -4.75,
-        "close_entry_24h_ret_pct": 7.09,
+        "mid_entry_mae_pct": -8.43,
+        "mid_entry_24h_ret_pct": -3.07,
+        "close_entry_mae_pct": -4.97,
+        "close_entry_24h_ret_pct": 0.59,
         "retrace_24h_ratio": null
       },
       {
@@ -2281,10 +2307,23 @@
         "trough_price": 0.06156283971,
         "close_price": 0.06157265141,
         "wick_ratio": 0.004,
-        "mid_entry_mae_pct": -1.99,
-        "mid_entry_24h_ret_pct": 10.19,
-        "close_entry_mae_pct": -0.02,
-        "close_entry_24h_ret_pct": 12.42,
+        "mid_entry_mae_pct": -2.22,
+        "mid_entry_24h_ret_pct": 3.51,
+        "close_entry_mae_pct": -0.24,
+        "close_entry_24h_ret_pct": 5.59,
+        "retrace_24h_ratio": null
+      },
+      {
+        "t_trough": "2026-12-05T10:36:00.000Z",
+        "drawdown_pct": 6.23,
+        "peak_price": 0.06816901349,
+        "trough_price": 0.0639236544,
+        "close_price": 0.06454171424,
+        "wick_ratio": 0.284,
+        "mid_entry_mae_pct": -7.0,
+        "mid_entry_24h_ret_pct": -1.56,
+        "close_entry_mae_pct": -4.83,
+        "close_entry_24h_ret_pct": 0.74,
         "retrace_24h_ratio": null
       }
     ],
@@ -2956,10 +2995,10 @@
         "trough_price": 0.04489510047,
         "close_price": 0.04685079548,
         "wick_ratio": 0.759,
-        "mid_entry_mae_pct": -9.2,
-        "mid_entry_24h_ret_pct": -5.41,
-        "close_entry_mae_pct": -5.38,
-        "close_entry_24h_ret_pct": -1.44,
+        "mid_entry_mae_pct": -14.34,
+        "mid_entry_24h_ret_pct": -11.92,
+        "close_entry_mae_pct": -10.74,
+        "close_entry_24h_ret_pct": -8.21,
         "retrace_24h_ratio": null
       },
       {
@@ -2969,10 +3008,23 @@
         "trough_price": 0.04432976949,
         "close_price": 0.04435909217,
         "wick_ratio": 0.02,
-        "mid_entry_mae_pct": -1.65,
-        "mid_entry_24h_ret_pct": 2.45,
-        "close_entry_mae_pct": -0.07,
-        "close_entry_24h_ret_pct": 4.1,
+        "mid_entry_mae_pct": -7.22,
+        "mid_entry_24h_ret_pct": -4.59,
+        "close_entry_mae_pct": -5.72,
+        "close_entry_24h_ret_pct": -3.06,
+        "retrace_24h_ratio": null
+      },
+      {
+        "t_trough": "2026-12-05T10:33:00.000Z",
+        "drawdown_pct": 3.97,
+        "peak_price": 0.04606688307,
+        "trough_price": 0.04423631935,
+        "close_price": 0.04492813738,
+        "wick_ratio": 0.378,
+        "mid_entry_mae_pct": -7.38,
+        "mid_entry_24h_ret_pct": -4.76,
+        "close_entry_mae_pct": -6.92,
+        "close_entry_24h_ret_pct": -4.28,
         "retrace_24h_ratio": null
       }
     ],
@@ -3614,10 +3666,10 @@
         "trough_price": 1331.854412,
         "close_price": 1412.350371,
         "wick_ratio": 0.803,
-        "mid_entry_mae_pct": -6.35,
-        "mid_entry_24h_ret_pct": -0.99,
-        "close_entry_mae_pct": -5.7,
-        "close_entry_24h_ret_pct": -0.3,
+        "mid_entry_mae_pct": -12.42,
+        "mid_entry_24h_ret_pct": -7.68,
+        "close_entry_mae_pct": -11.81,
+        "close_entry_24h_ret_pct": -7.04,
         "retrace_24h_ratio": null
       }
     ],
@@ -5159,7 +5211,7 @@
         "mid_entry_24h_ret_pct": -4.25,
         "close_entry_mae_pct": -7.49,
         "close_entry_24h_ret_pct": -2.87,
-        "retrace_24h_ratio": null
+        "retrace_24h_ratio": 1.0
       },
       {
         "t_trough": "2026-12-04T22:49:00.000Z",
@@ -5168,10 +5220,10 @@
         "trough_price": 59.67290067,
         "close_price": 60.63078274,
         "wick_ratio": 0.337,
-        "mid_entry_mae_pct": -6.72,
-        "mid_entry_24h_ret_pct": -2.05,
-        "close_entry_mae_pct": -6.0,
-        "close_entry_24h_ret_pct": -1.3,
+        "mid_entry_mae_pct": -10.03,
+        "mid_entry_24h_ret_pct": -5.79,
+        "close_entry_mae_pct": -9.35,
+        "close_entry_24h_ret_pct": -5.07,
         "retrace_24h_ratio": null
       },
       {
@@ -5181,10 +5233,23 @@
         "trough_price": 56.99190474,
         "close_price": 57.95807027,
         "wick_ratio": 0.497,
-        "mid_entry_mae_pct": -3.96,
-        "mid_entry_24h_ret_pct": 0.84,
-        "close_entry_mae_pct": -1.67,
-        "close_entry_24h_ret_pct": 3.25,
+        "mid_entry_mae_pct": -7.38,
+        "mid_entry_24h_ret_pct": -3.01,
+        "close_entry_mae_pct": -5.17,
+        "close_entry_24h_ret_pct": -0.69,
+        "retrace_24h_ratio": null
+      },
+      {
+        "t_trough": "2026-12-05T10:33:00.000Z",
+        "drawdown_pct": 4.81,
+        "peak_price": 58.50951883,
+        "trough_price": 55.69583335,
+        "close_price": 56.80832119,
+        "wick_ratio": 0.395,
+        "mid_entry_mae_pct": -3.74,
+        "mid_entry_24h_ret_pct": 0.8,
+        "close_entry_mae_pct": -3.25,
+        "close_entry_24h_ret_pct": 1.32,
         "retrace_24h_ratio": null
       }
     ],
@@ -6478,9 +6543,22 @@
         "close_price": 8.630248806,
         "wick_ratio": 0.001,
         "mid_entry_mae_pct": -3.06,
-        "mid_entry_24h_ret_pct": -1.21,
+        "mid_entry_24h_ret_pct": -0.92,
         "close_entry_mae_pct": -0.25,
-        "close_entry_24h_ret_pct": 1.65,
+        "close_entry_24h_ret_pct": 1.95,
+        "retrace_24h_ratio": null
+      },
+      {
+        "t_trough": "2026-12-05T04:54:00.000Z",
+        "drawdown_pct": 4.18,
+        "peak_price": 8.98784827,
+        "trough_price": 8.611841742,
+        "close_price": 8.612390463,
+        "wick_ratio": 0.001,
+        "mid_entry_mae_pct": -2.17,
+        "mid_entry_24h_ret_pct": -0.01,
+        "close_entry_mae_pct": -0.04,
+        "close_entry_24h_ret_pct": 2.16,
         "retrace_24h_ratio": null
       }
     ],
@@ -6596,10 +6674,10 @@
         "trough_price": 7.105499442,
         "close_price": 7.532637602,
         "wick_ratio": 0.943,
-        "mid_entry_mae_pct": -6.34,
-        "mid_entry_24h_ret_pct": -0.55,
-        "close_entry_mae_pct": -5.67,
-        "close_entry_24h_ret_pct": 0.15,
+        "mid_entry_mae_pct": -8.8,
+        "mid_entry_24h_ret_pct": -5.94,
+        "close_entry_mae_pct": -8.15,
+        "close_entry_24h_ret_pct": -5.28,
         "retrace_24h_ratio": null
       }
     ],
@@ -7068,10 +7146,23 @@
         "trough_price": 32.24499735,
         "close_price": 33.59149957,
         "wick_ratio": 0.769,
-        "mid_entry_mae_pct": -7.35,
-        "mid_entry_24h_ret_pct": -2.5,
-        "close_entry_mae_pct": -4.01,
-        "close_entry_24h_ret_pct": 1.01,
+        "mid_entry_mae_pct": -10.09,
+        "mid_entry_24h_ret_pct": -7.69,
+        "close_entry_mae_pct": -6.85,
+        "close_entry_24h_ret_pct": -4.36,
+        "retrace_24h_ratio": null
+      },
+      {
+        "t_trough": "2026-12-05T10:35:00.000Z",
+        "drawdown_pct": 3.02,
+        "peak_price": 34.22737148,
+        "trough_price": 33.19515617,
+        "close_price": 33.52277308,
+        "wick_ratio": 0.317,
+        "mid_entry_mae_pct": -7.18,
+        "mid_entry_24h_ret_pct": -4.7,
+        "close_entry_mae_pct": -6.65,
+        "close_entry_24h_ret_pct": -4.16,
         "retrace_24h_ratio": null
       }
     ],
@@ -8289,10 +8380,23 @@
         "trough_price": 2.667707316,
         "close_price": 2.705753158,
         "wick_ratio": 0.373,
-        "mid_entry_mae_pct": -8.9,
-        "mid_entry_24h_ret_pct": -2.27,
-        "close_entry_mae_pct": -1.41,
-        "close_entry_24h_ret_pct": 5.77,
+        "mid_entry_mae_pct": -13.86,
+        "mid_entry_24h_ret_pct": -9.46,
+        "close_entry_mae_pct": -6.78,
+        "close_entry_24h_ret_pct": -2.01,
+        "retrace_24h_ratio": null
+      },
+      {
+        "t_trough": "2026-12-05T10:33:00.000Z",
+        "drawdown_pct": 4.38,
+        "peak_price": 2.812542623,
+        "trough_price": 2.689249821,
+        "close_price": 2.72543978,
+        "wick_ratio": 0.294,
+        "mid_entry_mae_pct": -8.31,
+        "mid_entry_24h_ret_pct": -3.62,
+        "close_entry_mae_pct": -7.45,
+        "close_entry_24h_ret_pct": -2.72,
         "retrace_24h_ratio": null
       }
     ],
@@ -13403,10 +13507,10 @@
         "trough_price": 54.10661256,
         "close_price": 57.58253608,
         "wick_ratio": 0.901,
-        "mid_entry_mae_pct": -5.94,
-        "mid_entry_24h_ret_pct": 0.22,
-        "close_entry_mae_pct": -6.04,
-        "close_entry_24h_ret_pct": 0.12,
+        "mid_entry_mae_pct": -7.29,
+        "mid_entry_24h_ret_pct": -3.67,
+        "close_entry_mae_pct": -7.39,
+        "close_entry_24h_ret_pct": -3.77,
         "retrace_24h_ratio": null
       },
       {
@@ -13416,10 +13520,10 @@
         "trough_price": 54.86602356,
         "close_price": 54.94685656,
         "wick_ratio": 0.047,
-        "mid_entry_mae_pct": -1.54,
-        "mid_entry_24h_ret_pct": 3.45,
-        "close_entry_mae_pct": -0.15,
-        "close_entry_24h_ret_pct": 4.92,
+        "mid_entry_mae_pct": -4.3,
+        "mid_entry_24h_ret_pct": -0.57,
+        "close_entry_mae_pct": -2.95,
+        "close_entry_24h_ret_pct": 0.85,
         "retrace_24h_ratio": null
       }
     ],
@@ -17000,9 +17104,9 @@
         "close_price": 0.1033646245,
         "wick_ratio": 0.818,
         "mid_entry_mae_pct": -5.72,
-        "mid_entry_24h_ret_pct": 1.5,
+        "mid_entry_24h_ret_pct": 2.68,
         "close_entry_mae_pct": -4.84,
-        "close_entry_24h_ret_pct": 2.44,
+        "close_entry_24h_ret_pct": 3.63,
         "retrace_24h_ratio": null
       }
     ],
@@ -17239,7 +17343,7 @@
         "mid_entry_24h_ret_pct": -21.47,
         "close_entry_mae_pct": -23.55,
         "close_entry_24h_ret_pct": -21.25,
-        "retrace_24h_ratio": null
+        "retrace_24h_ratio": 0.7663
       },
       {
         "t_trough": "2026-12-04T14:59:00.000Z",
@@ -17248,11 +17352,11 @@
         "trough_price": 324.9827712,
         "close_price": 324.9827712,
         "wick_ratio": 0.0,
-        "mid_entry_mae_pct": -20.8,
-        "mid_entry_24h_ret_pct": -18.42,
-        "close_entry_mae_pct": -19.24,
-        "close_entry_24h_ret_pct": -16.82,
-        "retrace_24h_ratio": null
+        "mid_entry_mae_pct": -27.45,
+        "mid_entry_24h_ret_pct": -26.58,
+        "close_entry_mae_pct": -26.02,
+        "close_entry_24h_ret_pct": -25.13,
+        "retrace_24h_ratio": 0.4824
       },
       {
         "t_trough": "2026-12-04T23:10:00.000Z",
@@ -17261,10 +17365,23 @@
         "trough_price": 268.200393,
         "close_price": 282.9677902,
         "wick_ratio": 0.686,
-        "mid_entry_mae_pct": -10.78,
-        "mid_entry_24h_ret_pct": -8.1,
-        "close_entry_mae_pct": -7.25,
-        "close_entry_24h_ret_pct": -4.47,
+        "mid_entry_mae_pct": -18.26,
+        "mid_entry_24h_ret_pct": -14.62,
+        "close_entry_mae_pct": -15.03,
+        "close_entry_24h_ret_pct": -11.24,
+        "retrace_24h_ratio": null
+      },
+      {
+        "t_trough": "2026-12-05T06:58:00.000Z",
+        "drawdown_pct": 4.67,
+        "peak_price": 279.8535192,
+        "trough_price": 266.7968401,
+        "close_price": 266.8966012,
+        "wick_ratio": 0.008,
+        "mid_entry_mae_pct": -12.03,
+        "mid_entry_24h_ret_pct": -8.11,
+        "close_entry_mae_pct": -9.91,
+        "close_entry_24h_ret_pct": -5.9,
         "retrace_24h_ratio": null
       }
     ],
@@ -17474,9 +17591,9 @@
         "close_price": 0.7342018788,
         "wick_ratio": 0.96,
         "mid_entry_mae_pct": -6.28,
-        "mid_entry_24h_ret_pct": 2.12,
+        "mid_entry_24h_ret_pct": -0.93,
         "close_entry_mae_pct": -6.8,
-        "close_entry_24h_ret_pct": 1.56,
+        "close_entry_24h_ret_pct": -1.48,
         "retrace_24h_ratio": null
       }
     ],
@@ -18001,7 +18118,7 @@
         "mid_entry_24h_ret_pct": -4.66,
         "close_entry_mae_pct": -11.71,
         "close_entry_24h_ret_pct": -4.3,
-        "retrace_24h_ratio": null
+        "retrace_24h_ratio": 1.0
       },
       {
         "t_trough": "2026-12-04T14:51:00.000Z",
@@ -18010,11 +18127,11 @@
         "trough_price": 897.7137223,
         "close_price": 910.8879494,
         "wick_ratio": 0.43,
-        "mid_entry_mae_pct": -14.49,
-        "mid_entry_24h_ret_pct": -7.32,
-        "close_entry_mae_pct": -14.29,
-        "close_entry_24h_ret_pct": -7.1,
-        "retrace_24h_ratio": null
+        "mid_entry_mae_pct": -18.0,
+        "mid_entry_24h_ret_pct": -11.83,
+        "close_entry_mae_pct": -17.81,
+        "close_entry_24h_ret_pct": -11.62,
+        "retrace_24h_ratio": 1.0
       },
       {
         "t_trough": "2026-12-04T22:49:00.000Z",
@@ -18023,10 +18140,10 @@
         "trough_price": 898.2203185,
         "close_price": 917.253928,
         "wick_ratio": 0.329,
-        "mid_entry_mae_pct": -16.54,
-        "mid_entry_24h_ret_pct": -9.54,
-        "close_entry_mae_pct": -14.89,
-        "close_entry_24h_ret_pct": -7.74,
+        "mid_entry_mae_pct": -19.96,
+        "mid_entry_24h_ret_pct": -15.36,
+        "close_entry_mae_pct": -18.38,
+        "close_entry_24h_ret_pct": -13.68,
         "retrace_24h_ratio": null
       },
       {
@@ -18036,10 +18153,36 @@
         "trough_price": 780.693111,
         "close_price": 813.1848668,
         "wick_ratio": 0.498,
-        "mid_entry_mae_pct": -7.97,
-        "mid_entry_24h_ret_pct": -0.25,
-        "close_entry_mae_pct": -4.0,
-        "close_entry_24h_ret_pct": 4.06,
+        "mid_entry_mae_pct": -11.75,
+        "mid_entry_24h_ret_pct": -6.67,
+        "close_entry_mae_pct": -7.93,
+        "close_entry_24h_ret_pct": -2.64,
+        "retrace_24h_ratio": null
+      },
+      {
+        "t_trough": "2026-12-05T04:56:00.000Z",
+        "drawdown_pct": 4.21,
+        "peak_price": 859.7930802,
+        "trough_price": 823.5808244,
+        "close_price": 827.324964,
+        "wick_ratio": 0.103,
+        "mid_entry_mae_pct": -11.05,
+        "mid_entry_24h_ret_pct": -5.93,
+        "close_entry_mae_pct": -9.5,
+        "close_entry_24h_ret_pct": -4.3,
+        "retrace_24h_ratio": null
+      },
+      {
+        "t_trough": "2026-12-05T09:36:00.000Z",
+        "drawdown_pct": 3.29,
+        "peak_price": 828.6184381,
+        "trough_price": 801.3251489,
+        "close_price": 807.0892888,
+        "wick_ratio": 0.211,
+        "mid_entry_mae_pct": -8.13,
+        "mid_entry_24h_ret_pct": -2.85,
+        "close_entry_mae_pct": -7.23,
+        "close_entry_24h_ret_pct": -1.9,
         "retrace_24h_ratio": null
       }
     ],
@@ -18320,105 +18463,6 @@
     ]
   },
   "points_3d": [
-    {
-      "event_id": "ASTER_20261117T135000",
-      "symbol": "ASTER",
-      "t_trough": "2026-11-17T13:50:00.000Z",
-      "drawdown_pct": 5.75,
-      "wick_ratio": 0.236,
-      "rec_6h": 0.4295,
-      "rec_24h": 0.7633,
-      "verdict": "INCOMPLETE",
-      "confidence": "UNATTRIBUTED"
-    },
-    {
-      "event_id": "PUMP_20261117T155400",
-      "symbol": "PUMP",
-      "t_trough": "2026-11-17T15:54:00.000Z",
-      "drawdown_pct": 5.36,
-      "wick_ratio": 0.251,
-      "rec_6h": 0.604,
-      "rec_24h": 1.0,
-      "verdict": "INCOMPLETE",
-      "confidence": "UNATTRIBUTED"
-    },
-    {
-      "event_id": "STABLE_20261117T165500",
-      "symbol": "STABLE",
-      "t_trough": "2026-11-17T16:55:00.000Z",
-      "drawdown_pct": 8.59,
-      "wick_ratio": 0.022,
-      "rec_6h": 0.1003,
-      "rec_24h": 0.9621,
-      "verdict": "INCOMPLETE",
-      "confidence": "UNATTRIBUTED"
-    },
-    {
-      "event_id": "PENGU_20261117T203100",
-      "symbol": "PENGU",
-      "t_trough": "2026-11-17T20:31:00.000Z",
-      "drawdown_pct": 5.42,
-      "wick_ratio": 0.051,
-      "rec_6h": 1.0,
-      "rec_24h": 1.0,
-      "verdict": "INCOMPLETE",
-      "confidence": "UNATTRIBUTED"
-    },
-    {
-      "event_id": "PIEVERSE_20261117T203300",
-      "symbol": "PIEVERSE",
-      "t_trough": "2026-11-17T20:33:00.000Z",
-      "drawdown_pct": 6.05,
-      "wick_ratio": 0.414,
-      "rec_6h": 0.9299,
-      "rec_24h": 1.0,
-      "verdict": "INCOMPLETE",
-      "confidence": "UNATTRIBUTED"
-    },
-    {
-      "event_id": "PIEVERSE_20261118T114900",
-      "symbol": "PIEVERSE",
-      "t_trough": "2026-11-18T11:49:00.000Z",
-      "drawdown_pct": 5.28,
-      "wick_ratio": 0.364,
-      "rec_6h": 1.0,
-      "rec_24h": 1.0,
-      "verdict": "INCOMPLETE",
-      "confidence": "UNATTRIBUTED"
-    },
-    {
-      "event_id": "PIEVERSE_20261118T153300",
-      "symbol": "PIEVERSE",
-      "t_trough": "2026-11-18T15:33:00.000Z",
-      "drawdown_pct": 6.68,
-      "wick_ratio": 0.551,
-      "rec_6h": 1.0,
-      "rec_24h": 1.0,
-      "verdict": "INCOMPLETE",
-      "confidence": "UNATTRIBUTED"
-    },
-    {
-      "event_id": "SENT_20261119T041900",
-      "symbol": "SENT",
-      "t_trough": "2026-11-19T04:19:00.000Z",
-      "drawdown_pct": 14.85,
-      "wick_ratio": 0.754,
-      "rec_6h": 0.754,
-      "rec_24h": 0.754,
-      "verdict": "INCOMPLETE",
-      "confidence": "UNATTRIBUTED"
-    },
-    {
-      "event_id": "PIEVERSE_20261119T054100",
-      "symbol": "PIEVERSE",
-      "t_trough": "2026-11-19T05:41:00.000Z",
-      "drawdown_pct": 26.36,
-      "wick_ratio": 0.309,
-      "rec_6h": 0.4252,
-      "rec_24h": 0.8958,
-      "verdict": "INCOMPLETE",
-      "confidence": "UNATTRIBUTED"
-    },
     {
       "event_id": "LUNC_20261119T075400",
       "symbol": "LUNC",
@@ -19889,7 +19933,7 @@
       "drawdown_pct": 5.12,
       "wick_ratio": 0.228,
       "rec_6h": 1.0,
-      "rec_24h": null,
+      "rec_24h": 1.0,
       "verdict": "SPOT-LED SELLING",
       "confidence": "ALIGNED_4H"
     },
@@ -20075,6 +20119,105 @@
       "t_trough": "2026-12-05T02:42:00.000Z",
       "drawdown_pct": 11.77,
       "wick_ratio": 0.498,
+      "rec_6h": 0.7593,
+      "rec_24h": null,
+      "verdict": "INCOMPLETE",
+      "confidence": "LOOKAHEAD_BLOCKED"
+    },
+    {
+      "event_id": "BTC_20261205T103300",
+      "symbol": "BTC",
+      "t_trough": "2026-12-05T10:33:00.000Z",
+      "drawdown_pct": 6.27,
+      "wick_ratio": 0.71,
+      "rec_6h": 0.8236,
+      "rec_24h": null,
+      "verdict": "INCOMPLETE",
+      "confidence": "LOOKAHEAD_BLOCKED"
+    },
+    {
+      "event_id": "BCH_20261205T125700",
+      "symbol": "BCH",
+      "t_trough": "2026-12-05T12:57:00.000Z",
+      "drawdown_pct": 5.59,
+      "wick_ratio": 0.037,
+      "rec_6h": null,
+      "rec_24h": null,
+      "verdict": "INCOMPLETE",
+      "confidence": "LOOKAHEAD_BLOCKED"
+    },
+    {
+      "event_id": "BTC_20261205T125700",
+      "symbol": "BTC",
+      "t_trough": "2026-12-05T12:57:00.000Z",
+      "drawdown_pct": 5.2,
+      "wick_ratio": 0.04,
+      "rec_6h": null,
+      "rec_24h": null,
+      "verdict": "INCOMPLETE",
+      "confidence": "LOOKAHEAD_BLOCKED"
+    },
+    {
+      "event_id": "ETH_20261205T125700",
+      "symbol": "ETH",
+      "t_trough": "2026-12-05T12:57:00.000Z",
+      "drawdown_pct": 8.05,
+      "wick_ratio": 0.122,
+      "rec_6h": null,
+      "rec_24h": null,
+      "verdict": "INCOMPLETE",
+      "confidence": "LOOKAHEAD_BLOCKED"
+    },
+    {
+      "event_id": "NEAR_20261205T125700",
+      "symbol": "NEAR",
+      "t_trough": "2026-12-05T12:57:00.000Z",
+      "drawdown_pct": 5.61,
+      "wick_ratio": 0.031,
+      "rec_6h": null,
+      "rec_24h": null,
+      "verdict": "INCOMPLETE",
+      "confidence": "LOOKAHEAD_BLOCKED"
+    },
+    {
+      "event_id": "DOGE_20261205T125800",
+      "symbol": "DOGE",
+      "t_trough": "2026-12-05T12:58:00.000Z",
+      "drawdown_pct": 5.22,
+      "wick_ratio": 0.012,
+      "rec_6h": null,
+      "rec_24h": null,
+      "verdict": "INCOMPLETE",
+      "confidence": "LOOKAHEAD_BLOCKED"
+    },
+    {
+      "event_id": "ZEC_20261205T125800",
+      "symbol": "ZEC",
+      "t_trough": "2026-12-05T12:58:00.000Z",
+      "drawdown_pct": 6.49,
+      "wick_ratio": 0.046,
+      "rec_6h": null,
+      "rec_24h": null,
+      "verdict": "INCOMPLETE",
+      "confidence": "LOOKAHEAD_BLOCKED"
+    },
+    {
+      "event_id": "LINK_20261205T125900",
+      "symbol": "LINK",
+      "t_trough": "2026-12-05T12:59:00.000Z",
+      "drawdown_pct": 5.2,
+      "wick_ratio": 0.0,
+      "rec_6h": null,
+      "rec_24h": null,
+      "verdict": "INCOMPLETE",
+      "confidence": "LOOKAHEAD_BLOCKED"
+    },
+    {
+      "event_id": "XMR_20261205T125900",
+      "symbol": "XMR",
+      "t_trough": "2026-12-05T12:59:00.000Z",
+      "drawdown_pct": 7.08,
+      "wick_ratio": 0.0,
       "rec_6h": null,
       "rec_24h": null,
       "verdict": "INCOMPLETE",
