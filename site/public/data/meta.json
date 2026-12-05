@@ -1,13 +1,14 @@
 {
-  "generated_at": "2026-12-05T00:50:24.082881+00:00",
-  "snapshot_count": 6,
+  "generated_at": "2026-12-05T00:53:47.820866+00:00",
+  "snapshot_count": 7,
   "snapshots": [
     "2026-12-03T14:47:22.956804+00:00",
     "2026-12-03T15:14:13.996410+00:00",
     "2026-12-03T20:20:56.643677+00:00",
     "2026-12-04T08:43:47.433057+00:00",
     "2026-12-04T12:12:39.478479+00:00",
-    "2026-12-04T17:53:09.422653+00:00"
+    "2026-12-04T17:53:09.422653+00:00",
+    "2026-12-05T00:52:36.347836+00:00"
   ],
   "assets_tracked": [
     "AAVE",
@@ -163,6 +164,7 @@
     "KCS",
     "KITE",
     "LDO",
+    "LEO",
     "LINK",
     "LIT",
     "LTC",
@@ -209,15 +211,16 @@
     "WLFI",
     "XLM",
     "XMR",
+    "XRP",
     "XTZ",
     "ZEC",
     "ZRO"
   ],
-  "total_hourly_candles": 75914,
+  "total_hourly_candles": 76080,
   "history_candle_count": 75864,
-  "total_credits_used": 928,
-  "event_count": 267,
-  "aligned_event_count": 55,
+  "total_credits_used": 973,
+  "event_count": 291,
+  "aligned_event_count": 76,
   "config": {
     "drawdown_pct": 5.0,
     "preset_drawdowns": [
