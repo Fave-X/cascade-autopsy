@@ -1,11 +1,11 @@
 {
   "headline": "47.2% of >=5% hourly dumps fully retraced within 24h (median 95.0% recovered, n=265 across 109 assets).",
-  "scope_note": "Computed across 77,070 CMC v5 hourly OHLCV candles covering 109 top non-stablecoin assets (zero look-ahead).",
+  "scope_note": "Computed across 77,322 CMC v5 hourly OHLCV candles covering 109 top non-stablecoin assets (zero look-ahead).",
   "grid": [
     {
       "threshold_pct": 3.0,
       "recovery_hours": 6,
-      "total_events": 1427,
+      "total_events": 1429,
       "evaluated_events": 1418,
       "full_retrace_count": 372,
       "full_retrace_pct": 26.2,
@@ -14,7 +14,7 @@
     {
       "threshold_pct": 3.0,
       "recovery_hours": 12,
-      "total_events": 1427,
+      "total_events": 1429,
       "evaluated_events": 1407,
       "full_retrace_count": 633,
       "full_retrace_pct": 45.0,
@@ -23,19 +23,19 @@
     {
       "threshold_pct": 3.0,
       "recovery_hours": 24,
-      "total_events": 1427,
-      "evaluated_events": 1358,
-      "full_retrace_count": 768,
+      "total_events": 1429,
+      "evaluated_events": 1361,
+      "full_retrace_count": 770,
       "full_retrace_pct": 56.6,
       "median_recovery_pct": 100.0
     },
     {
       "threshold_pct": 3.0,
       "recovery_hours": 48,
-      "total_events": 1427,
-      "evaluated_events": 1183,
-      "full_retrace_count": 747,
-      "full_retrace_pct": 63.1,
+      "total_events": 1429,
+      "evaluated_events": 1212,
+      "full_retrace_count": 776,
+      "full_retrace_pct": 64.0,
       "median_recovery_pct": 100.0
     },
     {
@@ -69,9 +69,9 @@
       "threshold_pct": 5.0,
       "recovery_hours": 48,
       "total_events": 273,
-      "evaluated_events": 240,
-      "full_retrace_count": 130,
-      "full_retrace_pct": 54.2,
+      "evaluated_events": 249,
+      "full_retrace_count": 139,
+      "full_retrace_pct": 55.8,
       "median_recovery_pct": 100.0
     },
     {
@@ -105,9 +105,9 @@
       "threshold_pct": 8.0,
       "recovery_hours": 48,
       "total_events": 69,
-      "evaluated_events": 61,
-      "full_retrace_count": 32,
-      "full_retrace_pct": 52.5,
+      "evaluated_events": 62,
+      "full_retrace_count": 33,
+      "full_retrace_pct": 53.2,
       "median_recovery_pct": 100.0
     }
   ],
@@ -17639,10 +17639,10 @@
         "close_price": 292.8830728,
         "wick_ratio": 0.633,
         "mid_entry_mae_pct": -1.77,
-        "mid_entry_24h_ret_pct": 4.77,
+        "mid_entry_24h_ret_pct": 7.73,
         "close_entry_mae_pct": -2.24,
-        "close_entry_24h_ret_pct": 4.27,
-        "retrace_24h_ratio": null
+        "close_entry_24h_ret_pct": 7.22,
+        "retrace_24h_ratio": 1.0
       }
     ],
     "XPL": [
@@ -18491,11 +18491,11 @@
         "trough_price": 793.43012,
         "close_price": 811.4589992,
         "wick_ratio": 0.611,
-        "mid_entry_mae_pct": -2.91,
-        "mid_entry_24h_ret_pct": -2.41,
-        "close_entry_mae_pct": -3.3,
-        "close_entry_24h_ret_pct": -2.8,
-        "retrace_24h_ratio": null
+        "mid_entry_mae_pct": -3.63,
+        "mid_entry_24h_ret_pct": -1.27,
+        "close_entry_mae_pct": -4.02,
+        "close_entry_24h_ret_pct": -1.67,
+        "retrace_24h_ratio": 1.0
       },
       {
         "t_trough": "2026-12-06T17:57:00.000Z",
@@ -18504,11 +18504,11 @@
         "trough_price": 821.5540613,
         "close_price": 821.8851133,
         "wick_ratio": 0.011,
-        "mid_entry_mae_pct": -6.16,
-        "mid_entry_24h_ret_pct": -5.67,
-        "close_entry_mae_pct": -4.53,
-        "close_entry_24h_ret_pct": -4.04,
-        "retrace_24h_ratio": null
+        "mid_entry_mae_pct": -10.61,
+        "mid_entry_24h_ret_pct": -10.37,
+        "close_entry_mae_pct": -9.05,
+        "close_entry_24h_ret_pct": -8.81,
+        "retrace_24h_ratio": 0.9167
       }
     ],
     "ZRO": [
