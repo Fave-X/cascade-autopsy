@@ -1,150 +1,150 @@
 {
-  "captured_at": "2026-12-06T23:15:41.045197+00:00",
-  "exchange_receipt_id": "20261206T231541Z:liquidations_exchange",
-  "total_24h_usd": 488368119.96,
-  "verified_24h_usd": 488368119.96,
-  "total_4h_usd": 62990720.06,
+  "captured_at": "2026-12-07T07:52:48.654845+00:00",
+  "exchange_receipt_id": "20261207T075248Z:liquidations_exchange",
+  "total_24h_usd": 560702058.02,
+  "verified_24h_usd": 560702058.02,
+  "total_4h_usd": 75648095.22,
   "top_venue_name": "Binance",
-  "top_venue_share_24h_pct": 34.77,
+  "top_venue_share_24h_pct": 34.27,
   "top_verified_venue_name": "Binance",
-  "top_verified_share_24h_pct": 34.77,
+  "top_verified_share_24h_pct": 34.27,
   "anomalies": [],
   "latest_exchange_liquidations": [
     {
       "exchange_id": 270,
       "name": "Binance",
       "slug": "binance",
-      "captured_at": "2026-12-06T23:15:41.045197+00:00",
-      "total_1h": 6778617.66572567,
-      "long_1h": 5320425.26041271,
-      "short_1h": 1458192.40531296,
-      "total_4h": 17075872.65327283,
-      "long_4h": 10776620.27046074,
-      "short_4h": 6299252.38281209,
-      "total_24h": 169795641.75964758,
-      "long_24h": 51394222.71128444,
-      "short_24h": 118401419.04836313,
-      "receipt_id": "20261206T231541Z:liquidations_exchange",
-      "reported_oi_usd": 23275828326.03,
+      "captured_at": "2026-12-07T07:52:48.654845+00:00",
+      "total_1h": 3153169.92927875,
+      "long_1h": 1911605.42616068,
+      "short_1h": 1241564.50311807,
+      "total_4h": 27951960.31301957,
+      "long_4h": 5473847.72297567,
+      "short_4h": 22478112.5900439,
+      "total_24h": 192163331.44676802,
+      "long_24h": 56066161.27042773,
+      "short_24h": 136097170.17634028,
+      "receipt_id": "20261207T075248Z:liquidations_exchange",
+      "reported_oi_usd": 23863047008.25,
       "anomaly_flag": null,
-      "share_24h_pct": 34.77,
-      "verified_share_24h_pct": 34.77,
-      "share_4h_pct": 27.11,
-      "long_share_24h": 0.3027,
-      "long_share_4h": 0.6311
+      "share_24h_pct": 34.27,
+      "verified_share_24h_pct": 34.27,
+      "share_4h_pct": 36.95,
+      "long_share_24h": 0.2918,
+      "long_share_4h": 0.1958
     },
     {
       "exchange_id": 302,
       "name": "Gate",
       "slug": "gate",
-      "captured_at": "2026-12-06T23:15:41.045197+00:00",
-      "total_1h": 20414608.904248346,
-      "long_1h": 20122239.337178346,
-      "short_1h": 292369.56707,
-      "total_4h": 22096601.17735481,
-      "long_4h": 20482278.83394134,
-      "short_4h": 1614322.3434134691,
-      "total_24h": 106814258.4896135,
-      "long_24h": 73384233.73275273,
-      "short_24h": 33430024.756860778,
-      "receipt_id": "20261206T231541Z:liquidations_exchange",
-      "reported_oi_usd": 8469508209.73,
+      "captured_at": "2026-12-07T07:52:48.654845+00:00",
+      "total_1h": 2755350.597689876,
+      "long_1h": 2456548.7313180384,
+      "short_1h": 298801.8663718376,
+      "total_4h": 18503836.876547817,
+      "long_4h": 3582265.5783904744,
+      "short_4h": 14921571.298157344,
+      "total_24h": 124387260.47276193,
+      "long_24h": 76569700.4759121,
+      "short_24h": 47817559.996849835,
+      "receipt_id": "20261207T075248Z:liquidations_exchange",
+      "reported_oi_usd": 8867951778.13,
       "anomaly_flag": null,
-      "share_24h_pct": 21.87,
-      "verified_share_24h_pct": 21.87,
-      "share_4h_pct": 35.08,
-      "long_share_24h": 0.687,
-      "long_share_4h": 0.9269
+      "share_24h_pct": 22.18,
+      "verified_share_24h_pct": 22.18,
+      "share_4h_pct": 24.46,
+      "long_share_24h": 0.6156,
+      "long_share_4h": 0.1936
     },
     {
       "exchange_id": 8112,
       "name": "Hyperliquid",
       "slug": "hyperliquid",
-      "captured_at": "2026-12-06T23:15:41.045197+00:00",
-      "total_1h": 5530098.014106,
-      "long_1h": 5212343.653576,
-      "short_1h": 317754.36053,
-      "total_4h": 12351282.42824,
-      "long_4h": 5983483.455065,
-      "short_4h": 6367798.973175,
-      "total_24h": 91221547.539386,
-      "long_24h": 19430580.433403,
-      "short_24h": 71790967.105983,
-      "receipt_id": "20261206T231541Z:liquidations_exchange",
-      "reported_oi_usd": 4708000679.62,
+      "captured_at": "2026-12-07T07:52:48.654845+00:00",
+      "total_1h": 131598.719779,
+      "long_1h": 78425.200343,
+      "short_1h": 53173.519436,
+      "total_4h": 13432365.24639,
+      "long_4h": 536821.587078,
+      "short_4h": 12895543.659312,
+      "total_24h": 104788460.424298,
+      "long_24h": 18810042.215172,
+      "short_24h": 85978418.209126,
+      "receipt_id": "20261207T075248Z:liquidations_exchange",
+      "reported_oi_usd": 4702491485.77,
       "anomaly_flag": null,
-      "share_24h_pct": 18.68,
-      "verified_share_24h_pct": 18.68,
-      "share_4h_pct": 19.61,
-      "long_share_24h": 0.213,
-      "long_share_4h": 0.4844
+      "share_24h_pct": 18.69,
+      "verified_share_24h_pct": 18.69,
+      "share_4h_pct": 17.76,
+      "long_share_24h": 0.1795,
+      "long_share_4h": 0.04
     },
     {
       "exchange_id": 521,
       "name": "Bybit",
       "slug": "bybit",
-      "captured_at": "2026-12-06T23:15:41.045197+00:00",
-      "total_1h": 3872334.344771,
-      "long_1h": 3105787.044928,
-      "short_1h": 766547.299843,
-      "total_4h": 6715004.8117285,
-      "long_4h": 4866134.564652,
-      "short_4h": 1848870.2470765,
-      "total_24h": 53627744.1064504,
-      "long_24h": 17718370.0233951,
-      "short_24h": 35909374.0830553,
-      "receipt_id": "20261206T231541Z:liquidations_exchange",
-      "reported_oi_usd": 4070866542.72,
+      "captured_at": "2026-12-07T07:52:48.654845+00:00",
+      "total_1h": 1048302.3381846,
+      "long_1h": 609085.628798,
+      "short_1h": 439216.7093866,
+      "total_4h": 6999946.3967326,
+      "long_4h": 1064417.653607,
+      "short_4h": 5935528.7431256,
+      "total_24h": 58444076.9218485,
+      "long_24h": 17569280.9496656,
+      "short_24h": 40874795.9721829,
+      "receipt_id": "20261207T075248Z:liquidations_exchange",
+      "reported_oi_usd": 4273315439.36,
       "anomaly_flag": null,
-      "share_24h_pct": 10.98,
-      "verified_share_24h_pct": 10.98,
-      "share_4h_pct": 10.66,
-      "long_share_24h": 0.3304,
-      "long_share_4h": 0.7247
+      "share_24h_pct": 10.42,
+      "verified_share_24h_pct": 10.42,
+      "share_4h_pct": 9.25,
+      "long_share_24h": 0.3006,
+      "long_share_4h": 0.1521
     },
     {
       "exchange_id": 294,
       "name": "OKX",
       "slug": "okx",
-      "captured_at": "2026-12-06T23:15:41.045197+00:00",
-      "total_1h": 1808382.875138,
-      "long_1h": 1524850.903398,
-      "short_1h": 283531.97174,
-      "total_4h": 4018091.051285,
-      "long_4h": 2773531.351726,
-      "short_4h": 1244559.699559,
-      "total_24h": 44492525.73788,
-      "long_24h": 18375222.63427,
-      "short_24h": 26117303.10361,
-      "receipt_id": "20261206T231541Z:liquidations_exchange",
-      "reported_oi_usd": 5491381085.85,
+      "captured_at": "2026-12-07T07:52:48.654845+00:00",
+      "total_1h": 959774.650633,
+      "long_1h": 542405.655487,
+      "short_1h": 417368.995146,
+      "total_4h": 5313923.094924,
+      "long_4h": 1423112.834407,
+      "short_4h": 3890810.260517,
+      "total_24h": 54243804.809946,
+      "long_24h": 23795694.356379,
+      "short_24h": 30448110.453567,
+      "receipt_id": "20261207T075248Z:liquidations_exchange",
+      "reported_oi_usd": 5845899740.79,
       "anomaly_flag": null,
-      "share_24h_pct": 9.11,
-      "verified_share_24h_pct": 9.11,
-      "share_4h_pct": 6.38,
-      "long_share_24h": 0.413,
-      "long_share_4h": 0.6903
+      "share_24h_pct": 9.67,
+      "verified_share_24h_pct": 9.67,
+      "share_4h_pct": 7.02,
+      "long_share_24h": 0.4387,
+      "long_share_4h": 0.2678
     },
     {
       "exchange_id": 102,
       "name": "HTX",
       "slug": "htx",
-      "captured_at": "2026-12-06T23:15:41.045197+00:00",
-      "total_1h": 216895.59326,
-      "long_1h": 108447.79663,
-      "short_1h": 108447.79663,
-      "total_4h": 400818.5413,
-      "long_4h": 200409.27065,
-      "short_4h": 200409.27065,
-      "total_24h": 17934636.032076,
-      "long_24h": 8967318.016038,
-      "short_24h": 8967318.016038,
-      "receipt_id": "20261206T231541Z:liquidations_exchange",
-      "reported_oi_usd": 97025349.51,
+      "captured_at": "2026-12-07T07:52:48.654845+00:00",
+      "total_1h": 157916.65924,
+      "long_1h": 78958.32962,
+      "short_1h": 78958.32962,
+      "total_4h": 2496192.972472,
+      "long_4h": 1248096.486236,
+      "short_4h": 1248096.486236,
+      "total_24h": 20798567.659888,
+      "long_24h": 10399283.829944,
+      "short_24h": 10399283.829944,
+      "receipt_id": "20261207T075248Z:liquidations_exchange",
+      "reported_oi_usd": 99046273.15,
       "anomaly_flag": null,
-      "share_24h_pct": 3.67,
-      "verified_share_24h_pct": 3.67,
-      "share_4h_pct": 0.64,
+      "share_24h_pct": 3.71,
+      "verified_share_24h_pct": 3.71,
+      "share_4h_pct": 3.3,
       "long_share_24h": 0.5,
       "long_share_4h": 0.5
     },
@@ -152,1005 +152,1005 @@
       "exchange_id": 1452,
       "name": "Aster",
       "slug": "aster-pro",
-      "captured_at": "2026-12-06T23:15:41.045197+00:00",
-      "total_1h": 52402.954627,
-      "long_1h": 40934.839006,
-      "short_1h": 11468.115621,
-      "total_4h": 239294.3729603,
-      "long_4h": 157412.1196537,
-      "short_4h": 81882.2533066,
-      "total_24h": 3731006.79474674,
-      "long_24h": 1355680.7062888,
-      "short_24h": 2375326.08845794,
-      "receipt_id": "20261206T231541Z:liquidations_exchange",
-      "reported_oi_usd": 861745263.11,
+      "captured_at": "2026-12-07T07:52:48.654845+00:00",
+      "total_1h": 44517.1692078,
+      "long_1h": 13505.39392,
+      "short_1h": 31011.7752878,
+      "total_4h": 854446.4581792,
+      "long_4h": 618587.26618,
+      "short_4h": 235859.1919992,
+      "total_24h": 5195544.60240139,
+      "long_24h": 2166553.93429945,
+      "short_24h": 3028990.66810194,
+      "receipt_id": "20261207T075248Z:liquidations_exchange",
+      "reported_oi_usd": 867162684.13,
       "anomaly_flag": null,
-      "share_24h_pct": 0.76,
-      "verified_share_24h_pct": 0.76,
-      "share_4h_pct": 0.38,
-      "long_share_24h": 0.3634,
-      "long_share_4h": 0.6578
+      "share_24h_pct": 0.93,
+      "verified_share_24h_pct": 0.93,
+      "share_4h_pct": 1.13,
+      "long_share_24h": 0.417,
+      "long_share_4h": 0.724
     },
     {
       "exchange_id": 24,
       "name": "Kraken",
       "slug": "kraken",
-      "captured_at": "2026-12-06T23:15:41.045197+00:00",
-      "total_1h": 14876.695552,
-      "long_1h": 14876.695552,
-      "short_1h": 0.0,
-      "total_4h": 93500.712872,
-      "long_4h": 90292.914612,
-      "short_4h": 3207.79826,
-      "total_24h": 728219.861137,
-      "long_24h": 232785.535052,
-      "short_24h": 495434.326085,
-      "receipt_id": "20261206T231541Z:liquidations_exchange",
-      "reported_oi_usd": 282991011.48,
+      "captured_at": "2026-12-07T07:52:48.654845+00:00",
+      "total_1h": 23720.15738,
+      "long_1h": 6814.2118,
+      "short_1h": 16905.94558,
+      "total_4h": 90734.911532,
+      "long_4h": 12198.6183,
+      "short_4h": 78536.293232,
+      "total_24h": 653171.961846,
+      "long_24h": 240391.392282,
+      "short_24h": 412780.569564,
+      "receipt_id": "20261207T075248Z:liquidations_exchange",
+      "reported_oi_usd": 291661019.89,
       "anomaly_flag": null,
-      "share_24h_pct": 0.15,
-      "verified_share_24h_pct": 0.15,
-      "share_4h_pct": 0.15,
-      "long_share_24h": 0.3197,
-      "long_share_4h": 0.9657
+      "share_24h_pct": 0.12,
+      "verified_share_24h_pct": 0.12,
+      "share_4h_pct": 0.12,
+      "long_share_24h": 0.368,
+      "long_share_4h": 0.1344
     },
     {
       "exchange_id": 37,
       "name": "Bitfinex",
       "slug": "bitfinex",
-      "captured_at": "2026-12-06T23:15:41.045197+00:00",
-      "total_1h": 254.315157572,
-      "long_1h": 254.315157572,
+      "captured_at": "2026-12-07T07:52:48.654845+00:00",
+      "total_1h": 0.0,
+      "long_1h": 0.0,
       "short_1h": 0.0,
-      "total_4h": 254.315157572,
-      "long_4h": 254.315157572,
-      "short_4h": 0.0,
-      "total_24h": 22539.6394374769,
-      "long_24h": 4896.297509892,
-      "short_24h": 17643.3419275849,
-      "receipt_id": "20261206T231541Z:liquidations_exchange",
-      "reported_oi_usd": 501732409.21,
+      "total_4h": 4688.94913158716,
+      "long_4h": 0.0,
+      "short_4h": 4688.94913158716,
+      "total_24h": 27839.721108095662,
+      "long_24h": 5617.8080489236,
+      "short_24h": 22221.91305917206,
+      "receipt_id": "20261207T075248Z:liquidations_exchange",
+      "reported_oi_usd": 511959417.15,
       "anomaly_flag": null,
       "share_24h_pct": 0.0,
       "verified_share_24h_pct": 0.0,
-      "share_4h_pct": 0.0,
-      "long_share_24h": 0.2172,
-      "long_share_4h": 1.0
+      "share_4h_pct": 0.01,
+      "long_share_24h": 0.2018,
+      "long_share_4h": 0.0
     }
   ],
   "asset_top_venues": {
     "BTC": {
-      "receipt_id": "20261206T231541Z:derivs_pairs_BTC",
+      "receipt_id": "20261207T075248Z:derivs_pairs_BTC",
       "pair_count": 100,
-      "total_open_interest": 70043795589.08,
+      "total_open_interest": 74386777215.27,
       "venues": [
-        {
-          "exchange_name": "FameEX",
-          "market_pair_symbol": "BTC/USDT",
-          "open_interest": 5152922763.21,
-          "volume_24h": 4074084108.49,
-          "funding_rate": -1.934e-05,
-          "index_basis": 0.00135016767576
-        },
         {
           "exchange_name": "BTCC",
           "market_pair_symbol": "BTC/USDT",
-          "open_interest": 5112902602.75,
-          "volume_24h": 15006481838.34,
-          "funding_rate": 2.6e-05,
-          "index_basis": -2.13959369e-05
+          "open_interest": 5366367953.69,
+          "volume_24h": 15017821268.78,
+          "funding_rate": 0.000114,
+          "index_basis": -4.314299079e-05
         },
         {
           "exchange_name": "Binance",
           "market_pair_symbol": "BTC/USDT",
-          "open_interest": 5104502637.42,
-          "volume_24h": 18406508204.25,
-          "funding_rate": 2.362e-05,
-          "index_basis": -0.00025637139376
+          "open_interest": 5354993802.35,
+          "volume_24h": 20956373907.73,
+          "funding_rate": -9.467e-05,
+          "index_basis": 8.603745815e-05
+        },
+        {
+          "exchange_name": "DigiFinex",
+          "market_pair_symbol": "BTC/USDT",
+          "open_interest": 5330181891.17,
+          "volume_24h": 17139860419.22,
+          "funding_rate": 0.0,
+          "index_basis": 0.00038925796455
+        },
+        {
+          "exchange_name": "FameEX",
+          "market_pair_symbol": "BTC/USDT",
+          "open_interest": 5152930530.08,
+          "volume_24h": 4741899473.58,
+          "funding_rate": 1.138e-05,
+          "index_basis": 0.00085376610777
         },
         {
           "exchange_name": "Deepcoin",
           "market_pair_symbol": "BTC/USDT",
-          "open_interest": 4041600999.47,
-          "volume_24h": 761469794.18,
-          "funding_rate": -9.562e-05,
-          "index_basis": 0.0013367205891
+          "open_interest": 4178764550.31,
+          "volume_24h": 2021410436.82,
+          "funding_rate": 0.00010896,
+          "index_basis": 0.00026147679029
         },
         {
-          "exchange_name": "DigiFinex",
+          "exchange_name": "Tebbit",
           "market_pair_symbol": "BTC/USDT",
-          "open_interest": 3855091542.2,
-          "volume_24h": 14870110165.8,
+          "open_interest": 3623048591.55,
+          "volume_24h": 705577408.29,
           "funding_rate": 0.0,
-          "index_basis": 0.00060491460028
-        },
-        {
-          "exchange_name": "SunX",
-          "market_pair_symbol": "BTC/USDT",
-          "open_interest": 3810877601.21,
-          "volume_24h": 19054795692.52,
-          "funding_rate": 2.362e-05,
-          "index_basis": 0.00059984443444
+          "index_basis": -1.2929152e-06
         }
       ]
     },
     "ETH": {
-      "receipt_id": "20261206T231541Z:derivs_pairs_ETH",
+      "receipt_id": "20261207T075248Z:derivs_pairs_ETH",
       "pair_count": 100,
-      "total_open_interest": 61556801738.04,
+      "total_open_interest": 61616704238.54,
       "venues": [
         {
           "exchange_name": "Cofinex",
           "market_pair_symbol": "ETH/USDT",
-          "open_interest": 23695207849.66,
-          "volume_24h": 596023422.74,
-          "funding_rate": -7.2e-05,
-          "index_basis": 0.00060158748788
-        },
-        {
-          "exchange_name": "Binance",
-          "market_pair_symbol": "ETH/USDT",
-          "open_interest": 3858686456.24,
-          "volume_24h": 8344601497.87,
-          "funding_rate": -1.39e-06,
-          "index_basis": -8.497390228e-05
+          "open_interest": 23571068585.96,
+          "volume_24h": 611989526.16,
+          "funding_rate": -3.6e-05,
+          "index_basis": 0.00054078265564
         },
         {
           "exchange_name": "BTCC",
           "market_pair_symbol": "ETH/USDT",
-          "open_interest": 3851509415.64,
-          "volume_24h": 5032339599.65,
-          "funding_rate": -5.1e-05,
-          "index_basis": -2.139593601e-05
+          "open_interest": 3974998249.63,
+          "volume_24h": 5033081972.97,
+          "funding_rate": -4.5e-05,
+          "index_basis": -4.314299183e-05
+        },
+        {
+          "exchange_name": "Binance",
+          "market_pair_symbol": "ETH/USDT",
+          "open_interest": 3974587609.68,
+          "volume_24h": 8710365109.84,
+          "funding_rate": -1.659e-05,
+          "index_basis": 9.307709247e-05
         },
         {
           "exchange_name": "WEEX",
           "market_pair_symbol": "ETH/USDT",
-          "open_interest": 2287950131.87,
-          "volume_24h": 2798034130.23,
-          "funding_rate": 8.594e-05,
-          "index_basis": -2.748846462e-05
+          "open_interest": 2391914385.81,
+          "volume_24h": 3075417880.4,
+          "funding_rate": 4.91e-06,
+          "index_basis": 0.00011144811217
         },
         {
           "exchange_name": "FameEX",
           "market_pair_symbol": "ETH/USDT",
-          "open_interest": 2219520540.29,
-          "volume_24h": 4177356236.18,
-          "funding_rate": 5.39e-06,
-          "index_basis": 0.00071859071165
+          "open_interest": 2219537341.1,
+          "volume_24h": 4261972174.42,
+          "funding_rate": 1.223e-05,
+          "index_basis": 0.00134166320537
         },
         {
           "exchange_name": "Binance",
           "market_pair_symbol": "ETH/USDC",
-          "open_interest": 2130008726.69,
-          "volume_24h": 2238592300.34,
-          "funding_rate": -7.57e-05,
-          "index_basis": -0.0001343290215
+          "open_interest": 2215828048.51,
+          "volume_24h": 2165091414.68,
+          "funding_rate": 1.107e-05,
+          "index_basis": 0.00010224755149
         }
       ]
     },
     "BNB": {
-      "receipt_id": "20261206T231541Z:derivs_pairs_BNB",
+      "receipt_id": "20261207T075248Z:derivs_pairs_BNB",
       "pair_count": 100,
-      "total_open_interest": 5171236061.43,
+      "total_open_interest": 5226259212.01,
       "venues": [
         {
           "exchange_name": "Cofinex",
           "market_pair_symbol": "BNB/USDT",
-          "open_interest": 2612461779.25,
-          "volume_24h": 12655156.39,
+          "open_interest": 2653632970.87,
+          "volume_24h": 13717432.36,
           "funding_rate": 0.0001,
-          "index_basis": 0.0002637916954
+          "index_basis": 0.0007998632312
         },
         {
           "exchange_name": "Coincall",
           "market_pair_symbol": "BNB/USD",
-          "open_interest": 405282590.32,
-          "volume_24h": 869838.05,
+          "open_interest": 408908045.18,
+          "volume_24h": 872716.02,
           "funding_rate": 0.0,
-          "index_basis": -0.00047812821925
+          "index_basis": -0.00092327639005
         },
         {
           "exchange_name": "BASEKX",
           "market_pair_symbol": "BNB/USDT",
-          "open_interest": 297713872.0,
-          "volume_24h": 724218195.01,
+          "open_interest": 307221843.13,
+          "volume_24h": 757674529.99,
           "funding_rate": 0.0,
-          "index_basis": -2.13959474e-05
+          "index_basis": -6.475246611e-05
         },
         {
           "exchange_name": "Binance",
           "market_pair_symbol": "BNB/USDT",
-          "open_interest": 271948296.24,
-          "volume_24h": 415886269.5,
+          "open_interest": 276493634.02,
+          "volume_24h": 411215412.7,
           "funding_rate": 0.0,
-          "index_basis": -8.675254901e-05
+          "index_basis": -4.314299385e-05
         },
         {
           "exchange_name": "BTCC",
           "market_pair_symbol": "BNB/USDT",
-          "open_interest": 271943862.99,
-          "volume_24h": 150766794.53,
+          "open_interest": 276376751.33,
+          "volume_24h": 151090879.95,
           "funding_rate": 1e-05,
-          "index_basis": -2.139593168e-05
+          "index_basis": -4.314298372e-05
         },
         {
           "exchange_name": "Gate",
           "market_pair_symbol": "BNB/USDT",
-          "open_interest": 224911837.16,
-          "volume_24h": 93507041.9,
-          "funding_rate": 9.9e-06,
-          "index_basis": 0.00053829390463
+          "open_interest": 225106469.33,
+          "volume_24h": 86835187.32,
+          "funding_rate": -2.17e-05,
+          "index_basis": 0.00033514948083
         }
       ]
     },
     "XRP": {
-      "receipt_id": "20261206T231541Z:derivs_pairs_XRP",
+      "receipt_id": "20261207T075248Z:derivs_pairs_XRP",
       "pair_count": 100,
-      "total_open_interest": 4961472926.93,
+      "total_open_interest": 5070398576.3,
       "venues": [
         {
           "exchange_name": "AstralX",
           "market_pair_symbol": "XRP/USDT",
-          "open_interest": 1070203551.14,
-          "volume_24h": 2138518502.81,
-          "funding_rate": -4.1168582568e-05,
-          "index_basis": 4.772370633e-05
+          "open_interest": 1090195542.84,
+          "volume_24h": 2179378817.58,
+          "funding_rate": -4.32274372669e-05,
+          "index_basis": -0.000129189067
         },
         {
           "exchange_name": "BVOX",
           "market_pair_symbol": "XRP/USDT",
-          "open_interest": 841684174.56,
-          "volume_24h": 18821730.27,
+          "open_interest": 789833579.56,
+          "volume_24h": 45482313.73,
           "funding_rate": 3.2e-05,
-          "index_basis": 0.00030660224767
+          "index_basis": 0.00111370562842
         },
         {
           "exchange_name": "FameEX",
           "market_pair_symbol": "XRP/USDT",
-          "open_interest": 401803919.86,
-          "volume_24h": 36774809.05,
-          "funding_rate": -6.414e-05,
-          "index_basis": 0.00094033109011
+          "open_interest": 401965922.31,
+          "volume_24h": 40193506.49,
+          "funding_rate": -4.593e-05,
+          "index_basis": 0.00030842689037
         },
         {
           "exchange_name": "BKG",
           "market_pair_symbol": "XRP/USDT",
-          "open_interest": 206710460.49,
-          "volume_24h": 161482163.69,
-          "funding_rate": 4.7e-05,
-          "index_basis": -0.00021213456187
-        },
-        {
-          "exchange_name": "Binance",
-          "market_pair_symbol": "XRP/USDT",
-          "open_interest": 193481959.81,
-          "volume_24h": 630506415.53,
-          "funding_rate": -4.666e-05,
-          "index_basis": -6.86386867e-06
+          "open_interest": 230171675.87,
+          "volume_24h": 177649057.42,
+          "funding_rate": 4.8e-05,
+          "index_basis": 8.950236346e-05
         },
         {
           "exchange_name": "BTCC",
           "market_pair_symbol": "XRP/USDT",
-          "open_interest": 193462592.56,
-          "volume_24h": 369282490.24,
-          "funding_rate": 3.4e-05,
-          "index_basis": -8.220925266e-05
+          "open_interest": 201200272.83,
+          "volume_24h": 412223677.32,
+          "funding_rate": 3.2e-05,
+          "index_basis": -4.313710057e-05
+        },
+        {
+          "exchange_name": "Binance",
+          "market_pair_symbol": "XRP/USDT",
+          "open_interest": 200705224.93,
+          "volume_24h": 683553304.34,
+          "funding_rate": -4.8e-05,
+          "index_basis": -0.00011851953703
         }
       ]
     },
     "SOL": {
-      "receipt_id": "20261206T231541Z:derivs_pairs_SOL",
+      "receipt_id": "20261207T075248Z:derivs_pairs_SOL",
       "pair_count": 100,
-      "total_open_interest": 10270236068.31,
+      "total_open_interest": 10231154364.61,
       "venues": [
         {
           "exchange_name": "OneEx",
           "market_pair_symbol": "SOL/USDT",
-          "open_interest": 3032080850.7,
-          "volume_24h": 58015190.23,
-          "funding_rate": -5.9568194322934e-05,
-          "index_basis": -0.00020508222625
+          "open_interest": 3055434016.22,
+          "volume_24h": 56027079.18,
+          "funding_rate": -7.2529363971206e-05,
+          "index_basis": 8.436214332e-05
         },
         {
           "exchange_name": "Cofinex",
           "market_pair_symbol": "SOL/USDT",
-          "open_interest": 700193063.18,
-          "volume_24h": 105095531.57,
-          "funding_rate": -1.5e-05,
-          "index_basis": 0.00032716626992
+          "open_interest": 669208251.74,
+          "volume_24h": 110632788.62,
+          "funding_rate": -5.7e-05,
+          "index_basis": 0.00029695260638
         },
         {
           "exchange_name": "Binance",
           "market_pair_symbol": "SOL/USDT",
-          "open_interest": 612409206.58,
-          "volume_24h": 1913212160.42,
-          "funding_rate": 9.772e-05,
-          "index_basis": -0.00022267829917
+          "open_interest": 627131370.39,
+          "volume_24h": 1975256105.98,
+          "funding_rate": -0.00010197,
+          "index_basis": 0.00025804822885
         },
         {
           "exchange_name": "Gate",
           "market_pair_symbol": "SOL/USDT",
-          "open_interest": 508908298.08,
-          "volume_24h": 541140346.29,
-          "funding_rate": -2.99e-05,
-          "index_basis": 0.0010308505916
+          "open_interest": 519023364.48,
+          "volume_24h": 556212418.63,
+          "funding_rate": -5.48e-05,
+          "index_basis": 0.00089619916289
         },
         {
           "exchange_name": "OrangeX",
           "market_pair_symbol": "SOL/USDT",
-          "open_interest": 506791086.2,
-          "volume_24h": 1399368646.75,
-          "funding_rate": -0.0001,
-          "index_basis": 0.00024531305394
+          "open_interest": 517736535.76,
+          "volume_24h": 1454281019.7,
+          "funding_rate": -2e-05,
+          "index_basis": 0.00044888096788
         },
         {
           "exchange_name": "DigiFinex",
           "market_pair_symbol": "SOL/USDT",
-          "open_interest": 498010971.59,
-          "volume_24h": 1613736974.3,
-          "funding_rate": 0.0,
-          "index_basis": 0.00040899260322
+          "open_interest": 445657396.14,
+          "volume_24h": 1591770253.81,
+          "funding_rate": 1e-05,
+          "index_basis": 0.00028091513203
         }
       ]
     },
     "TRX": {
-      "receipt_id": "20261206T231541Z:derivs_pairs_TRX",
+      "receipt_id": "20261207T075248Z:derivs_pairs_TRX",
       "pair_count": 100,
-      "total_open_interest": 730622528.17,
+      "total_open_interest": 724324057.84,
       "venues": [
         {
           "exchange_name": "Coincall",
           "market_pair_symbol": "TRX/USD",
-          "open_interest": 114787509.41,
-          "volume_24h": 105227.89,
-          "funding_rate": -1.047e-05,
-          "index_basis": 0.00081494747278
+          "open_interest": 115513513.52,
+          "volume_24h": 103111.42,
+          "funding_rate": 0.0001,
+          "index_basis": 0.00035113036925
         },
         {
           "exchange_name": "Echobit",
           "market_pair_symbol": "TRX/USDT",
-          "open_interest": 90515711.66,
-          "volume_24h": 33050539.8,
-          "funding_rate": 3.418e-05,
-          "index_basis": -0.0002871294552
+          "open_interest": 91090679.74,
+          "volume_24h": 32575481.6,
+          "funding_rate": 2.796e-05,
+          "index_basis": -8.838585527e-05
         },
         {
           "exchange_name": "AstralX",
           "market_pair_symbol": "TRX/USDT",
-          "open_interest": 69146226.36,
-          "volume_24h": 138170429.64,
-          "funding_rate": 5.79905027378e-05,
-          "index_basis": -0.00015810177424
+          "open_interest": 69832360.06,
+          "volume_24h": 139599879.39,
+          "funding_rate": 6.14580623676e-05,
+          "index_basis": -0.00020459300187
         },
         {
           "exchange_name": "Gate",
           "market_pair_symbol": "TRX/USDT",
-          "open_interest": 68060627.65,
-          "volume_24h": 16474472.82,
-          "funding_rate": 1.32e-05,
-          "index_basis": 0.00073692101323
-        },
-        {
-          "exchange_name": "Binance",
-          "market_pair_symbol": "TRX/USDT",
-          "open_interest": 55075592.19,
-          "volume_24h": 48556843.42,
-          "funding_rate": -9.8e-06,
-          "index_basis": 0.00011629790973
+          "open_interest": 67812346.78,
+          "volume_24h": 16075386.59,
+          "funding_rate": 0.0001,
+          "index_basis": 0.00033371606684
         },
         {
           "exchange_name": "BTCC",
           "market_pair_symbol": "TRX/USDT",
-          "open_interest": 55070192.82,
-          "volume_24h": 75740973.05,
-          "funding_rate": 1.2e-05,
-          "index_basis": -8.218915165e-05
+          "open_interest": 55480666.77,
+          "volume_24h": 76790117.16,
+          "funding_rate": -0.0001,
+          "index_basis": -4.314976232e-05
+        },
+        {
+          "exchange_name": "Binance",
+          "market_pair_symbol": "TRX/USDT",
+          "open_interest": 55392390.88,
+          "volume_24h": 48939857.18,
+          "funding_rate": 0.0001,
+          "index_basis": 0.00012901080172
         }
       ]
     },
     "HYPE": {
-      "receipt_id": "20261206T231541Z:derivs_pairs_HYPE",
+      "receipt_id": "20261207T075248Z:derivs_pairs_HYPE",
       "pair_count": 100,
-      "total_open_interest": 3578366464.3,
+      "total_open_interest": 3575801193.21,
       "venues": [
         {
           "exchange_name": "Hyperliquid",
           "market_pair_symbol": "HYPE/USDC",
-          "open_interest": 594334491.56,
-          "volume_24h": 361692396.03,
-          "funding_rate": 1.25e-05,
-          "index_basis": 0.00077977547712
+          "open_interest": 589397460.89,
+          "volume_24h": 379163879.23,
+          "funding_rate": -3.645e-06,
+          "index_basis": 0.0006057482521
         },
         {
           "exchange_name": "Cofinex",
           "market_pair_symbol": "HYPE/USDT",
-          "open_interest": 379905799.37,
-          "volume_24h": 16940280.79,
-          "funding_rate": 5e-05,
-          "index_basis": -6.622041973e-05
+          "open_interest": 373841650.97,
+          "volume_24h": 14476391.51,
+          "funding_rate": 1.1e-05,
+          "index_basis": 0.0009200886388
         },
         {
           "exchange_name": "Binance",
           "market_pair_symbol": "HYPE/USDT",
-          "open_interest": 325209274.14,
-          "volume_24h": 540943831.79,
-          "funding_rate": 6.85e-06,
-          "index_basis": -8.220692801e-05
+          "open_interest": 324996655.21,
+          "volume_24h": 586673914.21,
+          "funding_rate": -1.325e-05,
+          "index_basis": -7.527656417e-05
         },
         {
           "exchange_name": "Gate",
           "market_pair_symbol": "HYPE/USDT",
-          "open_interest": 311190865.18,
-          "volume_24h": 177045171.3,
-          "funding_rate": 5.1e-06,
-          "index_basis": 0.00026923160074
+          "open_interest": 313319373.0,
+          "volume_24h": 178303265.97,
+          "funding_rate": -8e-06,
+          "index_basis": 0.00048683857757
         },
         {
           "exchange_name": "Coincall",
           "market_pair_symbol": "HYPE/USD",
-          "open_interest": 181352660.1,
-          "volume_24h": 1045369.03,
-          "funding_rate": 6.66e-06,
-          "index_basis": 0.0001557004121
+          "open_interest": 181910853.03,
+          "volume_24h": 1138992.75,
+          "funding_rate": -1.325e-05,
+          "index_basis": -0.00999395795188
         },
         {
           "exchange_name": "Echobit",
           "market_pair_symbol": "HYPE/USDT",
-          "open_interest": 150899771.86,
-          "volume_24h": 83801002.36,
-          "funding_rate": 5e-05,
-          "index_basis": -9.01986803e-05
+          "open_interest": 152714533.46,
+          "volume_24h": 90534825.7,
+          "funding_rate": 2.858e-05,
+          "index_basis": -0.00020379245187
         }
       ]
     },
     "ZEC": {
-      "receipt_id": "20261206T231541Z:derivs_pairs_ZEC",
-      "pair_count": 100,
-      "total_open_interest": 7035150306.32,
+      "receipt_id": "20261207T075248Z:derivs_pairs_ZEC",
+      "pair_count": 99,
+      "total_open_interest": 6954346500.24,
       "venues": [
         {
           "exchange_name": "Cofinex",
           "market_pair_symbol": "ZEC/USDT",
-          "open_interest": 3909824366.14,
-          "volume_24h": 65623475.07,
-          "funding_rate": 2.2e-05,
-          "index_basis": 0.00098328175709
+          "open_interest": 3776623270.77,
+          "volume_24h": 63226564.17,
+          "funding_rate": 1.6e-05,
+          "index_basis": 0.00060938095439
         },
         {
           "exchange_name": "Binance",
           "market_pair_symbol": "ZEC/USDT",
-          "open_interest": 387359136.14,
-          "volume_24h": 1943754546.55,
-          "funding_rate": 6.831e-05,
-          "index_basis": 0.00014273287459
-        },
-        {
-          "exchange_name": "AEGET",
-          "market_pair_symbol": "ZEC/USDT",
-          "open_interest": 346542640.47,
-          "volume_24h": 345309710.82,
-          "funding_rate": 0.0,
-          "index_basis": -0.00038450364823
+          "open_interest": 383039619.56,
+          "volume_24h": 2044733091.58,
+          "funding_rate": 2.051e-05,
+          "index_basis": -0.00013107323143
         },
         {
           "exchange_name": "BKG",
           "market_pair_symbol": "ZEC/USDT",
-          "open_interest": 345218774.32,
-          "volume_24h": 574919851.02,
-          "funding_rate": 6.8e-05,
-          "index_basis": 0.00014755246926
+          "open_interest": 377310892.75,
+          "volume_24h": 585963779.05,
+          "funding_rate": 2.1e-05,
+          "index_basis": -0.00010002749151
         },
         {
           "exchange_name": "OrangeX",
           "market_pair_symbol": "ZEC/USDT",
-          "open_interest": 338769944.83,
-          "volume_24h": 985189207.95,
+          "open_interest": 351780126.85,
+          "volume_24h": 1060917442.09,
           "funding_rate": 0.0001,
-          "index_basis": 0.00046173644864
+          "index_basis": 0.00061561177317
+        },
+        {
+          "exchange_name": "AEGET",
+          "market_pair_symbol": "ZEC/USDT",
+          "open_interest": 338962009.14,
+          "volume_24h": 347972880.12,
+          "funding_rate": 0.0,
+          "index_basis": -9.152045616e-05
         },
         {
           "exchange_name": "ASTX",
           "market_pair_symbol": "ZEC/USDT",
-          "open_interest": 244732412.27,
-          "volume_24h": 348480764.95,
+          "open_interest": 237986850.44,
+          "volume_24h": 349690052.48,
           "funding_rate": 0.0,
-          "index_basis": -0.00017897580219
+          "index_basis": -0.00011247226288
         }
       ]
     },
     "DOGE": {
-      "receipt_id": "20261206T231541Z:derivs_pairs_DOGE",
+      "receipt_id": "20261207T075248Z:derivs_pairs_DOGE",
       "pair_count": 100,
-      "total_open_interest": 2573273499.38,
+      "total_open_interest": 2576553210.43,
       "venues": [
         {
           "exchange_name": "BVOX",
           "market_pair_symbol": "DOGE/USDT",
-          "open_interest": 974183323.87,
-          "volume_24h": 14232203.56,
-          "funding_rate": 5.2e-05,
-          "index_basis": 0.00204153155756
+          "open_interest": 957470119.73,
+          "volume_24h": 26383863.62,
+          "funding_rate": 7.4e-05,
+          "index_basis": 0.00121780121752
         },
         {
           "exchange_name": "Coincall",
           "market_pair_symbol": "DOGE/USD",
-          "open_interest": 323340749.63,
-          "volume_24h": 815775.36,
-          "funding_rate": 9.737e-05,
-          "index_basis": 0.00061308370891
+          "open_interest": 331351451.12,
+          "volume_24h": 831168.77,
+          "funding_rate": -5.178e-05,
+          "index_basis": 0.00040845729986
         },
         {
           "exchange_name": "Binance",
           "market_pair_symbol": "DOGE/USDT",
-          "open_interest": 114975523.1,
-          "volume_24h": 381191871.83,
-          "funding_rate": 9.785e-05,
-          "index_basis": -6.104504453e-05
-        },
-        {
-          "exchange_name": "OrangeX",
-          "market_pair_symbol": "DOGE/USDT",
-          "open_interest": 104511791.56,
-          "volume_24h": 281004785.05,
-          "funding_rate": 0.0001,
-          "index_basis": 0.00053061517742
+          "open_interest": 116505565.9,
+          "volume_24h": 387193936.22,
+          "funding_rate": -5.178e-05,
+          "index_basis": 2.065117034e-05
         },
         {
           "exchange_name": "DigiFinex",
           "market_pair_symbol": "DOGE/USDT",
-          "open_interest": 102270793.61,
-          "volume_24h": 395311346.27,
-          "funding_rate": -0.00019,
-          "index_basis": 0.00053061517742
+          "open_interest": 112095254.14,
+          "volume_24h": 410289363.54,
+          "funding_rate": -0.00028,
+          "index_basis": 0.00055514352273
+        },
+        {
+          "exchange_name": "OrangeX",
+          "market_pair_symbol": "DOGE/USDT",
+          "open_interest": 99286539.46,
+          "volume_24h": 288317968.37,
+          "funding_rate": -0.0001,
+          "index_basis": 0.00095994041035
         },
         {
           "exchange_name": "CEEX exchange",
           "market_pair_symbol": "DOGE/USDT",
-          "open_interest": 100437271.47,
-          "volume_24h": 192722494.15,
-          "funding_rate": -0.0001,
-          "index_basis": -8.212498314e-05
+          "open_interest": 95417328.98,
+          "volume_24h": 192812649.0,
+          "funding_rate": 0.0001,
+          "index_basis": -0.00012926886286
         }
       ]
     },
     "LINK": {
-      "receipt_id": "20261206T231541Z:derivs_pairs_LINK",
+      "receipt_id": "20261207T075248Z:derivs_pairs_LINK",
       "pair_count": 100,
-      "total_open_interest": 1173345501.63,
+      "total_open_interest": 1337583264.16,
       "venues": [
         {
           "exchange_name": "Cofinex",
           "market_pair_symbol": "LINK/USDT",
-          "open_interest": 203724809.72,
-          "volume_24h": 8562617.31,
-          "funding_rate": -1.1e-05,
-          "index_basis": 0.00058168220735
+          "open_interest": 202366033.01,
+          "volume_24h": 8687124.82,
+          "funding_rate": 6.9e-05,
+          "index_basis": 0.00178867690747
+        },
+        {
+          "exchange_name": "Coincall",
+          "market_pair_symbol": "LINK/USD",
+          "open_interest": 161003573.96,
+          "volume_24h": 220399.7,
+          "funding_rate": 1.207e-05,
+          "index_basis": 0.00039401304492
         },
         {
           "exchange_name": "BVOX",
           "market_pair_symbol": "LINK/USDT",
-          "open_interest": 164654983.81,
-          "volume_24h": 3554077.98,
-          "funding_rate": 1.1e-05,
-          "index_basis": -0.00433233635407
+          "open_interest": 154958211.83,
+          "volume_24h": 7931885.51,
+          "funding_rate": 4.3e-05,
+          "index_basis": -0.00171503035919
         },
         {
           "exchange_name": "Echobit",
           "market_pair_symbol": "LINK/USDT",
-          "open_interest": 115004332.11,
-          "volume_24h": 18751361.93,
-          "funding_rate": -5.49e-05,
-          "index_basis": -1.577809555e-05
+          "open_interest": 116661097.76,
+          "volume_24h": 19570824.73,
+          "funding_rate": -2.049e-05,
+          "index_basis": 0.00034959599852
         },
         {
           "exchange_name": "CEEX exchange",
           "market_pair_symbol": "LINK/USDT",
-          "open_interest": 100204671.07,
-          "volume_24h": 176993492.55,
-          "funding_rate": -0.0001,
-          "index_basis": 5.064165592e-05
+          "open_interest": 99855283.78,
+          "volume_24h": 195890462.29,
+          "funding_rate": 0.0001,
+          "index_basis": -0.00012918734355
         },
         {
           "exchange_name": "Tapbit",
           "market_pair_symbol": "LINK/USDT",
-          "open_interest": 68760550.91,
-          "volume_24h": 66541855.71,
+          "open_interest": 69767580.36,
+          "volume_24h": 71323544.02,
           "funding_rate": 0.0001,
-          "index_basis": -8.220628127e-05
-        },
-        {
-          "exchange_name": "FameEX",
-          "market_pair_symbol": "LINK/USDT",
-          "open_interest": 56049557.97,
-          "volume_24h": 59100214.05,
-          "funding_rate": -5.475e-05,
-          "index_basis": 0.0013621966351
+          "index_basis": 0.00021864882713
         }
       ]
     },
     "XMR": {
-      "receipt_id": "20261206T231541Z:derivs_pairs_XMR",
+      "receipt_id": "20261207T075248Z:derivs_pairs_XMR",
       "pair_count": 66,
-      "total_open_interest": 1668055533.38,
+      "total_open_interest": 1656015610.61,
       "venues": [
         {
           "exchange_name": "Cofinex",
           "market_pair_symbol": "XMR/USDT",
-          "open_interest": 1426386702.57,
-          "volume_24h": 21911304.63,
+          "open_interest": 1403810916.75,
+          "volume_24h": 27389715.95,
           "funding_rate": 0.0001,
-          "index_basis": 8.909867893e-05
+          "index_basis": -0.00211637552185
         },
         {
           "exchange_name": "AEGET",
           "market_pair_symbol": "XMR/USDT",
-          "open_interest": 43249310.1,
-          "volume_24h": 41603854.87,
+          "open_interest": 47037732.43,
+          "volume_24h": 44895951.48,
           "funding_rate": 0.0,
-          "index_basis": -8.220691897e-05
+          "index_basis": -0.00025854546105
         },
         {
           "exchange_name": "Gate",
           "market_pair_symbol": "XMR/USDT",
-          "open_interest": 39522846.92,
-          "volume_24h": 1351614.34,
-          "funding_rate": 0.0003862,
-          "index_basis": -0.00156113229395
+          "open_interest": 42376065.9,
+          "volume_24h": 1531106.04,
+          "funding_rate": 0.0003022,
+          "index_basis": -0.0019282658898
         },
         {
           "exchange_name": "ASTX",
           "market_pair_symbol": "XMR/USDT",
-          "open_interest": 33816257.55,
-          "volume_24h": 46400391.13,
+          "open_interest": 36844677.64,
+          "volume_24h": 50150309.72,
           "funding_rate": 0.0,
-          "index_basis": -0.00021914351664
+          "index_basis": -3.150809489e-05
         },
         {
           "exchange_name": "Binance",
           "market_pair_symbol": "XMR/USDT",
-          "open_interest": 26904655.05,
-          "volume_24h": 71313517.23,
-          "funding_rate": 0.00094412,
-          "index_basis": -0.00019672739269
+          "open_interest": 28761524.24,
+          "volume_24h": 70974833.55,
+          "funding_rate": 0.00030336,
+          "index_basis": -4.314300005e-05
         },
         {
           "exchange_name": "Hyperliquid",
           "market_pair_symbol": "XMR/USDC",
-          "open_interest": 16302704.71,
-          "volume_24h": 35839639.14,
+          "open_interest": 17702618.66,
+          "volume_24h": 35235839.57,
           "funding_rate": 1.25e-05,
-          "index_basis": -0.00122827720937
+          "index_basis": -0.00118918616656
         }
       ]
     },
     "ADA": {
-      "receipt_id": "20261206T231541Z:derivs_pairs_ADA",
+      "receipt_id": "20261207T075248Z:derivs_pairs_ADA",
       "pair_count": 100,
-      "total_open_interest": 966668361.5,
+      "total_open_interest": 1008052428.45,
       "venues": [
-        {
-          "exchange_name": "Coincall",
-          "market_pair_symbol": "ADA/USD",
-          "open_interest": 112776125.84,
-          "volume_24h": 257339.95,
-          "funding_rate": 5.591e-05,
-          "index_basis": 0.00099820872274
-        },
         {
           "exchange_name": "CEEX exchange",
           "market_pair_symbol": "ADA/USDT",
-          "open_interest": 108029400.86,
-          "volume_24h": 251691175.5,
+          "open_interest": 131312182.28,
+          "volume_24h": 250793440.99,
           "funding_rate": -0.0001,
-          "index_basis": -0.00086227242975
+          "index_basis": -0.00012921125771
+        },
+        {
+          "exchange_name": "Coincall",
+          "market_pair_symbol": "ADA/USD",
+          "open_interest": 114669575.46,
+          "volume_24h": 257935.07,
+          "funding_rate": -0.00015659,
+          "index_basis": 0.00145476688861
         },
         {
           "exchange_name": "Echobit",
           "market_pair_symbol": "ADA/USDT",
-          "open_interest": 102576956.78,
-          "volume_24h": 74026248.26,
-          "funding_rate": -2.059e-05,
-          "index_basis": 0.00050253852288
+          "open_interest": 104286311.95,
+          "volume_24h": 75077396.15,
+          "funding_rate": 4.76e-06,
+          "index_basis": 0.00053216052739
         },
         {
           "exchange_name": "BVOX",
           "market_pair_symbol": "ADA/USDT",
-          "open_interest": 56192059.96,
-          "volume_24h": 3147072.53,
-          "funding_rate": -8.5e-05,
-          "index_basis": -0.00322107977687
-        },
-        {
-          "exchange_name": "Binance",
-          "market_pair_symbol": "ADA/USDT",
-          "open_interest": 48523846.99,
-          "volume_24h": 120919356.68,
-          "funding_rate": 5.595e-05,
-          "index_basis": -8.217712778e-05
+          "open_interest": 56187282.3,
+          "volume_24h": 9363358.84,
+          "funding_rate": 0.000114,
+          "index_basis": -0.00396372662082
         },
         {
           "exchange_name": "BTCC",
           "market_pair_symbol": "ADA/USDT",
-          "open_interest": 48511281.76,
-          "volume_24h": 42920043.64,
-          "funding_rate": -8.6e-05,
-          "index_basis": -8.217711926e-05
+          "open_interest": 50614261.15,
+          "volume_24h": 40347280.95,
+          "funding_rate": 0.000114,
+          "index_basis": -4.312210523e-05
+        },
+        {
+          "exchange_name": "Binance",
+          "market_pair_symbol": "ADA/USDT",
+          "open_interest": 50559655.68,
+          "volume_24h": 121956020.42,
+          "funding_rate": -0.00015659,
+          "index_basis": 0.00032306223329
         }
       ]
     },
     "XLM": {
-      "receipt_id": "20261206T231541Z:derivs_pairs_XLM",
+      "receipt_id": "20261207T075248Z:derivs_pairs_XLM",
       "pair_count": 95,
-      "total_open_interest": 396934750.4,
+      "total_open_interest": 376698340.48,
       "venues": [
         {
           "exchange_name": "Coincall",
           "market_pair_symbol": "XLM/USD",
-          "open_interest": 71215525.03,
-          "volume_24h": 146645.2,
-          "funding_rate": -6.695e-05,
-          "index_basis": 0.00034984550514
+          "open_interest": 71053461.02,
+          "volume_24h": 116788.02,
+          "funding_rate": -0.00013561,
+          "index_basis": 0.00051565516662
         },
         {
           "exchange_name": "BVOX",
           "market_pair_symbol": "XLM/USDT",
-          "open_interest": 38891664.58,
-          "volume_24h": 2045021.6,
-          "funding_rate": 8.8e-05,
-          "index_basis": -0.00381673625618
+          "open_interest": 38882624.48,
+          "volume_24h": 4961688.17,
+          "funding_rate": 0.000209,
+          "index_basis": -0.0010625360853
+        },
+        {
+          "exchange_name": "Gate",
+          "market_pair_symbol": "XLM/USDT",
+          "open_interest": 29026712.17,
+          "volume_24h": 32837631.03,
+          "funding_rate": -0.0002122,
+          "index_basis": 0.00111496382293
         },
         {
           "exchange_name": "ASTX",
           "market_pair_symbol": "XLM/USDT",
-          "open_interest": 32248418.87,
-          "volume_24h": 45166686.61,
+          "open_interest": 26338895.53,
+          "volume_24h": 37400786.27,
           "funding_rate": 0.0,
-          "index_basis": -8.220925266e-05
-        },
-        {
-          "exchange_name": "Gate",
-          "market_pair_symbol": "XLM/USDT",
-          "open_interest": 28360210.07,
-          "volume_24h": 42698787.23,
-          "funding_rate": -0.0001383,
-          "index_basis": -0.00048435158794
-        },
-        {
-          "exchange_name": "Binance",
-          "market_pair_symbol": "XLM/USDT",
-          "open_interest": 24876067.59,
-          "volume_24h": 67379239.17,
-          "funding_rate": -6.709e-05,
-          "index_basis": -8.221912114e-05
+          "index_basis": -8.306559631e-05
         },
         {
           "exchange_name": "BTCC",
           "market_pair_symbol": "XLM/USDT",
-          "open_interest": 24850750.92,
-          "volume_24h": 32496885.73,
-          "funding_rate": 0.000121,
-          "index_basis": -8.217960646e-05
+          "open_interest": 24748974.49,
+          "volume_24h": 24900384.23,
+          "funding_rate": 0.000195,
+          "index_basis": -4.31541259e-05
+        },
+        {
+          "exchange_name": "Binance",
+          "market_pair_symbol": "XLM/USDT",
+          "open_interest": 24684398.1,
+          "volume_24h": 53702887.76,
+          "funding_rate": -0.00013561,
+          "index_basis": 4.09164626e-05
         }
       ]
     },
     "NEAR": {
-      "receipt_id": "20261206T231541Z:derivs_pairs_NEAR",
+      "receipt_id": "20261207T075248Z:derivs_pairs_NEAR",
       "pair_count": 100,
-      "total_open_interest": 1765978268.91,
+      "total_open_interest": 1786374192.93,
       "venues": [
         {
           "exchange_name": "Cofinex",
           "market_pair_symbol": "NEAR/USDT",
-          "open_interest": 369896870.95,
-          "volume_24h": 22027849.06,
-          "funding_rate": 0.0001,
-          "index_basis": 0.00060631874712
+          "open_interest": 368708613.01,
+          "volume_24h": 20340241.46,
+          "funding_rate": -9.6e-05,
+          "index_basis": 0.00065448163365
         },
         {
           "exchange_name": "Coincall",
           "market_pair_symbol": "NEAR/USD",
-          "open_interest": 248270734.15,
-          "volume_24h": 603287.37,
-          "funding_rate": 6.092e-05,
-          "index_basis": 0.00058242012858
+          "open_interest": 245229045.31,
+          "volume_24h": 676061.07,
+          "funding_rate": -8.124e-05,
+          "index_basis": 0.00059620778934
         },
         {
           "exchange_name": "Binance",
           "market_pair_symbol": "NEAR/USDT",
-          "open_interest": 111249688.94,
-          "volume_24h": 289334533.43,
-          "funding_rate": 5.986e-05,
-          "index_basis": -4.446072131e-05
+          "open_interest": 113766528.42,
+          "volume_24h": 321477646.35,
+          "funding_rate": -8.124e-05,
+          "index_basis": -4.314212032e-05
         },
         {
           "exchange_name": "BTCC",
           "market_pair_symbol": "NEAR/USDT",
-          "open_interest": 110880655.51,
-          "volume_24h": 150066753.34,
+          "open_interest": 113600024.17,
+          "volume_24h": 150292204.29,
           "funding_rate": 1e-05,
-          "index_basis": -8.220580129e-05
+          "index_basis": -4.314330767e-05
         },
         {
           "exchange_name": "Gate",
           "market_pair_symbol": "NEAR/USDT",
-          "open_interest": 101438315.0,
-          "volume_24h": 126875756.64,
-          "funding_rate": 2.16e-05,
-          "index_basis": 0.00036499681176
+          "open_interest": 112134267.97,
+          "volume_24h": 148279916.53,
+          "funding_rate": -0.0001589,
+          "index_basis": 0.00020080310619
         },
         {
           "exchange_name": "WEEX",
           "market_pair_symbol": "NEAR/USDT",
-          "open_interest": 100439650.18,
-          "volume_24h": 222880493.36,
-          "funding_rate": 8.348e-05,
-          "index_basis": -8.220763117e-05
+          "open_interest": 103501502.93,
+          "volume_24h": 245950738.12,
+          "funding_rate": 5.867e-05,
+          "index_basis": -4.314194271e-05
         }
       ]
     },
     "BCH": {
-      "receipt_id": "20261206T231541Z:derivs_pairs_BCH",
+      "receipt_id": "20261207T075248Z:derivs_pairs_BCH",
       "pair_count": 100,
-      "total_open_interest": 1757182148.09,
+      "total_open_interest": 1781795154.06,
       "venues": [
         {
           "exchange_name": "Cofinex",
           "market_pair_symbol": "BCH/USDT",
-          "open_interest": 938871248.94,
-          "volume_24h": 7663877.55,
-          "funding_rate": -0.000107,
-          "index_basis": 0.00036087096438
+          "open_interest": 952093931.88,
+          "volume_24h": 6252377.33,
+          "funding_rate": -0.000341,
+          "index_basis": 0.00071229887308
         },
         {
           "exchange_name": "Tapbit",
           "market_pair_symbol": "BCH/USDT",
-          "open_interest": 163424238.38,
-          "volume_24h": 62013079.61,
-          "funding_rate": 0.000134,
-          "index_basis": -8.220693281e-05
+          "open_interest": 167698314.61,
+          "volume_24h": 64137113.2,
+          "funding_rate": 6.1e-05,
+          "index_basis": 0.00011890354258
         },
         {
           "exchange_name": "Coincall",
           "market_pair_symbol": "BCH/USD",
-          "open_interest": 82140607.51,
-          "volume_24h": 212017.83,
-          "funding_rate": 6.43e-06,
-          "index_basis": 0.0011612517037
+          "open_interest": 84384748.37,
+          "volume_24h": 213483.6,
+          "funding_rate": -9.272e-05,
+          "index_basis": 0.00109792666747
         },
         {
           "exchange_name": "BASEKX",
           "market_pair_symbol": "BCH/USDT",
-          "open_interest": 60938325.95,
-          "volume_24h": 144627776.61,
+          "open_interest": 65676968.73,
+          "volume_24h": 157551726.12,
           "funding_rate": 0.0,
-          "index_basis": -0.00029775238386
-        },
-        {
-          "exchange_name": "BVOX",
-          "market_pair_symbol": "BCH/USD",
-          "open_interest": 39186923.34,
-          "volume_24h": 54795.54,
-          "funding_rate": 6.1e-05,
-          "index_basis": -0.00471741431663
+          "index_basis": -4.314301181e-05
         },
         {
           "exchange_name": "BTCC",
           "market_pair_symbol": "BCH/USDT",
-          "open_interest": 38175283.26,
-          "volume_24h": 20364061.01,
-          "funding_rate": 2.1e-05,
-          "index_basis": -8.220692186e-05
+          "open_interest": 39229779.21,
+          "volume_24h": 21752991.92,
+          "funding_rate": 0.000101,
+          "index_basis": -4.314298075e-05
+        },
+        {
+          "exchange_name": "Binance",
+          "market_pair_symbol": "BCH/USDT",
+          "open_interest": 39099953.96,
+          "volume_24h": 96288231.69,
+          "funding_rate": -9.272e-05,
+          "index_basis": 0.00036159607359
         }
       ]
     },
     "CC": {
-      "receipt_id": "20261206T231541Z:derivs_pairs_CC",
+      "receipt_id": "20261207T075248Z:derivs_pairs_CC",
       "pair_count": 44,
-      "total_open_interest": 32879342.41,
+      "total_open_interest": 32131954.8,
       "venues": [
         {
           "exchange_name": "Binance",
           "market_pair_symbol": "CC/USDT",
-          "open_interest": 9904155.27,
-          "volume_24h": 4241906.06,
-          "funding_rate": 5e-05,
-          "index_basis": -8.221731735e-05
+          "open_interest": 9875470.42,
+          "volume_24h": 3681568.04,
+          "funding_rate": 4.922e-05,
+          "index_basis": -1.805737221e-05
         },
         {
           "exchange_name": "Bybit",
           "market_pair_symbol": "CC/USDT",
-          "open_interest": 4511394.08,
-          "volume_24h": 1313182.98,
-          "funding_rate": -0.00014114,
-          "index_basis": 0.00073859575592
+          "open_interest": 4555039.74,
+          "volume_24h": 1177381.16,
+          "funding_rate": 2.755e-05,
+          "index_basis": 0.00050338899652
         },
         {
           "exchange_name": "WEEX",
           "market_pair_symbol": "CC/USDT",
-          "open_interest": 3962460.57,
-          "volume_24h": 217892.36,
+          "open_interest": 3985949.63,
+          "volume_24h": 191366.51,
           "funding_rate": 5e-05,
-          "index_basis": -0.00021924978564
+          "index_basis": -4.310230235e-05
         },
         {
           "exchange_name": "WhiteBIT",
           "market_pair_symbol": "CC/USDT",
-          "open_interest": 2224666.2,
-          "volume_24h": 3114515.87,
+          "open_interest": 2231610.84,
+          "volume_24h": 3065840.68,
           "funding_rate": 5e-05,
-          "index_basis": 0.01044490750331
+          "index_basis": 0.01428619713238
         },
         {
           "exchange_name": "OKX",
           "market_pair_symbol": "CC/USDT",
-          "open_interest": 2114388.6,
-          "volume_24h": 1407469.85,
-          "funding_rate": -0.0001686865408187,
-          "index_basis": 0.00556172315757
+          "open_interest": 2155717.88,
+          "volume_24h": 1130869.82,
+          "funding_rate": -1.56799744805e-05,
+          "index_basis": 0.00021076939571
         },
         {
           "exchange_name": "Hyperliquid",
           "market_pair_symbol": "CC/USDC",
-          "open_interest": 1888900.9,
-          "volume_24h": 975406.9,
+          "open_interest": 1834018.38,
+          "volume_24h": 989446.63,
           "funding_rate": 1.25e-05,
-          "index_basis": -0.00299759903461
+          "index_basis": -0.00130546522004
         }
       ]
     },
     "LTC": {
-      "receipt_id": "20261206T231541Z:derivs_pairs_LTC",
+      "receipt_id": "20261207T075248Z:derivs_pairs_LTC",
       "pair_count": 100,
-      "total_open_interest": 637192850.19,
+      "total_open_interest": 648456817.88,
       "venues": [
         {
           "exchange_name": "Coincall",
           "market_pair_symbol": "LTC/USD",
-          "open_interest": 100063902.33,
-          "volume_24h": 317345.15,
-          "funding_rate": -3.918e-05,
-          "index_basis": 0.00074073779912
+          "open_interest": 102401676.46,
+          "volume_24h": 364041.98,
+          "funding_rate": -8.037e-05,
+          "index_basis": 0.00058871460208
         },
         {
           "exchange_name": "Cofinex",
           "market_pair_symbol": "LTC/USDT",
-          "open_interest": 58514577.57,
-          "volume_24h": 3141793.73,
-          "funding_rate": -7.3e-05,
-          "index_basis": 0.00078945108174
+          "open_interest": 59556476.82,
+          "volume_24h": 3065374.53,
+          "funding_rate": 6.9e-05,
+          "index_basis": 0.00052522485973
         },
         {
           "exchange_name": "Gate",
           "market_pair_symbol": "LTC/USDT",
-          "open_interest": 49015761.92,
-          "volume_24h": 89842138.31,
-          "funding_rate": -3.19e-05,
-          "index_basis": 0.0004988983326
+          "open_interest": 50278916.56,
+          "volume_24h": 98218521.15,
+          "funding_rate": 1.78e-05,
+          "index_basis": 0.00080940883151
         },
         {
           "exchange_name": "FameEX",
           "market_pair_symbol": "LTC/USDT",
           "open_interest": 44140913.79,
-          "volume_24h": 220696856.57,
-          "funding_rate": -5.082e-05,
-          "index_basis": 0.00019236881447
+          "volume_24h": 251409724.76,
+          "funding_rate": -1.769e-05,
+          "index_basis": 0.00057570874238
         },
         {
           "exchange_name": "BTCC",
           "market_pair_symbol": "LTC/USDT",
-          "open_interest": 33961436.76,
-          "volume_24h": 53807914.29,
-          "funding_rate": 5e-05,
-          "index_basis": -8.220697816e-05
+          "open_interest": 34539924.24,
+          "volume_24h": 57872082.74,
+          "funding_rate": 8.7e-05,
+          "index_basis": -4.314293548e-05
         },
         {
           "exchange_name": "Binance",
           "market_pair_symbol": "LTC/USDT",
-          "open_interest": 33886059.33,
-          "volume_24h": 74557843.9,
-          "funding_rate": -3.824e-05,
-          "index_basis": -6.215152379e-05
+          "open_interest": 34465914.07,
+          "volume_24h": 85871149.07,
+          "funding_rate": -8.037e-05,
+          "index_basis": -4.314286744e-05
         }
       ]
     }
@@ -1259,6 +1259,14 @@
       "btc_long_liq_4h": 24483699.69,
       "btc_long_liq_24h": 102559988.42,
       "total_exchange_liq_24h": 488368119.96
+    },
+    {
+      "captured_at": "2026-12-07T07:52:48.654845+00:00",
+      "btc_oi_usd": 74386777215.27,
+      "btc_funding_rate": -3.2520720075870886e-05,
+      "btc_long_liq_4h": 6192537.58,
+      "btc_long_liq_24h": 100702199.36,
+      "total_exchange_liq_24h": 560702058.02
     }
   ]
 }

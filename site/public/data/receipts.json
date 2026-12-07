@@ -2106,218 +2106,218 @@
     "source_file": "data/snapshots/20261206T170011Z.json",
     "curl": "curl -sS -H \"X-CMC_PRO_API_KEY: $CMC_API_KEY\" \"https://pro-api.coinmarketcap.com/v5/cryptocurrency/derivatives/market-pairs/list/latest?crypto_id=328\""
   },
-  "20261206T231541Z:liquidations_exchange": {
-    "receipt_id": "20261206T231541Z:liquidations_exchange",
+  "20261207T075248Z:liquidations_exchange": {
+    "receipt_id": "20261207T075248Z:liquidations_exchange",
     "endpoint": "/v5/derivatives/liquidations/exchange/list/latest",
     "params": {},
-    "captured_at": "2026-12-06T23:15:41.045197+00:00",
+    "captured_at": "2026-12-07T07:52:48.654845+00:00",
     "credit_count": 1,
-    "sha256": "5ee27147373a954e7942b8ec4d661f7ae9a889dce9f940efc67e30980756b91d",
-    "source_file": "data/snapshots/20261206T231541Z.json",
+    "sha256": "5b2df4ed912cb05b53dfc57320446aff4fac8fda85327a7ab9e0bec68ddbaa70",
+    "source_file": "data/snapshots/20261207T075248Z.json",
     "curl": "curl -sS -H \"X-CMC_PRO_API_KEY: $CMC_API_KEY\" \"https://pro-api.coinmarketcap.com/v5/derivatives/liquidations/exchange/list/latest\""
   },
-  "20261206T231541Z:derivs_pairs_BTC": {
-    "receipt_id": "20261206T231541Z:derivs_pairs_BTC",
+  "20261207T075248Z:derivs_pairs_BTC": {
+    "receipt_id": "20261207T075248Z:derivs_pairs_BTC",
     "endpoint": "/v5/cryptocurrency/derivatives/market-pairs/list/latest",
     "params": {
       "crypto_id": "1"
     },
-    "captured_at": "2026-12-06T23:15:41.045197+00:00",
+    "captured_at": "2026-12-07T07:52:48.654845+00:00",
     "credit_count": 1,
-    "sha256": "2051973338fbb789b999b0a37096b946352c665195d792dc89fc3b24a4d310c6",
-    "source_file": "data/snapshots/20261206T231541Z.json",
+    "sha256": "f396e039b239ea991f44e155acf051e3f010a80ff93f376aebb0a2cd7ae5554f",
+    "source_file": "data/snapshots/20261207T075248Z.json",
     "curl": "curl -sS -H \"X-CMC_PRO_API_KEY: $CMC_API_KEY\" \"https://pro-api.coinmarketcap.com/v5/cryptocurrency/derivatives/market-pairs/list/latest?crypto_id=1\""
   },
-  "20261206T231541Z:derivs_pairs_ETH": {
-    "receipt_id": "20261206T231541Z:derivs_pairs_ETH",
+  "20261207T075248Z:derivs_pairs_ETH": {
+    "receipt_id": "20261207T075248Z:derivs_pairs_ETH",
     "endpoint": "/v5/cryptocurrency/derivatives/market-pairs/list/latest",
     "params": {
       "crypto_id": "1027"
     },
-    "captured_at": "2026-12-06T23:15:41.045197+00:00",
+    "captured_at": "2026-12-07T07:52:48.654845+00:00",
     "credit_count": 1,
-    "sha256": "fbb49e322d3d83eba6ecb404081173088c65ea34b612891de29f35c174b23332",
-    "source_file": "data/snapshots/20261206T231541Z.json",
+    "sha256": "3571ce90eeda4fd88e0f4692e1c3f5ad12f227cc88b114a96bc618e68f075fc4",
+    "source_file": "data/snapshots/20261207T075248Z.json",
     "curl": "curl -sS -H \"X-CMC_PRO_API_KEY: $CMC_API_KEY\" \"https://pro-api.coinmarketcap.com/v5/cryptocurrency/derivatives/market-pairs/list/latest?crypto_id=1027\""
   },
-  "20261206T231541Z:derivs_pairs_BNB": {
-    "receipt_id": "20261206T231541Z:derivs_pairs_BNB",
+  "20261207T075248Z:derivs_pairs_BNB": {
+    "receipt_id": "20261207T075248Z:derivs_pairs_BNB",
     "endpoint": "/v5/cryptocurrency/derivatives/market-pairs/list/latest",
     "params": {
       "crypto_id": "1839"
     },
-    "captured_at": "2026-12-06T23:15:41.045197+00:00",
+    "captured_at": "2026-12-07T07:52:48.654845+00:00",
     "credit_count": 1,
-    "sha256": "8dc982bd6fde97ae9d417c2fb1c21a312d6156fa5ca538aea4439dada7d08794",
-    "source_file": "data/snapshots/20261206T231541Z.json",
+    "sha256": "4752da0a39c2f933bcfceaad483b23c1c9bd5ab7492ec0b5a6882a67c5bea3ab",
+    "source_file": "data/snapshots/20261207T075248Z.json",
     "curl": "curl -sS -H \"X-CMC_PRO_API_KEY: $CMC_API_KEY\" \"https://pro-api.coinmarketcap.com/v5/cryptocurrency/derivatives/market-pairs/list/latest?crypto_id=1839\""
   },
-  "20261206T231541Z:derivs_pairs_XRP": {
-    "receipt_id": "20261206T231541Z:derivs_pairs_XRP",
+  "20261207T075248Z:derivs_pairs_XRP": {
+    "receipt_id": "20261207T075248Z:derivs_pairs_XRP",
     "endpoint": "/v5/cryptocurrency/derivatives/market-pairs/list/latest",
     "params": {
       "crypto_id": "52"
     },
-    "captured_at": "2026-12-06T23:15:41.045197+00:00",
+    "captured_at": "2026-12-07T07:52:48.654845+00:00",
     "credit_count": 1,
-    "sha256": "6918b195b04a2aaab50025931e13a8f24484f65b8ae0a180ebff5fb0e86c3e74",
-    "source_file": "data/snapshots/20261206T231541Z.json",
+    "sha256": "1f15a55b7591372762f47fd4d8923a549aa2d9af2fdc79767fe43fc9b74de334",
+    "source_file": "data/snapshots/20261207T075248Z.json",
     "curl": "curl -sS -H \"X-CMC_PRO_API_KEY: $CMC_API_KEY\" \"https://pro-api.coinmarketcap.com/v5/cryptocurrency/derivatives/market-pairs/list/latest?crypto_id=52\""
   },
-  "20261206T231541Z:derivs_pairs_SOL": {
-    "receipt_id": "20261206T231541Z:derivs_pairs_SOL",
+  "20261207T075248Z:derivs_pairs_SOL": {
+    "receipt_id": "20261207T075248Z:derivs_pairs_SOL",
     "endpoint": "/v5/cryptocurrency/derivatives/market-pairs/list/latest",
     "params": {
       "crypto_id": "5426"
     },
-    "captured_at": "2026-12-06T23:15:41.045197+00:00",
+    "captured_at": "2026-12-07T07:52:48.654845+00:00",
     "credit_count": 1,
-    "sha256": "ad103f81db53c7c7be531ccb9d49916af52dfbd157adaea2918f5f0d160b39e7",
-    "source_file": "data/snapshots/20261206T231541Z.json",
+    "sha256": "679ffea045025bb5ae688ab162de352d508136ec19a25ef5cdb9096ce043dd6c",
+    "source_file": "data/snapshots/20261207T075248Z.json",
     "curl": "curl -sS -H \"X-CMC_PRO_API_KEY: $CMC_API_KEY\" \"https://pro-api.coinmarketcap.com/v5/cryptocurrency/derivatives/market-pairs/list/latest?crypto_id=5426\""
   },
-  "20261206T231541Z:derivs_pairs_TRX": {
-    "receipt_id": "20261206T231541Z:derivs_pairs_TRX",
+  "20261207T075248Z:derivs_pairs_TRX": {
+    "receipt_id": "20261207T075248Z:derivs_pairs_TRX",
     "endpoint": "/v5/cryptocurrency/derivatives/market-pairs/list/latest",
     "params": {
       "crypto_id": "1958"
     },
-    "captured_at": "2026-12-06T23:15:41.045197+00:00",
+    "captured_at": "2026-12-07T07:52:48.654845+00:00",
     "credit_count": 1,
-    "sha256": "f2320697f05fabb3fd005fe724f9587575a8b50e27a000c6adf6fa919abb0e3c",
-    "source_file": "data/snapshots/20261206T231541Z.json",
+    "sha256": "22097aad18eefd6ca52c0dd40fd29958ac6adec13df5b026f8115c9c564ec4ef",
+    "source_file": "data/snapshots/20261207T075248Z.json",
     "curl": "curl -sS -H \"X-CMC_PRO_API_KEY: $CMC_API_KEY\" \"https://pro-api.coinmarketcap.com/v5/cryptocurrency/derivatives/market-pairs/list/latest?crypto_id=1958\""
   },
-  "20261206T231541Z:derivs_pairs_HYPE": {
-    "receipt_id": "20261206T231541Z:derivs_pairs_HYPE",
+  "20261207T075248Z:derivs_pairs_HYPE": {
+    "receipt_id": "20261207T075248Z:derivs_pairs_HYPE",
     "endpoint": "/v5/cryptocurrency/derivatives/market-pairs/list/latest",
     "params": {
       "crypto_id": "32196"
     },
-    "captured_at": "2026-12-06T23:15:41.045197+00:00",
+    "captured_at": "2026-12-07T07:52:48.654845+00:00",
     "credit_count": 1,
-    "sha256": "b0b5f50f2fb5057c2fe94e52f7895f43c045d2d8711345de9d1e4273518f084b",
-    "source_file": "data/snapshots/20261206T231541Z.json",
+    "sha256": "38016ea9609972d5b0b2966000dc935a8ea56d0b609cf81c0bb38d4970dbb0cb",
+    "source_file": "data/snapshots/20261207T075248Z.json",
     "curl": "curl -sS -H \"X-CMC_PRO_API_KEY: $CMC_API_KEY\" \"https://pro-api.coinmarketcap.com/v5/cryptocurrency/derivatives/market-pairs/list/latest?crypto_id=32196\""
   },
-  "20261206T231541Z:derivs_pairs_ZEC": {
-    "receipt_id": "20261206T231541Z:derivs_pairs_ZEC",
+  "20261207T075248Z:derivs_pairs_ZEC": {
+    "receipt_id": "20261207T075248Z:derivs_pairs_ZEC",
     "endpoint": "/v5/cryptocurrency/derivatives/market-pairs/list/latest",
     "params": {
       "crypto_id": "1437"
     },
-    "captured_at": "2026-12-06T23:15:41.045197+00:00",
+    "captured_at": "2026-12-07T07:52:48.654845+00:00",
     "credit_count": 1,
-    "sha256": "121945ff72ad0f8ffd45ed9011f9723777723ddb95411f52b1d387b73c85634c",
-    "source_file": "data/snapshots/20261206T231541Z.json",
+    "sha256": "c81102bdbc407cb1256099c4e7cdbf61e4e82c54c8aac53bbfe8b1a18f642b16",
+    "source_file": "data/snapshots/20261207T075248Z.json",
     "curl": "curl -sS -H \"X-CMC_PRO_API_KEY: $CMC_API_KEY\" \"https://pro-api.coinmarketcap.com/v5/cryptocurrency/derivatives/market-pairs/list/latest?crypto_id=1437\""
   },
-  "20261206T231541Z:derivs_pairs_DOGE": {
-    "receipt_id": "20261206T231541Z:derivs_pairs_DOGE",
+  "20261207T075248Z:derivs_pairs_DOGE": {
+    "receipt_id": "20261207T075248Z:derivs_pairs_DOGE",
     "endpoint": "/v5/cryptocurrency/derivatives/market-pairs/list/latest",
     "params": {
       "crypto_id": "74"
     },
-    "captured_at": "2026-12-06T23:15:41.045197+00:00",
+    "captured_at": "2026-12-07T07:52:48.654845+00:00",
     "credit_count": 1,
-    "sha256": "a34d4a44776e42df80d633b7ab6e335204b72d223db85bc3ec7559e41020c4fe",
-    "source_file": "data/snapshots/20261206T231541Z.json",
+    "sha256": "742c2b48d0ccf5df07d7ef21234f4a5e92899868d35c56cacd7b76c70a63838a",
+    "source_file": "data/snapshots/20261207T075248Z.json",
     "curl": "curl -sS -H \"X-CMC_PRO_API_KEY: $CMC_API_KEY\" \"https://pro-api.coinmarketcap.com/v5/cryptocurrency/derivatives/market-pairs/list/latest?crypto_id=74\""
   },
-  "20261206T231541Z:derivs_pairs_LINK": {
-    "receipt_id": "20261206T231541Z:derivs_pairs_LINK",
+  "20261207T075248Z:derivs_pairs_LINK": {
+    "receipt_id": "20261207T075248Z:derivs_pairs_LINK",
     "endpoint": "/v5/cryptocurrency/derivatives/market-pairs/list/latest",
     "params": {
       "crypto_id": "1975"
     },
-    "captured_at": "2026-12-06T23:15:41.045197+00:00",
+    "captured_at": "2026-12-07T07:52:48.654845+00:00",
     "credit_count": 1,
-    "sha256": "dc60dc7c68684f7b0c138729e503928a2a4ca80a533a1f2464b8ca085690b1dc",
-    "source_file": "data/snapshots/20261206T231541Z.json",
+    "sha256": "0002be1681f2ec887068d6c99463e83a10e5e084faf035a8fd70136c70d30caf",
+    "source_file": "data/snapshots/20261207T075248Z.json",
     "curl": "curl -sS -H \"X-CMC_PRO_API_KEY: $CMC_API_KEY\" \"https://pro-api.coinmarketcap.com/v5/cryptocurrency/derivatives/market-pairs/list/latest?crypto_id=1975\""
   },
-  "20261206T231541Z:derivs_pairs_XMR": {
-    "receipt_id": "20261206T231541Z:derivs_pairs_XMR",
+  "20261207T075248Z:derivs_pairs_XMR": {
+    "receipt_id": "20261207T075248Z:derivs_pairs_XMR",
     "endpoint": "/v5/cryptocurrency/derivatives/market-pairs/list/latest",
     "params": {
       "crypto_id": "328"
     },
-    "captured_at": "2026-12-06T23:15:41.045197+00:00",
+    "captured_at": "2026-12-07T07:52:48.654845+00:00",
     "credit_count": 1,
-    "sha256": "52ab0c9c523b76cedb26325fd71cc594c42acb67118a88e97b4c0ac8df4e3db5",
-    "source_file": "data/snapshots/20261206T231541Z.json",
+    "sha256": "1e72d77be189204cd2592b6ad01cf6f33e283a949a32904eda08d581c248a416",
+    "source_file": "data/snapshots/20261207T075248Z.json",
     "curl": "curl -sS -H \"X-CMC_PRO_API_KEY: $CMC_API_KEY\" \"https://pro-api.coinmarketcap.com/v5/cryptocurrency/derivatives/market-pairs/list/latest?crypto_id=328\""
   },
-  "20261206T231541Z:derivs_pairs_ADA": {
-    "receipt_id": "20261206T231541Z:derivs_pairs_ADA",
+  "20261207T075248Z:derivs_pairs_ADA": {
+    "receipt_id": "20261207T075248Z:derivs_pairs_ADA",
     "endpoint": "/v5/cryptocurrency/derivatives/market-pairs/list/latest",
     "params": {
       "crypto_id": "2010"
     },
-    "captured_at": "2026-12-06T23:15:41.045197+00:00",
+    "captured_at": "2026-12-07T07:52:48.654845+00:00",
     "credit_count": 1,
-    "sha256": "29ab115d894dee5bfb5db30a87aaf0997d86fbe690fb4d61baebcb8ca486c191",
-    "source_file": "data/snapshots/20261206T231541Z.json",
+    "sha256": "0c2cfd498e13a2f120e6ad57d979b773aba7bc41bc95243287bd8f465bc5c94a",
+    "source_file": "data/snapshots/20261207T075248Z.json",
     "curl": "curl -sS -H \"X-CMC_PRO_API_KEY: $CMC_API_KEY\" \"https://pro-api.coinmarketcap.com/v5/cryptocurrency/derivatives/market-pairs/list/latest?crypto_id=2010\""
   },
-  "20261206T231541Z:derivs_pairs_XLM": {
-    "receipt_id": "20261206T231541Z:derivs_pairs_XLM",
+  "20261207T075248Z:derivs_pairs_XLM": {
+    "receipt_id": "20261207T075248Z:derivs_pairs_XLM",
     "endpoint": "/v5/cryptocurrency/derivatives/market-pairs/list/latest",
     "params": {
       "crypto_id": "512"
     },
-    "captured_at": "2026-12-06T23:15:41.045197+00:00",
+    "captured_at": "2026-12-07T07:52:48.654845+00:00",
     "credit_count": 1,
-    "sha256": "fdd3d46054c935ba09195afe615c66084a401e42445c10d2f2a8fc78cf3e0e78",
-    "source_file": "data/snapshots/20261206T231541Z.json",
+    "sha256": "98c4befe30535eef6d6166bd08b017cc6415b5c67e3db8833b69efad968f683a",
+    "source_file": "data/snapshots/20261207T075248Z.json",
     "curl": "curl -sS -H \"X-CMC_PRO_API_KEY: $CMC_API_KEY\" \"https://pro-api.coinmarketcap.com/v5/cryptocurrency/derivatives/market-pairs/list/latest?crypto_id=512\""
   },
-  "20261206T231541Z:derivs_pairs_NEAR": {
-    "receipt_id": "20261206T231541Z:derivs_pairs_NEAR",
+  "20261207T075248Z:derivs_pairs_NEAR": {
+    "receipt_id": "20261207T075248Z:derivs_pairs_NEAR",
     "endpoint": "/v5/cryptocurrency/derivatives/market-pairs/list/latest",
     "params": {
       "crypto_id": "6535"
     },
-    "captured_at": "2026-12-06T23:15:41.045197+00:00",
+    "captured_at": "2026-12-07T07:52:48.654845+00:00",
     "credit_count": 1,
-    "sha256": "073c7189538e74acd4ff6de24b0fdcfe2d42291ecf04998e6ecca352bd322b76",
-    "source_file": "data/snapshots/20261206T231541Z.json",
+    "sha256": "ac5729d4b7495def339ed62ced99065b9bd1cf76f4d84fbe5b7c7593a87dd319",
+    "source_file": "data/snapshots/20261207T075248Z.json",
     "curl": "curl -sS -H \"X-CMC_PRO_API_KEY: $CMC_API_KEY\" \"https://pro-api.coinmarketcap.com/v5/cryptocurrency/derivatives/market-pairs/list/latest?crypto_id=6535\""
   },
-  "20261206T231541Z:derivs_pairs_BCH": {
-    "receipt_id": "20261206T231541Z:derivs_pairs_BCH",
+  "20261207T075248Z:derivs_pairs_BCH": {
+    "receipt_id": "20261207T075248Z:derivs_pairs_BCH",
     "endpoint": "/v5/cryptocurrency/derivatives/market-pairs/list/latest",
     "params": {
       "crypto_id": "1831"
     },
-    "captured_at": "2026-12-06T23:15:41.045197+00:00",
+    "captured_at": "2026-12-07T07:52:48.654845+00:00",
     "credit_count": 1,
-    "sha256": "e0fb9cf190ad01b4e4bed245a26603dc284859f4c58894c8b7f1de11893956f5",
-    "source_file": "data/snapshots/20261206T231541Z.json",
+    "sha256": "d7cdd2185cdb1af333a932209d8041bc0d496178f3930c1ca99d617c856961b2",
+    "source_file": "data/snapshots/20261207T075248Z.json",
     "curl": "curl -sS -H \"X-CMC_PRO_API_KEY: $CMC_API_KEY\" \"https://pro-api.coinmarketcap.com/v5/cryptocurrency/derivatives/market-pairs/list/latest?crypto_id=1831\""
   },
-  "20261206T231541Z:derivs_pairs_CC": {
-    "receipt_id": "20261206T231541Z:derivs_pairs_CC",
+  "20261207T075248Z:derivs_pairs_CC": {
+    "receipt_id": "20261207T075248Z:derivs_pairs_CC",
     "endpoint": "/v5/cryptocurrency/derivatives/market-pairs/list/latest",
     "params": {
       "crypto_id": "37263"
     },
-    "captured_at": "2026-12-06T23:15:41.045197+00:00",
+    "captured_at": "2026-12-07T07:52:48.654845+00:00",
     "credit_count": 1,
-    "sha256": "93404c0902dd444ce1e8e2c640e8a3fda4a938c7ad0f27e25200cb874604fae3",
-    "source_file": "data/snapshots/20261206T231541Z.json",
+    "sha256": "2a3bd979eb5a1080690942f2723635b434a54f0e5cc418c57cbd229742c018db",
+    "source_file": "data/snapshots/20261207T075248Z.json",
     "curl": "curl -sS -H \"X-CMC_PRO_API_KEY: $CMC_API_KEY\" \"https://pro-api.coinmarketcap.com/v5/cryptocurrency/derivatives/market-pairs/list/latest?crypto_id=37263\""
   },
-  "20261206T231541Z:derivs_pairs_LTC": {
-    "receipt_id": "20261206T231541Z:derivs_pairs_LTC",
+  "20261207T075248Z:derivs_pairs_LTC": {
+    "receipt_id": "20261207T075248Z:derivs_pairs_LTC",
     "endpoint": "/v5/cryptocurrency/derivatives/market-pairs/list/latest",
     "params": {
       "crypto_id": "2"
     },
-    "captured_at": "2026-12-06T23:15:41.045197+00:00",
+    "captured_at": "2026-12-07T07:52:48.654845+00:00",
     "credit_count": 1,
-    "sha256": "5717f85acb2af2ac74f1c7b375e62759d746b559262ffd3a3feb3f932e60cc66",
-    "source_file": "data/snapshots/20261206T231541Z.json",
+    "sha256": "ef483327f473d17170e0415d71059712dd4e898e4a683ed126f519d8f3c97866",
+    "source_file": "data/snapshots/20261207T075248Z.json",
     "curl": "curl -sS -H \"X-CMC_PRO_API_KEY: $CMC_API_KEY\" \"https://pro-api.coinmarketcap.com/v5/cryptocurrency/derivatives/market-pairs/list/latest?crypto_id=2\""
   }
 }
