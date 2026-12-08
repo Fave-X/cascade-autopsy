@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-08T07:38:23.622193+00:00",
-  "snapshot_count": 16,
+  "generated_at": "2026-12-08T20:19:10.264542+00:00",
+  "snapshot_count": 17,
   "snapshots": [
     "2026-12-03T14:47:22.956804+00:00",
     "2026-12-03T15:14:13.996410+00:00",
@@ -17,7 +17,8 @@
     "2026-12-06T23:15:41.045197+00:00",
     "2026-12-07T07:52:48.654845+00:00",
     "2026-12-07T21:46:04.473085+00:00",
-    "2026-12-08T07:37:07.327019+00:00"
+    "2026-12-08T07:37:07.327019+00:00",
+    "2026-12-08T20:17:56.660817+00:00"
   ],
   "assets_tracked": [
     "AAVE",
@@ -225,10 +226,10 @@
     "ZEC",
     "ZRO"
   ],
-  "total_hourly_candles": 77502,
+  "total_hourly_candles": 77736,
   "history_candle_count": 75864,
-  "total_credits_used": 1378,
-  "event_count": 337,
+  "total_credits_used": 1423,
+  "event_count": 338,
   "aligned_event_count": 85,
   "config": {
     "drawdown_pct": 5.0,
