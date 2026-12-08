@@ -45,40 +45,38 @@ export default function MethodPage({ baseRate, meta, events = [] }) {
   return (
     <div className="page-stack">
       <section className="panel">
-        <p className="eyebrow">METHODOLOGY · DETERMINISTIC RULES (NO BLACK-BOX SCORES)</p>
-        <h1>How Cascade Autopsy Adjudicates Every Crash</h1>
+        <h1>How Every Crash Is Classified</h1>
         <p className="muted">
-          Every dump goes through four ordered, inspectable gates. When CoinMarketCap data is missing or stale,
-          the engine explicitly emits <strong>INCOMPLETE</strong> instead of guessing.
+          Every crash goes through four clear, transparent rules with no hidden scores. If live data is missing or too
+          old, Cascade Autopsy marks it <strong>Incomplete</strong> instead of guessing.
         </p>
 
         <div className="rules-grid">
           <SpotlightCard className="mini-card">
             <span className="badge badge-incomplete">1. INCOMPLETE</span>
             <p className="muted small">
-              Triggered if no liquidation snapshot exists within {cfg.max_snapshot_staleness_hours ?? 24}h of the
-              trough or if volume/liquidation fields are absent (e.g., spot-only assets like LEO).
+              Used when no live update exists within {cfg.max_snapshot_staleness_hours ?? 4.25}h of the crash, or when
+              a coin has no futures trading data (such as spot-only coins).
             </p>
           </SpotlightCard>
           <SpotlightCard className="mini-card">
             <span className="badge badge-flush">2. LEVERAGE FLUSH</span>
             <p className="muted small">
-              Long liquidations &ge; <strong>{defaultDom}%</strong> of total liquidations AND forced-long share &ge;{' '}
-              <strong>{defaultLiqShare.toFixed(2)}%</strong> of window volume.
+              Long liquidations are at least <strong>{defaultDom}%</strong> of all liquidations AND forced-long selling
+              is at least <strong>{defaultLiqShare.toFixed(2)}%</strong> of trading volume.
             </p>
           </SpotlightCard>
           <SpotlightCard className="mini-card">
             <span className="badge badge-wick">3. THIN-BOOK WICK</span>
             <p className="muted small">
-              Low liquidation intensity paired with bounded rebound ratio{' '}
-              <code>(close - low) / (high - low)</code> &ge;{' '}
+              Low forced liquidations combined with an immediate price bounce inside the same hour of at least{' '}
               <strong>{((cfg.wick_ratio_thin_book ?? 0.6) * 100).toFixed(0)}%</strong>.
             </p>
           </SpotlightCard>
           <SpotlightCard className="mini-card">
             <span className="badge badge-spot">4. SPOT-LED SELLING</span>
             <p className="muted small">
-              Sustained selloff without heavy forced-long liquidations or immediate thin-book snapback.
+              Steady selling across the hour without heavy forced liquidations or an immediate bounce back.
             </p>
           </SpotlightCard>
         </div>
@@ -87,13 +85,12 @@ export default function MethodPage({ baseRate, meta, events = [] }) {
       <section className="panel">
         <div className="panel-header">
           <div>
-            <p className="eyebrow">
-              <SlidersHorizontal size={12} style={{ verticalAlign: 'middle', marginRight: 5 }} />
-              INTERACTIVE THRESHOLD SENSITIVITY LAB
-            </p>
-            <h2>Stress-Test the Adjudicator Live</h2>
+            <h2>
+              <SlidersHorizontal size={16} style={{ verticalAlign: 'middle', marginRight: 7 }} />
+              Test the Rules Yourself
+            </h2>
             <p className="muted small">
-              Adjust the deterministic thresholds below to verify our classifications are robust—not cherry-picked.
+              Adjust the rule thresholds below to see how stable our classifications are across live market crashes.
             </p>
           </div>
           <button
@@ -112,7 +109,7 @@ export default function MethodPage({ baseRate, meta, events = [] }) {
         <div className="lab-sliders">
           <label className="lab-control">
             <span className="kpi-label">
-              Long Liquidation Dominance &ge; <strong className="mono">{domPct}%</strong>
+              Long Liquidation Share &ge; <strong className="mono">{domPct}%</strong>
             </span>
             <input
               type="range"
@@ -125,7 +122,7 @@ export default function MethodPage({ baseRate, meta, events = [] }) {
           </label>
           <label className="lab-control">
             <span className="kpi-label">
-              Long Liq / Window Volume &ge; <strong className="mono">{liqSharePct.toFixed(1)}%</strong>
+              Liquidations vs Volume &ge; <strong className="mono">{liqSharePct.toFixed(1)}%</strong>
             </span>
             <input
               type="range"
@@ -141,7 +138,7 @@ export default function MethodPage({ baseRate, meta, events = [] }) {
         <div className="lab-summary">
           <span className="badge badge-flush">FLUSH: {simulated.counts['LEVERAGE FLUSH']}</span>
           <span className="badge badge-spot">SPOT-LED: {simulated.counts['SPOT-LED SELLING']}</span>
-          <span className="badge badge-wick">WICK: {simulated.counts['THIN-BOOK WICK']}</span>
+          <span className="badge badge-wick">THIN-BOOK: {simulated.counts['THIN-BOOK WICK']}</span>
           <span className="badge badge-incomplete">INCOMPLETE: {simulated.counts.INCOMPLETE}</span>
           <button
             type="button"
@@ -149,7 +146,7 @@ export default function MethodPage({ baseRate, meta, events = [] }) {
             onClick={() => setShowAllChips((v) => !v)}
           >
             {showAllChips
-              ? 'Time-Aligned Only'
+              ? 'Verified Only'
               : `Show All (+${simulated.counts.INCOMPLETE} Incomplete)`}
           </button>
         </div>
@@ -170,17 +167,17 @@ export default function MethodPage({ baseRate, meta, events = [] }) {
       </section>
 
       <section className="panel">
-        <h2>Base-Rate Sensitivity Grid</h2>
-        <p className="muted small">{baseRate?.scope_note}</p>
-        <div tabIndex={0} role="region" aria-label="Sensitivity grid" className="table-wrap">
+        <h2>30-Day Recovery Table</h2>
+        <p className="muted small">Full recovery rates tested across different drop sizes and holding windows.</p>
+        <div tabIndex={0} role="region" aria-label="30-day recovery table" className="table-wrap">
           <table className="data-table">
             <thead>
               <tr>
-                <th>Drawdown &ge; X%</th>
-                <th>Recovery Horizon</th>
-                <th>Detected Dumps</th>
-                <th>Evaluated (Elapsed)</th>
-                <th>Full Retrace (&ge;99%)</th>
+                <th>Drop Size</th>
+                <th>Time Window</th>
+                <th>Total Drops</th>
+                <th>Completed</th>
+                <th>Fully Recovered</th>
                 <th>Median Recovery</th>
               </tr>
             </thead>
@@ -205,26 +202,22 @@ export default function MethodPage({ baseRate, meta, events = [] }) {
       </section>
 
       <section className="panel">
-        <h2>Explicit Limitations</h2>
+        <h2>Important Notes &amp; Limits</h2>
         <ol className="limitations-list">
           <li>
-            <strong>Latest-only derivatives feeds:</strong> CMC liquidations and derivatives market pairs cannot be
-            backfilled historically. We run an hourly GitHub Actions snapshotter so live attribution accrues forward.
+            <strong>Live-only liquidation data:</strong> CoinMarketCap liquidation feeds do not provide historical
+            lookbacks, so our automated tracker records fresh live snapshots every hour going forward.
           </li>
           <li>
-            <strong>Hourly candle volume normalization &amp; 3x surge bound:</strong> CMC v5 1h OHLCV rows return rolling
-            24h volume in index 4; baseline window volume is normalized as <code>(volume_24h / 24) * window_hours</code>.
-            Because real panic candles trade above average volume, each verdict also checks a conservative{' '}
-            <code>3x</code> crash-volume surge lower bound (<code>liq_share_3x_surge</code>) and tags events{' '}
-            <code>SURGE-ROBUST</code> or <code>VOLUME-SENSITIVE</code>.
+            <strong>Volume stress check:</strong> CoinMarketCap hourly candles report rolling 24h volume; each verdict
+            also checks a conservative <code>3x</code> crash-volume surge stress test so sensitivity stays transparent.
           </li>
           <li>
-            <strong>Rally-candle exclusion:</strong> Using CMC v5 <code>t_high</code> and <code>t_low</code>, green
-            candles where the low preceded the high are evaluated from <code>open -&gt; low</code> so upward rallies are
-            never misflagged as crashes.
+            <strong>Rally filtering:</strong> Green upward candles where the low came before the high are excluded from
+            crash detection so strong rallies are never misread as drops.
           </li>
           <li>
-            <strong>Measurement tool only:</strong> Cascade Autopsy reports verifiable market mechanics and is not
+            <strong>Informational only:</strong> Cascade Autopsy reports verifiable market measurements and is not
             financial advice.
           </li>
         </ol>

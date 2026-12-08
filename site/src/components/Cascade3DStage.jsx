@@ -160,10 +160,10 @@ export default function Cascade3DStage({ points = [], structureSplit }) {
         >
           <canvas ref={canvasRef} style={{ width: '100%', height: '100%', display: 'block' }} />
           <div className="canvas-3d-hud mono">
-            <span><strong>3D CRASH TERRAIN</strong> · DRAG TO ORBIT</span>
+            <span><strong>3D CRASH MAP</strong> · DRAG TO ROTATE</span>
             <span>
-              <span className="text-flush">● UNRECOVERED / FLUSH</span> ·{' '}
-              <span className="text-emerald">● FULL 24H RETRACE</span>
+              <span className="text-flush">● UNRECOVERED</span> ·{' '}
+              <span className="text-emerald">● RECOVERED IN 24H</span>
             </span>
           </div>
           {hovered && (
@@ -177,31 +177,30 @@ export default function Cascade3DStage({ points = [], structureSplit }) {
 
         <div style={{ display: 'flex', flexDirection: 'column', justifyContent: 'space-between', gap: '0.85rem' }}>
           <div>
-            <p className="eyebrow">30-DAY EMPIRICAL STRUCTURE SPLIT</p>
-            <h2>How Crash Geometry Shapes 24h Recovery</h2>
+            <h2>3D Crash Map</h2>
             <p className="muted small">
-              Every vertical spike in the 3D field represents a real &ge;5% hourly crash across our Startup OHLCV
-              universe (height = drawdown depth, depth axis = 24h recovery).
+              Each bar is a real 5%+ hourly drop from the past 30 days. Drag to rotate, or hover any spike to inspect
+              how fast it recovered.
             </p>
           </div>
 
           <div className="mini-card">
-            <span className="kpi-label">Wick-Rebound Dumps (Lower Wick &ge;35%)</span>
+            <span className="kpi-label">Quick Bounce-Backs (Strong Lower Wick)</span>
             <strong className="mono" style={{ fontSize: '1.25rem' }}>
-              {sp.wick_full_retrace_24h_pct != null ? `${sp.wick_full_retrace_24h_pct}% full 24h retrace` : 'n/a'}
+              {sp.wick_full_retrace_24h_pct != null ? `${sp.wick_full_retrace_24h_pct}% recovered in 24h` : 'n/a'}
             </strong>
             <span className="kpi-sub mono">
-              Median 24h recovery: {sp.wick_median_recovery_24h_pct != null ? `${sp.wick_median_recovery_24h_pct}%` : 'n/a'} (n={sp.wick_rebound_count || 0})
+              Typical recovery: {sp.wick_median_recovery_24h_pct != null ? `${sp.wick_median_recovery_24h_pct}%` : 'n/a'} ({sp.wick_rebound_count || 0} drops)
             </span>
           </div>
 
           <div className="mini-card">
-            <span className="kpi-label">Full-Body Selloffs (Lower Wick &lt;35%)</span>
+            <span className="kpi-label">Sustained Drops (Little Bounce)</span>
             <strong className="mono" style={{ fontSize: '1.25rem' }}>
-              {sp.sustained_full_retrace_24h_pct != null ? `${sp.sustained_full_retrace_24h_pct}% full 24h retrace` : 'n/a'}
+              {sp.sustained_full_retrace_24h_pct != null ? `${sp.sustained_full_retrace_24h_pct}% recovered in 24h` : 'n/a'}
             </strong>
             <span className="kpi-sub mono">
-              Median 24h recovery: {sp.sustained_median_recovery_24h_pct != null ? `${sp.sustained_median_recovery_24h_pct}%` : 'n/a'} (n={sp.sustained_body_count || 0})
+              Typical recovery: {sp.sustained_median_recovery_24h_pct != null ? `${sp.sustained_median_recovery_24h_pct}%` : 'n/a'} ({sp.sustained_body_count || 0} drops)
             </span>
           </div>
         </div>

@@ -46,11 +46,10 @@ export default function FeedbackPage() {
   return (
     <div className="page-stack">
       <section className="panel">
-        <p className="eyebrow">DEVELOPER FEEDBACK · REPRODUCIBLE CURL LOGS</p>
-        <h1>What the CoinMarketCap API Made Possible &amp; Where It Got in the Way</h1>
+        <h1>CoinMarketCap API Notes &amp; Feedback</h1>
         <p className="muted">
-          Observed directly from our Basic &amp; Startup tier probes (<code>evidence/probe/</code>) and cross-endpoint
-          audits. All <code>curl</code> commands use <code>$CMC_API_KEY</code>.
+          Practical findings and reproducible <code>curl</code> examples observed while building Cascade Autopsy on
+          Basic and Startup plans (<code>evidence/probe/</code>).
         </p>
 
         <div className="feedback-list">

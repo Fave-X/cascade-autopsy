@@ -35,6 +35,23 @@ export function fmtHourLabel(iso) {
   return d.toISOString().slice(11, 16)
 }
 
+export function confidenceLabel(code) {
+  switch (code) {
+    case 'ALIGNED_1H':
+      return '1h live data'
+    case 'ALIGNED_4H':
+      return '4h live data'
+    case 'ALIGNED_24H':
+      return '24h live data'
+    case 'LOOKAHEAD_BLOCKED':
+      return 'Data too old'
+    case 'UNATTRIBUTED':
+      return 'No live data'
+    default:
+      return code || ''
+  }
+}
+
 export function verdictMeta(verdict) {
   switch (verdict) {
     case 'LEVERAGE FLUSH':

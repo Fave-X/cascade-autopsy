@@ -2,10 +2,10 @@ import { Activity, ExternalLink } from 'lucide-react'
 import { motion } from 'motion/react'
 
 const LINKS = [
-  { href: '#/', label: 'Crash Feed', match: (h) => h === '#/' || h === '' || h.startsWith('#/event/') },
-  { href: '#/judge', label: 'Judge 60s Tour', match: (h) => h === '#/judge' },
-  { href: '#/method', label: 'Method & Base Rate', match: (h) => h === '#/method' },
-  { href: '#/feedback', label: 'API Feedback', match: (h) => h === '#/feedback' },
+  { href: '#/', label: 'Crashes', match: (h) => h === '#/' || h === '' || h.startsWith('#/event/') },
+  { href: '#/judge', label: '60s Tour', match: (h) => h === '#/judge' },
+  { href: '#/method', label: 'How It Works', match: (h) => h === '#/method' },
+  { href: '#/feedback', label: 'API Notes', match: (h) => h === '#/feedback' },
 ]
 
 export default function Navbar({ hash, meta }) {
@@ -41,10 +41,13 @@ export default function Navbar({ hash, meta }) {
 
         <div className="nav-right">
           {meta && (
-            <span className="status-pill" title="Backed by hourly committed CMC JSON snapshots">
+            <span
+              className="status-pill"
+              title={`Backed by ${meta.snapshot_count} live CoinMarketCap updates (${meta.total_credits_used} API credits)`}
+            >
               <span className="live-dot" aria-hidden="true" />
               <span className="mono">
-                {meta.snapshot_count} snapshot{meta.snapshot_count === 1 ? '' : 's'} · {meta.total_credits_used} cr
+                {meta.snapshot_count} live update{meta.snapshot_count === 1 ? '' : 's'}
               </span>
             </span>
           )}

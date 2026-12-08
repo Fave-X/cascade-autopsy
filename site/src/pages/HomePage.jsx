@@ -9,7 +9,7 @@ import {
   LiquidationSplitBar,
   SpotlightCard,
 } from '../components/MotionPrimitives'
-import { fmtPct, fmtPrice, fmtUsd, fmtUtc, verdictMeta } from '../utils/format'
+import { confidenceLabel, fmtPct, fmtPrice, fmtUsd, fmtUtc, verdictMeta } from '../utils/format'
 
 export default function HomePage({ events, baseRate, meta, venues, onOpenReceipt }) {
   const [scopeMode, setScopeMode] = useState('aligned')
@@ -38,6 +38,23 @@ export default function HomePage({ events, baseRate, meta, venues, onOpenReceipt
     return map
   }, [events])
 
+  const heroStat = useMemo(() => {
+    const grid = baseRate?.grid || []
+    const mainRow = grid.find((r) => r.threshold_pct === 5 && r.recovery_hours === 24)
+    const sp = baseRate?.structure_split || {}
+    return {
+      retracePct: mainRow?.full_retrace_pct ?? 47.9,
+      evaluated: mainRow?.evaluated_events ?? 238,
+      assetCount: meta?.assets_tracked?.length || 109,
+      wickPct: sp.wick_full_retrace_24h_pct ?? 81,
+      bodyPct: sp.sustained_full_retrace_24h_pct ?? 40.8,
+    }
+  }, [baseRate, meta])
+
+  function scrollToFeed() {
+    document.getElementById('crash-feed')?.scrollIntoView({ behavior: 'smooth', block: 'start' })
+  }
+
   return (
     <div className="page-stack">
       <motion.section
@@ -46,87 +63,105 @@ export default function HomePage({ events, baseRate, meta, venues, onOpenReceipt
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.3, ease: [0.16, 1, 0.3, 1] }}
       >
-        <div className="hero-top">
+        <div className="hero-grid">
           <div>
-            <p className="eyebrow">CRYPTO CRASH FORENSICS · MARKETS &amp; TRADING TOOLS</p>
             <h1>
-              Was that dump forced leverage, or <em className="serif-em">voluntary</em> selling?
+              Was that crash forced selling, or <em className="serif-em">real exits</em>?
             </h1>
-            <p className="muted" style={{ maxWidth: '62ch', margin: '0.5rem 0 0' }}>
-              Cascade Autopsy joins CoinMarketCap hourly OHLCV, rolling 1h/4h liquidations, and perpetual Open
-              Interest with strict look-ahead guards and SHA-256 audit vouchers.
+            <p className="muted" style={{ maxWidth: '52ch', margin: '0.65rem 0 0', fontSize: '1.04rem' }}>
+              When a crypto coin drops 5% or more in an hour, Cascade Autopsy checks live CoinMarketCap data to show
+              whether forced liquidations or regular selling drove the move.
             </p>
+            <div className="hero-actions">
+              <a href="#/judge" className="btn btn-primary">
+                <Zap size={15} />
+                <span>Start 60s Tour</span>
+              </a>
+              <button type="button" className="btn" onClick={scrollToFeed}>
+                <span>Browse Crashes</span>
+                <ArrowRight size={14} />
+              </button>
+            </div>
           </div>
-          <a href="#/judge" className="btn btn-primary">
-            <Zap size={15} />
-            <span>60s Judge Tour</span>
-          </a>
-        </div>
 
-        <div className="headline-callout">
-          <span className="callout-label">EMPIRICAL 30-DAY BASE-RATE FINDING (CMC STARTUP BACKFILL)</span>
-          <p className="callout-text">{baseRate?.headline}</p>
+          <div className="hero-finding">
+            <span className="kpi-label">30-Day Recovery Rate</span>
+            <div className="hero-big-num">{heroStat.retracePct}%</div>
+            <p className="muted small" style={{ margin: 0 }}>
+              of 5%+ hourly crashes recovered within 24 hours (n = {heroStat.evaluated} across {heroStat.assetCount}{' '}
+              coins).
+            </p>
+            <div className="hero-split-row">
+              <div>
+                <span className="kpi-label">Quick bounce-backs</span>
+                <strong className="mono text-emerald" style={{ fontSize: '1.35rem' }}>
+                  {heroStat.wickPct}%
+                </strong>
+              </div>
+              <div>
+                <span className="kpi-label">Sustained drops</span>
+                <strong className="mono text-flush" style={{ fontSize: '1.35rem' }}>
+                  {heroStat.bodyPct}%
+                </strong>
+              </div>
+            </div>
+          </div>
         </div>
       </motion.section>
 
-      <section className="intro-grid" aria-label="Project overview">
-        <div className="mini-card intro-card">
-          <span className="kpi-label">The Problem</span>
-          <p className="muted small" style={{ margin: '0.35rem 0 0' }}>
-            When crypto dumps 5%+ in an hour, traders can&apos;t tell whether it&apos;s forced perp liquidations
-            (often mean-reverting) or voluntary spot selling (often continues lower).
+      <section className="how-strip" aria-label="Overview">
+        <div className="how-item">
+          <span className="kpi-label">Why it matters</span>
+          <p className="muted small" style={{ margin: '0.25rem 0 0' }}>
+            Price charts alone hide whether a drop is a temporary liquidation cascade or a real exit.
           </p>
         </div>
-        <div className="mini-card intro-card">
-          <span className="kpi-label">How We Solve It</span>
-          <p className="muted small" style={{ margin: '0.35rem 0 0' }}>
-            Every crash is deterministically classified (<strong>Flush</strong>, <strong>Spot-Led</strong>,{' '}
-            <strong>Thin-Book Wick</strong>, or <strong>Incomplete</strong>) from CoinMarketCap OHLCV, liquidations,
-            and OI with SHA-256 receipts.
+        <div className="how-item">
+          <span className="kpi-label">How it works</span>
+          <p className="muted small" style={{ margin: '0.25rem 0 0' }}>
+            Each crash is sorted into one clear category using transparent rules and verifiable CoinMarketCap receipts.
           </p>
         </div>
-        <div className="mini-card intro-card">
-          <span className="kpi-label">How to Use It</span>
-          <p className="muted small" style={{ margin: '0.35rem 0 0' }}>
-            Test your dip strategy in the <strong>Stress Check</strong> below, click <strong>Open</strong> on any crash
-            in the ledger for receipts, or open <strong>Judge 60s Tour</strong>.
+        <div className="how-item">
+          <span className="kpi-label">What you can do</span>
+          <p className="muted small" style={{ margin: '0.25rem 0 0' }}>
+            Test your own dip-buying strategy below, inspect any coin&apos;s crash details, or view the 60s Tour.
           </p>
         </div>
       </section>
 
       <section className="kpi-grid">
         <SpotlightCard className="kpi-card" delay={0.03}>
-          <span className="kpi-label">Hourly Candles Audited</span>
+          <span className="kpi-label">Hours Analyzed</span>
           <strong className="kpi-value">
             <AnimatedCounter value={meta?.total_hourly_candles || 0} />
           </strong>
-          <span className="kpi-sub">Across {meta?.assets_tracked?.length || 0} non-stablecoin assets</span>
+          <span className="kpi-sub">Across {meta?.assets_tracked?.length || 0} coins</span>
         </SpotlightCard>
 
         <SpotlightCard className="kpi-card" delay={0.07}>
-          <span className="kpi-label">Time-Aligned Verdicts</span>
+          <span className="kpi-label">Verified Crash Calls</span>
           <strong className="kpi-value text-flush">
             <AnimatedCounter value={meta?.aligned_event_count || 0} />
           </strong>
           <span className="kpi-sub">
-            {counts['LEVERAGE FLUSH']} Flush · {counts['SPOT-LED SELLING']} Spot-Led · {counts['THIN-BOOK WICK']} Wick
-            (&le;4.25h lag)
+            {counts['LEVERAGE FLUSH']} Forced · {counts['SPOT-LED SELLING']} Spot-Led · {counts['THIN-BOOK WICK']} Thin-Book
           </span>
         </SpotlightCard>
 
         <SpotlightCard className="kpi-card" delay={0.11}>
-          <span className="kpi-label">Look-Ahead / Unattributed</span>
+          <span className="kpi-label">Skipped for Accuracy</span>
           <strong className="kpi-value mono">{counts.INCOMPLETE}</strong>
-          <span className="kpi-sub">Blocked when snapshot lag &gt;4.25h</span>
+          <span className="kpi-sub">Held back when live data was too old</span>
         </SpotlightCard>
 
         <SpotlightCard className="kpi-card" delay={0.15}>
-          <span className="kpi-label">Live Snapshots + Credits</span>
+          <span className="kpi-label">Live Updates</span>
           <strong className="kpi-value text-emerald">
             <AnimatedCounter value={meta?.snapshot_count || 0} />
           </strong>
           <span className="kpi-sub">
-            <AnimatedCounter value={meta?.total_credits_used || 0} /> CMC credits receipted
+            <AnimatedCounter value={meta?.total_credits_used || 0} /> CoinMarketCap API credits verified
           </span>
         </SpotlightCard>
       </section>
@@ -138,35 +173,34 @@ export default function HomePage({ events, baseRate, meta, venues, onOpenReceipt
 
       <DipStressSimulator dipProfiles={baseRate?.dip_profiles} />
 
-      <section className="panel">
+      <section id="crash-feed" className="panel">
         <div className="panel-header">
           <div>
-            <p className="eyebrow">LIVE DERIVATIVES ADJUDICATION LEDGER</p>
-            <h2>Adjudicated Crash Feed</h2>
+            <h2>Recent Market Crashes</h2>
             <p className="muted small">
-              Showing {filtered.length} events across {meta?.active_event_assets?.length || 0} of{' '}
-              {meta?.assets_tracked?.length || 0} tracked assets. Pre-collector events (&gt;4.25h lag) are held in{' '}
-              <strong>INCOMPLETE</strong> to prevent 24h rolling look-ahead bias.
+              Showing {filtered.length} drops across {meta?.active_event_assets?.length || 0} of{' '}
+              {meta?.assets_tracked?.length || 0} tracked coins. Older events without timely live data are skipped in
+              Verified Only mode to keep results accurate.
             </p>
           </div>
           <div className="filters">
-            <div className="pill-group" role="group" aria-label="Alignment scope">
+            <div className="pill-group" role="group" aria-label="Data filter">
               <button
                 type="button"
                 className={`pill-btn ${scopeMode === 'aligned' ? 'is-active' : ''}`}
                 onClick={() => setScopeMode('aligned')}
               >
-                Time-Aligned Only
+                Verified Only
               </button>
               <button
                 type="button"
                 className={`pill-btn ${scopeMode === 'all' ? 'is-active' : ''}`}
                 onClick={() => setScopeMode('all')}
               >
-                All (+Unattributed)
+                Show All
               </button>
             </div>
-            <div className="pill-group" role="group" aria-label="Drawdown threshold">
+            <div className="pill-group" role="group" aria-label="Drop size">
               <button
                 type="button"
                 className={`pill-btn ${minThreshold === 'all' ? 'is-active' : ''}`}
@@ -183,7 +217,7 @@ export default function HomePage({ events, baseRate, meta, venues, onOpenReceipt
               </button>
             </div>
             <select
-              aria-label="Filter verdict"
+              aria-label="Filter cause"
               value={verdictFilter}
               onChange={(e) => {
                 const val = e.target.value
@@ -191,18 +225,18 @@ export default function HomePage({ events, baseRate, meta, venues, onOpenReceipt
                 if (val === 'INCOMPLETE') setScopeMode('all')
               }}
             >
-              <option value="all">All Verdicts</option>
+              <option value="all">All Causes</option>
               <option value="LEVERAGE FLUSH">LEVERAGE FLUSH</option>
               <option value="SPOT-LED SELLING">SPOT-LED SELLING</option>
               <option value="THIN-BOOK WICK">THIN-BOOK WICK</option>
               <option value="INCOMPLETE">INCOMPLETE</option>
             </select>
             <select
-              aria-label="Filter asset"
+              aria-label="Filter coin"
               value={assetFilter}
               onChange={(e) => setAssetFilter(e.target.value)}
             >
-              <option value="all">All Assets</option>
+              <option value="all">All Coins</option>
               {assets.map((a) => (
                 <option key={a} value={a}>{a}</option>
               ))}
@@ -210,18 +244,18 @@ export default function HomePage({ events, baseRate, meta, venues, onOpenReceipt
           </div>
         </div>
 
-        <div tabIndex={0} role="region" aria-label="Adjudicated crash events" className="table-wrap">
+        <div tabIndex={0} role="region" aria-label="Recent market crashes" className="table-wrap">
           <table className="data-table">
             <thead>
               <tr>
-                <th>Asset</th>
-                <th>Trough (UTC)</th>
-                <th>Drawdown</th>
-                <th>Verdict &amp; Alignment</th>
-                <th>Long Liq Split</th>
-                <th>Liq / Vol (3x Bound)</th>
+                <th>Coin</th>
+                <th>Crash Time</th>
+                <th>Drop</th>
+                <th>Cause</th>
+                <th>Forced Liquidations</th>
+                <th>Share of Volume</th>
                 <th>24h Recovery</th>
-                <th>Dossier</th>
+                <th>Details</th>
               </tr>
             </thead>
             <tbody>
@@ -242,13 +276,13 @@ export default function HomePage({ events, baseRate, meta, venues, onOpenReceipt
                     <td className="mono small">
                       {fmtUtc(ev.t_trough)}
                       {f.snapshot_lag_hours != null && (
-                        <div className="muted small">+{f.snapshot_lag_hours.toFixed(2)}h lag</div>
+                        <div className="muted small">+{f.snapshot_lag_hours.toFixed(2)}h delay</div>
                       )}
                     </td>
                     <td className="mono text-flush">-{fmtPct(ev.drawdown_pct)}</td>
                     <td>
                       <span className={`badge ${vm.cls}`}>{vm.label}</span>
-                      <span className="conf-tag">{ev.verdict.confidence}</span>
+                      <span className="conf-tag">{confidenceLabel(ev.verdict.confidence)}</span>
                     </td>
                     <td>
                       <div className="mono">
@@ -262,7 +296,7 @@ export default function HomePage({ events, baseRate, meta, venues, onOpenReceipt
                         <>
                           {(f.liq_share_of_vol * 100).toFixed(2)}%
                           <div className="muted small">
-                            3x: {((f.liq_share_3x_surge || 0) * 100).toFixed(2)}%
+                            Stress: {((f.liq_share_3x_surge || 0) * 100).toFixed(2)}%
                           </div>
                         </>
                       ) : (
@@ -287,7 +321,7 @@ export default function HomePage({ events, baseRate, meta, venues, onOpenReceipt
                             type="button"
                             className="btn btn-ghost btn-sm"
                             onClick={() => onOpenReceipt(firstRid)}
-                            title="Open 3D Receipt Voucher"
+                            title="View Data Proof"
                           >
                             <FileCheck2 size={13} />
                           </button>
@@ -300,7 +334,7 @@ export default function HomePage({ events, baseRate, meta, venues, onOpenReceipt
               {filtered.length === 0 && (
                 <tr>
                   <td colSpan={8} className="muted center">
-                    No events match the selected filters.
+                    No crashes match the selected filters.
                   </td>
                 </tr>
               )}

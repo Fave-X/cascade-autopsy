@@ -1,4 +1,3 @@
-import { ShieldAlert } from 'lucide-react'
 import { useMemo, useState } from 'react'
 
 function median(arr) {
@@ -68,21 +67,17 @@ export default function DipStressSimulator({ dipProfiles = {} }) {
     <section className="panel">
       <div className="panel-header">
         <div>
-          <p className="eyebrow">
-            <ShieldAlert size={13} style={{ verticalAlign: 'text-bottom', marginRight: 5 }} />
-            INTERACTIVE DIP-BUYER STRESS CHECK
-          </p>
-          <h2>Would Your Dip Entry Have Survived?</h2>
+          <h2>Dip-Buying Simulator</h2>
           <p className="muted small">
-            Replays your position size &amp; leverage against all <strong>{result.total}</strong> real &ge;3% hourly
-            drops recorded on <strong>{result.activeSym}</strong> in CMC v5 history.
+            See how buying the dip on <strong>{result.activeSym}</strong> would have performed across{' '}
+            <strong>{result.total}</strong> real 3%+ hourly drops from the past 30 days.
           </p>
         </div>
       </div>
 
       <div className="sim-controls">
         <label className="sim-field">
-          <span className="kpi-label">Asset</span>
+          <span className="kpi-label">Coin</span>
           <select value={result.activeSym} onChange={(e) => setSymbol(e.target.value)}>
             {symbols.map((s) => (
               <option key={s} value={s}>
@@ -93,7 +88,7 @@ export default function DipStressSimulator({ dipProfiles = {} }) {
         </label>
 
         <label className="sim-field">
-          <span className="kpi-label">Margin / Spot Capital ($)</span>
+          <span className="kpi-label">Amount Invested ($)</span>
           <input
             type="number"
             min="100"
@@ -107,38 +102,38 @@ export default function DipStressSimulator({ dipProfiles = {} }) {
         <label className="sim-field">
           <span className="kpi-label">Leverage</span>
           <select value={leverage} onChange={(e) => setLeverage(Number(e.target.value))}>
-            <option value={1}>Spot (1x — no liq)</option>
-            <option value={2}>2x Isolated (liq ~-45%)</option>
-            <option value={3}>3x Isolated (liq ~-30%)</option>
-            <option value={5}>5x Isolated (liq ~-18%)</option>
-            <option value={10}>10x Isolated (liq ~-9%)</option>
+            <option value={1}>No Leverage (1x)</option>
+            <option value={2}>2x Leverage (wiped at -45%)</option>
+            <option value={3}>3x Leverage (wiped at -30%)</option>
+            <option value={5}>5x Leverage (wiped at -18%)</option>
+            <option value={10}>10x Leverage (wiped at -9%)</option>
           </select>
         </label>
 
         <label className="sim-field">
-          <span className="kpi-label">Dip Entry Timing</span>
+          <span className="kpi-label">When You Buy</span>
           <select value={entryMode} onChange={(e) => setEntryMode(e.target.value)}>
-            <option value="close">Candle-Close Confirmation</option>
-            <option value="mid">Mid-Dump Knife Catch</option>
+            <option value="close">After Hour Closes</option>
+            <option value="mid">Halfway Through Drop</option>
           </select>
         </label>
       </div>
 
       <div className="sim-results">
         <div className="mini-card">
-          <span className="kpi-label">24h Survival Rate</span>
+          <span className="kpi-label">Survived 24h</span>
           <strong className={`kpi-value mono ${result.liquidated > 0 ? 'text-flush' : 'text-emerald'}`}>
             {result.survived} / {result.total}
           </strong>
           <span className="kpi-sub">
             {result.liquidated === 0
-              ? 'Zero historical wipeouts at this leverage'
-              : `Liquidated in ${result.liquidated} tail follow-throughs`}
+              ? 'No wipeouts at this leverage'
+              : `Wiped out in ${result.liquidated} further drops`}
           </span>
         </div>
 
         <div className="mini-card">
-          <span className="kpi-label">Median 24h Outcome</span>
+          <span className="kpi-label">Typical 24h Outcome</span>
           <strong className={`kpi-value mono ${result.medPnl >= 0 ? 'text-emerald' : 'text-flush'}`}>
             {result.medPnl >= 0 ? '+' : '-'}${Math.abs(Math.round(result.medPnl)).toLocaleString()}
           </strong>
@@ -148,12 +143,12 @@ export default function DipStressSimulator({ dipProfiles = {} }) {
         </div>
 
         <div className="mini-card">
-          <span className="kpi-label">Worst 24h Tail Outcome</span>
+          <span className="kpi-label">Worst 24h Outcome</span>
           <strong className={`kpi-value mono ${result.worstPnl >= 0 ? 'text-emerald' : 'text-flush'}`}>
             {result.worstPnl >= 0 ? '+' : '-'}${Math.abs(Math.round(result.worstPnl)).toLocaleString()}
           </strong>
           <span className="kpi-sub mono">
-            {leverage === 1 ? 'Spot drawdown (unliquidated)' : `Liq trigger at ${result.liqDropPct.toFixed(1)}% adverse move`}
+            {leverage === 1 ? 'Spot drop only (never wiped out)' : `Wiped out if price drops ${result.liqDropPct.toFixed(1)}% more`}
           </span>
         </div>
       </div>

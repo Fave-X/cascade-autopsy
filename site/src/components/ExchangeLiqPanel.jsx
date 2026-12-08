@@ -47,38 +47,37 @@ export default function ExchangeLiqPanel({ venues, onOpenReceipt }) {
     <section className="panel">
       <div className="panel-header">
         <div>
-          <p className="eyebrow">CROSS-ENDPOINT VENUE AUDIT · LIQUIDATIONS vs. REPORTED OI</p>
-          <h2>Where the Cascade Hit Across Exchanges</h2>
+          <h2>Where Liquidations Happened</h2>
           <p className="muted small">
             {hideAnomalies && venues.top_verified_venue_name ? (
               <>
-                Top OI-verified venue (<strong>{venues.top_verified_venue_name}</strong>) absorbed{' '}
-                <strong className="mono">{venues.top_verified_share_24h_pct}%</strong> of verified 24h exchange
-                liquidations ({fmtUsd(venues.verified_24h_usd)}).
+                Top verified exchange (<strong>{venues.top_verified_venue_name}</strong>) accounted for{' '}
+                <strong className="mono">{venues.top_verified_share_24h_pct}%</strong> of 24h liquidations (
+                {fmtUsd(venues.verified_24h_usd)}).
               </>
             ) : (
               <>
-                Raw feed total: {fmtUsd(venues.total_24h_usd)} across {exchanges.length} exchanges.
+                Unfiltered total: {fmtUsd(venues.total_24h_usd)} across {exchanges.length} exchanges.
               </>
             )}
           </p>
         </div>
         <div className="filters">
           {anomalies.length > 0 && (
-            <div className="pill-group" role="group" aria-label="Anomaly filter">
+            <div className="pill-group" role="group" aria-label="Exchange filter">
               <button
                 type="button"
                 className={`pill-btn ${hideAnomalies ? 'is-active' : ''}`}
                 onClick={() => setHideAnomalies(true)}
               >
-                Verified OI Only
+                Verified Exchanges
               </button>
               <button
                 type="button"
                 className={`pill-btn ${!hideAnomalies ? 'is-active' : ''}`}
                 onClick={() => setHideAnomalies(false)}
               >
-                Raw Feed (+{anomalies.length} Flagged)
+                Show Flagged (+{anomalies.length})
               </button>
             </div>
           )}
@@ -105,7 +104,7 @@ export default function ExchangeLiqPanel({ venues, onOpenReceipt }) {
               onClick={() => onOpenReceipt(venues.exchange_receipt_id)}
             >
               <FileCheck2 size={13} />
-              <span>Receipt</span>
+              <span>Data Proof</span>
             </button>
           )}
         </div>
@@ -115,12 +114,12 @@ export default function ExchangeLiqPanel({ venues, onOpenReceipt }) {
         <div key={idx} className="anomaly-callout">
           <strong className="mono text-flush">
             <AlertTriangle size={14} style={{ verticalAlign: 'text-bottom', marginRight: 5 }} />
-            {a.name}: {a.flag}
+            {a.name}: Data mismatch flagged
           </strong>
           <div className="muted small mono" style={{ marginTop: 3 }}>
-            Reported 24h liquidations: {fmtUsd(a.total_24h)} ({a.long_share_24h != null ? `${(a.long_share_24h * 100).toFixed(2)}% longs` : 'n/a'}) ·
-            CMC reported OI: {a.reported_oi_usd != null ? fmtUsd(a.reported_oi_usd) : 'absent from top-100 derivs'} ·
-            Cross-checked against /v5/exchange/derivatives/list (documented in FEEDBACK.md).
+            Reported {fmtUsd(a.total_24h)} in 24h liquidations (
+            {a.long_share_24h != null ? `${(a.long_share_24h * 100).toFixed(2)}% longs` : 'n/a'}) vs.{' '}
+            {a.reported_oi_usd != null ? `${fmtUsd(a.reported_oi_usd)} open futures` : 'not listed among top-100 futures exchanges'} — hidden from totals by default.
           </div>
         </div>
       ))}
@@ -169,8 +168,8 @@ export default function ExchangeLiqPanel({ venues, onOpenReceipt }) {
         <div className="trajectory-box">
           <div className="panel-header" style={{ marginBottom: '0.5rem' }}>
             <div>
-              <h3>Live Snapshot Trajectory ({series.length} Hourly Captures)</h3>
-              <p className="muted small">Tracks BTC Open Interest vs. rolling 4h long liquidations across CI runs.</p>
+              <h3>Bitcoin Live Tracking ({series.length} Updates)</h3>
+              <p className="muted small">Tracks Bitcoin open futures vs. recent forced liquidations over time.</p>
             </div>
           </div>
           <div className="trajectory-chart">

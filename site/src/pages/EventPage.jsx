@@ -3,7 +3,7 @@ import { motion } from 'motion/react'
 import { useState } from 'react'
 import EventChart from '../components/EventChart'
 import { LiquidationSplitBar, SpotlightCard } from '../components/MotionPrimitives'
-import { fmtPct, fmtPrice, fmtUsd, fmtUtc, verdictMeta } from '../utils/format'
+import { confidenceLabel, fmtPct, fmtPrice, fmtUsd, fmtUtc, verdictMeta } from '../utils/format'
 
 export default function EventPage({ eventId, events, venues, onOpenReceipt }) {
   const [copiedPost, setCopiedPost] = useState(false)
@@ -37,12 +37,12 @@ export default function EventPage({ eventId, events, venues, onOpenReceipt }) {
       <div className="breadcrumb">
         <a href="#/" className="btn btn-sm">
           <ArrowLeft size={14} />
-          <span>Back to Ledger</span>
+          <span>Back to Crashes</span>
         </a>
         <div className="row-actions">
           <button type="button" className="btn btn-sm" onClick={copyXSummary}>
             {copiedPost ? <Check size={13} /> : <Copy size={13} />}
-            <span>{copiedPost ? 'Copied X Summary' : 'Copy X Summary'}</span>
+            <span>{copiedPost ? 'Copied Summary' : 'Copy Summary'}</span>
           </button>
           <span className="mono muted small">{ev.event_id}</span>
         </div>
@@ -61,7 +61,7 @@ export default function EventPage({ eventId, events, venues, onOpenReceipt }) {
               >
                 {vm.label}
               </motion.span>
-              <span className="conf-tag">{ev.verdict.confidence}</span>
+              <span className="conf-tag">{confidenceLabel(ev.verdict.confidence)}</span>
               <span className="mono text-flush" style={{ fontWeight: 700, fontSize: '1.25rem' }}>
                 -{fmtPct(ev.drawdown_pct)}
               </span>
@@ -80,7 +80,7 @@ export default function EventPage({ eventId, events, venues, onOpenReceipt }) {
 
         {ev.verdict.surge_bound_note && (
           <div className="surge-banner mono">
-            <strong>Denominator Stress Bound:</strong> {ev.verdict.surge_bound_note}
+            <strong>Volume Stress Check:</strong> {ev.verdict.surge_bound_note}
           </div>
         )}
 
@@ -90,19 +90,19 @@ export default function EventPage({ eventId, events, venues, onOpenReceipt }) {
             <strong className="mono">{fmtPrice(ev.peak_price)}</strong>
           </div>
           <div>
-            <span className="kpi-label">Trough Price (t_low)</span>
+            <span className="kpi-label">Lowest Price</span>
             <strong className="mono text-flush">{fmtPrice(ev.trough_price)}</strong>
           </div>
           <div>
-            <span className="kpi-label">Trough Timestamp</span>
+            <span className="kpi-label">Crash Time</span>
             <strong className="mono small">{fmtUtc(ev.t_trough)}</strong>
           </div>
           <div>
-            <span className="kpi-label">Perps OI ({ev.verdict.oi_corroboration})</span>
+            <span className="kpi-label">Open Futures</span>
             <strong className="mono">{fmtUsd(f.total_open_interest)}</strong>
           </div>
           <div>
-            <span className="kpi-label">VW Funding Rate</span>
+            <span className="kpi-label">Funding Rate</span>
             <strong className="mono">
               {f.funding_rate != null ? `${(f.funding_rate * 100).toFixed(4)}%` : 'n/a'}
             </strong>
@@ -113,11 +113,9 @@ export default function EventPage({ eventId, events, venues, onOpenReceipt }) {
       <section className="panel">
         <div className="panel-header">
           <div>
-            <p className="eyebrow">CMC v5 HOURLY OHLCV · INTRABAR t_high / t_low VERIFIED</p>
             <h2>Hourly Price &amp; Volume Context</h2>
             <p className="muted small">
-              Crimson markers denote the exact crash trough hour. Hover any candle to inspect intrabar{' '}
-              <code>t_high</code> and <code>t_low</code> timestamps.
+              The red bar marks the crash hour. Hover any point to check the exact hour and price.
             </p>
           </div>
         </div>
@@ -127,18 +125,18 @@ export default function EventPage({ eventId, events, venues, onOpenReceipt }) {
       <section className="panel">
         <div className="panel-header">
           <div>
-            <h2>Deterministic Evidence Rows</h2>
-            <p className="muted small">Click any voucher button to open the 3D-flipping CoinMarketCap audit receipt.</p>
+            <h2>Why This Verdict?</h2>
+            <p className="muted small">Click any button to view the underlying CoinMarketCap data receipt.</p>
           </div>
         </div>
         <div tabIndex={0} role="region" aria-label="Evidence rows" className="table-wrap">
           <table className="data-table">
             <thead>
               <tr>
-                <th>Metric</th>
+                <th>Check</th>
                 <th>Measured Value</th>
-                <th>Interpretation</th>
-                <th>Audit Voucher</th>
+                <th>What It Means</th>
+                <th>Data Proof</th>
               </tr>
             </thead>
             <tbody>
@@ -172,9 +170,9 @@ export default function EventPage({ eventId, events, venues, onOpenReceipt }) {
         <section className="panel">
           <div className="panel-header">
             <div>
-              <h2>Top {ev.symbol} Perpetual Venues by Open Interest</h2>
+              <h2>Top Exchanges for {ev.symbol} Futures</h2>
               <p className="muted small">
-                Extracted from CMC derivatives market pairs (funding rate, OI, and index basis per venue).
+                Live CoinMarketCap futures market pairs showing open futures, 24h volume, and funding rates.
               </p>
             </div>
             {venueReceiptId && (
@@ -184,20 +182,20 @@ export default function EventPage({ eventId, events, venues, onOpenReceipt }) {
                 onClick={() => onOpenReceipt(venueReceiptId)}
               >
                 <FileCheck2 size={13} />
-                <span>Perp Pairs Voucher</span>
+                <span>View Data Proof</span>
               </button>
             )}
           </div>
-          <div tabIndex={0} role="region" aria-label="Top perpetual venues" className="table-wrap">
+          <div tabIndex={0} role="region" aria-label="Top exchanges" className="table-wrap">
             <table className="data-table">
               <thead>
                 <tr>
                   <th>Exchange</th>
                   <th>Pair</th>
-                  <th>Open Interest</th>
+                  <th>Open Futures</th>
                   <th>24h Volume</th>
                   <th>Funding Rate</th>
-                  <th>Index Basis</th>
+                  <th>Price Gap</th>
                 </tr>
               </thead>
               <tbody>
@@ -222,7 +220,7 @@ export default function EventPage({ eventId, events, venues, onOpenReceipt }) {
       )}
 
       <section className="panel">
-        <h2>Post-Trough Recovery Division</h2>
+        <h2>Price Recovery After Crash</h2>
         <div className="recovery-grid">
           {Object.entries(ev.recovery_fraction_detail || {}).map(([hrs, detail]) => (
             <div key={hrs} className="recovery-card">
