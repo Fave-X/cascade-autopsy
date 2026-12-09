@@ -1,11 +1,11 @@
 {
   "headline": "47.2% of >=5% hourly dumps fully retraced within 24h (median 95.0% recovered, n=265 across 109 assets).",
-  "scope_note": "Computed across 77,898 CMC v5 hourly OHLCV candles covering 109 top non-stablecoin assets (zero look-ahead).",
+  "scope_note": "Computed across 78,168 CMC v5 hourly OHLCV candles covering 109 top non-stablecoin assets (zero look-ahead).",
   "grid": [
     {
       "threshold_pct": 3.0,
       "recovery_hours": 6,
-      "total_events": 1430,
+      "total_events": 1434,
       "evaluated_events": 1421,
       "full_retrace_count": 372,
       "full_retrace_pct": 26.2,
@@ -14,7 +14,7 @@
     {
       "threshold_pct": 3.0,
       "recovery_hours": 12,
-      "total_events": 1430,
+      "total_events": 1434,
       "evaluated_events": 1410,
       "full_retrace_count": 634,
       "full_retrace_pct": 45.0,
@@ -23,18 +23,18 @@
     {
       "threshold_pct": 3.0,
       "recovery_hours": 24,
-      "total_events": 1430,
-      "evaluated_events": 1363,
+      "total_events": 1434,
+      "evaluated_events": 1364,
       "full_retrace_count": 771,
-      "full_retrace_pct": 56.6,
+      "full_retrace_pct": 56.5,
       "median_recovery_pct": 100.0
     },
     {
       "threshold_pct": 3.0,
       "recovery_hours": 48,
-      "total_events": 1430,
-      "evaluated_events": 1216,
-      "full_retrace_count": 779,
+      "total_events": 1434,
+      "evaluated_events": 1218,
+      "full_retrace_count": 781,
       "full_retrace_pct": 64.1,
       "median_recovery_pct": 100.0
     },
@@ -6673,10 +6673,10 @@
         "close_price": 8.992840695,
         "wick_ratio": 0.0,
         "mid_entry_mae_pct": -1.56,
-        "mid_entry_24h_ret_pct": -0.4,
+        "mid_entry_24h_ret_pct": -0.7,
         "close_entry_mae_pct": -0.0,
-        "close_entry_24h_ret_pct": 1.17,
-        "retrace_24h_ratio": null
+        "close_entry_24h_ret_pct": 0.87,
+        "retrace_24h_ratio": 0.3871
       }
     ],
     "LINK": [
