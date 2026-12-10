@@ -1,22 +1,22 @@
 {
   "headline": "47.2% of >=5% hourly dumps fully retraced within 24h (median 95.0% recovered, n=265 across 109 assets).",
-  "scope_note": "Computed across 78,168 CMC v5 hourly OHLCV candles covering 109 top non-stablecoin assets (zero look-ahead).",
+  "scope_note": "Computed across 78,402 CMC v5 hourly OHLCV candles covering 109 top non-stablecoin assets (zero look-ahead).",
   "grid": [
     {
       "threshold_pct": 3.0,
       "recovery_hours": 6,
       "total_events": 1434,
-      "evaluated_events": 1421,
-      "full_retrace_count": 372,
+      "evaluated_events": 1425,
+      "full_retrace_count": 374,
       "full_retrace_pct": 26.2,
-      "median_recovery_pct": 65.9
+      "median_recovery_pct": 66.0
     },
     {
       "threshold_pct": 3.0,
       "recovery_hours": 12,
       "total_events": 1434,
-      "evaluated_events": 1410,
-      "full_retrace_count": 634,
+      "evaluated_events": 1414,
+      "full_retrace_count": 636,
       "full_retrace_pct": 45.0,
       "median_recovery_pct": 89.3
     },
@@ -2152,6 +2152,19 @@
         "close_entry_mae_pct": -0.98,
         "close_entry_24h_ret_pct": 8.9,
         "retrace_24h_ratio": 1.0
+      },
+      {
+        "t_trough": "2026-12-09T19:36:00.000Z",
+        "drawdown_pct": 3.46,
+        "peak_price": 50902.85227,
+        "trough_price": 49143.054,
+        "close_price": 49919.36438,
+        "wick_ratio": 0.441,
+        "mid_entry_mae_pct": -5.03,
+        "mid_entry_24h_ret_pct": -4.8,
+        "close_entry_mae_pct": -4.83,
+        "close_entry_24h_ret_pct": -4.6,
+        "retrace_24h_ratio": null
       }
     ],
     "CAKE": [
@@ -3762,6 +3775,19 @@
         "close_entry_mae_pct": -2.68,
         "close_entry_24h_ret_pct": 9.69,
         "retrace_24h_ratio": 1.0
+      },
+      {
+        "t_trough": "2026-12-09T19:36:00.000Z",
+        "drawdown_pct": 3.19,
+        "peak_price": 1512.98334,
+        "trough_price": 1464.675569,
+        "close_price": 1493.097472,
+        "wick_ratio": 0.588,
+        "mid_entry_mae_pct": -2.61,
+        "mid_entry_24h_ret_pct": -2.34,
+        "close_entry_mae_pct": -2.89,
+        "close_entry_24h_ret_pct": -2.62,
+        "retrace_24h_ratio": null
       }
     ],
     "ETHFI": [
@@ -8580,6 +8606,19 @@
         "close_entry_mae_pct": -0.95,
         "close_entry_24h_ret_pct": 14.54,
         "retrace_24h_ratio": 1.0
+      },
+      {
+        "t_trough": "2026-12-09T19:37:00.000Z",
+        "drawdown_pct": 4.02,
+        "peak_price": 2.829857818,
+        "trough_price": 2.716076087,
+        "close_price": 2.780751023,
+        "wick_ratio": 0.568,
+        "mid_entry_mae_pct": -2.05,
+        "mid_entry_24h_ret_pct": 0.11,
+        "close_entry_mae_pct": -2.33,
+        "close_entry_24h_ret_pct": -0.17,
+        "retrace_24h_ratio": null
       }
     ],
     "NEXO": [
@@ -18548,6 +18587,19 @@
         "close_entry_mae_pct": -0.29,
         "close_entry_24h_ret_pct": 1.69,
         "retrace_24h_ratio": 1.0
+      },
+      {
+        "t_trough": "2026-12-09T19:37:00.000Z",
+        "drawdown_pct": 3.16,
+        "peak_price": 758.640638,
+        "trough_price": 734.6754561,
+        "close_price": 746.2918295,
+        "wick_ratio": 0.485,
+        "mid_entry_mae_pct": -1.6,
+        "mid_entry_24h_ret_pct": 5.74,
+        "close_entry_mae_pct": -1.56,
+        "close_entry_24h_ret_pct": 5.79,
+        "retrace_24h_ratio": null
       }
     ],
     "ZRO": [
