@@ -1,0 +1,114 @@
+{
+ "captured_at": "2026-12-18T23:36:11.646848+00:00",
+ "top_n": 20,
+ "calls": {
+  "listings": {
+   "request": {
+    "endpoint": "/v1/cryptocurrency/listings/latest",
+    "params": {
+     "limit": "25"
+    }
+   },
+   "http": 402,
+   "credit_count": 0,
+   "latency_ms": 177,
+   "error": "Your API Key's subscription plan has expired.",
+   "response": {
+    "status": {
+     "timestamp": "2026-12-18T23:36:11.800Z",
+     "error_code": 1004,
+     "error_message": "Your API Key's subscription plan has expired.",
+     "elapsed": 0,
+     "credit_count": 0,
+     "notice": null
+    }
+   }
+  },
+  "global_metrics": {
+   "request": {
+    "endpoint": "/v1/global-metrics/quotes/latest",
+    "params": {}
+   },
+   "http": 402,
+   "credit_count": 0,
+   "latency_ms": 66,
+   "error": "Your API Key's subscription plan has expired.",
+   "response": {
+    "status": {
+     "timestamp": "2026-12-18T23:36:13.185Z",
+     "error_code": 1004,
+     "error_message": "Your API Key's subscription plan has expired.",
+     "elapsed": 0,
+     "credit_count": 0,
+     "notice": null
+    }
+   }
+  },
+  "liquidations_crypto": {
+   "request": {
+    "endpoint": "/v5/derivatives/liquidations/cryptocurrency/list/latest",
+    "params": {}
+   },
+   "http": 402,
+   "credit_count": 0,
+   "latency_ms": 72,
+   "error": "Your API Key's subscription plan has expired.",
+   "response": {
+    "status": {
+     "timestamp": "2026-12-18T23:36:14.557Z",
+     "error_code": "1004",
+     "error_message": "Your API Key's subscription plan has expired.",
+     "elapsed": 0,
+     "credit_count": 0
+    }
+   }
+  },
+  "liquidations_exchange": {
+   "request": {
+    "endpoint": "/v5/derivatives/liquidations/exchange/list/latest",
+    "params": {}
+   },
+   "http": 402,
+   "credit_count": 0,
+   "latency_ms": 40,
+   "error": "Your API Key's subscription plan has expired.",
+   "response": {
+    "status": {
+     "timestamp": "2026-12-18T23:36:15.898Z",
+     "error_code": "1004",
+     "error_message": "Your API Key's subscription plan has expired.",
+     "elapsed": 1,
+     "credit_count": 0
+    }
+   }
+  },
+  "derivs_exchanges": {
+   "request": {
+    "endpoint": "/v5/exchange/derivatives/list",
+    "params": {}
+   },
+   "http": 402,
+   "credit_count": 0,
+   "latency_ms": 46,
+   "error": "Your API Key's subscription plan has expired.",
+   "response": {
+    "status": {
+     "timestamp": "2026-12-18T23:36:17.244Z",
+     "error_code": "1004",
+     "error_message": "Your API Key's subscription plan has expired.",
+     "elapsed": 0,
+     "credit_count": 0
+    }
+   }
+  }
+ },
+ "assets": [],
+ "credits_used": 0,
+ "errors": {
+  "listings": "Your API Key's subscription plan has expired.",
+  "global_metrics": "Your API Key's subscription plan has expired.",
+  "liquidations_crypto": "Your API Key's subscription plan has expired.",
+  "liquidations_exchange": "Your API Key's subscription plan has expired.",
+  "derivs_exchanges": "Your API Key's subscription plan has expired."
+ }
+}
