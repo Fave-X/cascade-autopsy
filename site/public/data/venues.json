@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-19T15:50:41.350499+00:00",
+  "captured_at": "2026-12-19T19:45:19.977527+00:00",
   "exchange_receipt_id": null,
   "total_24h_usd": 0.0,
   "verified_24h_usd": 0.0,
@@ -342,6 +342,14 @@
     },
     {
       "captured_at": "2026-12-19T15:50:41.350499+00:00",
+      "btc_oi_usd": null,
+      "btc_funding_rate": null,
+      "btc_long_liq_4h": null,
+      "btc_long_liq_24h": null,
+      "total_exchange_liq_24h": 0
+    },
+    {
+      "captured_at": "2026-12-19T19:45:19.977527+00:00",
       "btc_oi_usd": null,
       "btc_funding_rate": null,
       "btc_long_liq_4h": null,
